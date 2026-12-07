@@ -1,0 +1,25 @@
+livello: a1
+numero: 14
+titolo: Finalmente le vacanze!
+sottotitolo: Milano vazia em Ferragosto, uma semana na Liguria e o fim do A1.
+stato: bozza
+grammatica:
+  - Particípios irregulares (fatto, preso, visto, scritto…)
+  - Passato prossimo com particípios irregulares
+  - Revisão geral do A1
+obiettivi:
+  - Contar as minhas férias
+  - Usar os particípios irregulares mais comuns
+  - Entender avisos como "Chiuso per ferie"
+  - Conhecer o verão italiano (ferie, Ferragosto, stabilimenti balneari)
+parole:
+  - { it: le ferie, pt: as férias (do trabalho) }
+  - { it: le vacanze, pt: as férias (em geral) }
+  - { it: "Chiuso per ferie", pt: Fechado para férias }
+  - { it: il mare / la spiaggia, pt: o mar / a praia }
+  - { it: l'ombrellone, pt: o guarda-sol }
+  - { it: fare il bagno, pt: entrar na água (nadar no mar) }
+  - { it: prendere il sole, pt: tomar sol }
+  - { it: il caldo / l'afa, pt: o calor / o mormaço }
+  - { it: "Buone vacanze!", pt: Boas férias! }
+  - { it: la valigia, pt: a mala }

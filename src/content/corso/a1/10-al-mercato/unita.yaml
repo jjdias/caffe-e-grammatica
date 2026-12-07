@@ -1,0 +1,28 @@
+livello: a1
+numero: 10
+titolo: Al mercato
+sottotitolo: Feira de rua com a signora Pina, a lista de compras da Heloise e as regras sagradas da mesa italiana.
+stato: bozza
+grammatica:
+  - O partitivo (del pane, delle mele, un po' di…)
+  - Quantidades (un chilo, un etto, una bottiglia di…)
+  - Vorrei… para pedir com educação
+  - Mi piace / mi piacciono
+obiettivi:
+  - Fazer compras na feira e no supermercado
+  - Pedir quantidades (due etti di prosciutto)
+  - Perguntar o preço (Quanto costa? Quanto costano?)
+  - Dizer do que gosta e do que não gosta
+  - Conhecer as regras da mesa italiana
+parole:
+  - { it: il mercato, pt: a feira }
+  - { it: la frutta / la verdura, pt: as frutas / as verduras }
+  - { it: un chilo / mezzo chilo, pt: um quilo / meio quilo }
+  - { it: un etto, pt: cem gramas }
+  - { it: "Vorrei…", pt: Eu gostaria de… / Queria… }
+  - { it: "Quanto costa? / Quanto costano?", pt: Quanto custa? / Quanto custam? }
+  - { it: "Altro?", pt: Mais alguma coisa? }
+  - { it: "Basta così, grazie.", pt: Só isso, obrigado. }
+  - { it: "Mi piace / Mi piacciono", pt: Eu gosto de (singular / plural) }
+  - { it: la spesa, pt: as compras (de comida) }
+  - { it: il sacchetto, pt: a sacolinha }

@@ -1,0 +1,26 @@
+livello: a1
+numero: 13
+titolo: Un weekend sul lago
+sottotitolo: Um sábado no Lago di Como, um barco perdido e a arte de contar o que aconteceu.
+stato: bozza
+grammatica:
+  - Passato prossimo dos verbos regulares (ho mangiato, ho dormito)
+  - Avere ou essere? (ho visitato × sono andato)
+  - Concordância do particípio com essere (sono andata, siamo partiti)
+  - Expressões de tempo passado (ieri, sabato scorso, due giorni fa)
+obiettivi:
+  - Contar o que fiz no fim de semana
+  - Escolher entre avere e essere
+  - Usar ieri, la settimana scorsa, fa
+  - Conhecer a tradição da gita fuori porta
+parole:
+  - { it: ieri / l'altro ieri, pt: ontem / anteontem }
+  - { it: sabato scorso, pt: sábado passado }
+  - { it: la settimana scorsa, pt: a semana passada }
+  - { it: due giorni fa, pt: há dois dias }
+  - { it: il lago, pt: o lago }
+  - { it: il battello, pt: o barco (de linha, no lago) }
+  - { it: la gita, pt: o passeio, a excursão }
+  - { it: la vista, pt: a vista }
+  - { it: l'albergo, pt: o hotel }
+  - { it: "Com'è andata?", pt: Como foi? }

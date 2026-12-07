@@ -46,6 +46,6 @@ Exemplo de exercício (detalhes em `03-guia-de-conteudo.md`):
 | 1. Design pedagógico | `01-design-pedagogico.md` | ✅ Aprovado |
 | 2. Protótipo técnico | Projeto Astro, layout mobile-first, 7 tipos de exercício, progresso no navegador, deploy de teste | ✅ Feito |
 | 3. Unidade piloto | Unità 1 completa, revisada e testada com 2 ou 3 alunos | 📝 Rascunho pronto |
-| 4. Produção do A1 | Unidades 2 a 14 em lotes (2–4 / 5–9 / 10–14) e as revisões | 📝 Unidades 2–4 e revisão 1–4 em rascunho |
+| 4. Produção do A1 | Unidades 2 a 14 em lotes (2–4 / 5–9 / 10–14) e as revisões | 📝 Unidades 1–14 e as 3 revisões em rascunho (aguardando revisão) |
 | 5. Lançamento | Domínio (opcional), SEO, página "Como estudar", página "Sobre / Como colaborar" | |
 | 6. A2 → B1 | Mesmo modelo e mesmos personagens; áudio entra aqui ou antes | |

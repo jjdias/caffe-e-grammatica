@@ -1,0 +1,27 @@
+livello: a1
+numero: 12
+titolo: Facciamo un aperitivo?
+sottotitolo: Convites, desculpas e um fim de tarde nos Navigli, onde o Júlio descobre o aperitivo milanês.
+stato: bozza
+grammatica:
+  - Verbos modais (potere, volere, dovere) + infinitivo
+  - Sapere × potere (saber × poder)
+  - Convidar, aceitar e recusar
+obiettivi:
+  - Convidar alguém (Vuoi venire? Ti va di…?)
+  - Aceitar e recusar com educação (Mi dispiace, devo lavorare.)
+  - Dizer o que sei, posso e quero fazer
+  - Pedir uma bebida no aperitivo
+  - Conhecer o aperitivo milanês
+parole:
+  - { it: potere, pt: poder }
+  - { it: volere, pt: querer }
+  - { it: dovere, pt: dever / ter que }
+  - { it: sapere, pt: saber }
+  - { it: "Ti va di…?", pt: Está a fim de…? }
+  - { it: "Volentieri!", pt: Com prazer! }
+  - { it: "Mi dispiace, non posso.", pt: Sinto muito, não posso. }
+  - { it: "Purtroppo…", pt: Infelizmente… }
+  - { it: l'aperitivo, pt: o aperitivo (happy hour) }
+  - { it: "Cin cin!", pt: Saúde! (brinde) }
+  - { it: analcolico, pt: sem álcool }

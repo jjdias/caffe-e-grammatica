@@ -1,0 +1,27 @@
+livello: a1
+numero: 11
+titolo: La routine di Júlio
+sottotitolo: Uma manhã em que tudo dá errado, uma estreia na academia e o ritmo do dia italiano.
+stato: bozza
+grammatica:
+  - Verbos reflexivos (mi sveglio, ti alzi, si veste…)
+  - Posição do pronome reflexivo
+  - Advérbios de frequência (sempre, spesso, qualche volta, mai)
+obiettivi:
+  - Descrever a minha rotina diária
+  - Dizer a que horas faço as coisas
+  - Dizer com que frequência faço algo
+  - Conhecer o ritmo do dia italiano (orari, pausa pranzo, passeggiata)
+parole:
+  - { it: svegliarsi, pt: acordar }
+  - { it: alzarsi, pt: levantar-se }
+  - { it: farsi la doccia, pt: tomar banho }
+  - { it: lavarsi i denti, pt: escovar os dentes }
+  - { it: vestirsi, pt: vestir-se }
+  - { it: prepararsi, pt: arrumar-se }
+  - { it: riposarsi, pt: descansar }
+  - { it: addormentarsi, pt: adormecer }
+  - { it: la sveglia, pt: o despertador }
+  - { it: sempre / spesso, pt: sempre / frequentemente }
+  - { it: qualche volta / mai, pt: às vezes / nunca }
+  - { it: la palestra, pt: a academia }
