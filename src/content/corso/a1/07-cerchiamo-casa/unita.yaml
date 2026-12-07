@@ -1,0 +1,28 @@
+livello: a1
+numero: 7
+titolo: Cerchiamo casa
+sottotitolo: Júlio e Heloise procuram um apartamento só deles, e a Signora Pina tem uma dica de ouro.
+stato: bozza
+grammatica:
+  - Preposições articuladas (del, al, dal, nel, sul…)
+  - "C'è / ci sono"
+  - Onde estão as coisas (sopra, sotto, accanto a…)
+obiettivi:
+  - Descrever uma casa e os seus cômodos
+  - Usar c'è e ci sono
+  - Juntar preposição e artigo (nel, sul, al, dal…)
+  - Dizer onde estão as coisas
+  - Entender um anúncio de aluguel
+parole:
+  - { it: la casa / l'appartamento, pt: a casa / o apartamento }
+  - { it: il bilocale, pt: o apartamento de 2 cômodos }
+  - { it: l'affitto, pt: o aluguel }
+  - { it: la camera da letto, pt: o quarto }
+  - { it: il soggiorno, pt: a sala }
+  - { it: la cucina, pt: a cozinha }
+  - { it: il bagno, pt: o banheiro }
+  - { it: il balcone, pt: a sacada }
+  - { it: il piano, pt: o andar }
+  - { it: "c'è / ci sono", pt: há / tem (singular / plural) }
+  - { it: sopra / sotto, pt: em cima / embaixo }
+  - { it: accanto a, pt: ao lado de }

@@ -1,0 +1,29 @@
+livello: a1
+numero: 6
+titolo: In giro per la città
+sottotitolo: Júlio e Heloise se perdem no metrô de Milano e fazem um passeio de trem até Bergamo.
+stato: bozza
+grammatica:
+  - Verbos irregulares (andare, fare, venire, stare, uscire)
+  - Preposições simples (di, a, da, in, con, su, per, tra/fra)
+  - Andare a / andare in
+obiettivi:
+  - Dizer aonde você vai e como (in metro, a piedi…)
+  - Conjugar andare, fare, venire, stare e uscire no presente
+  - Usar as preposições simples
+  - Comprar uma passagem e pedir informações
+  - Conhecer os transportes de Milano e os trens italianos
+parole:
+  - { it: andare, pt: ir }
+  - { it: venire, pt: vir }
+  - { it: fare, pt: fazer }
+  - { it: stare, pt: estar / ficar }
+  - { it: uscire, pt: sair }
+  - { it: la metropolitana (la metro), pt: o metrô }
+  - { it: il tram, pt: o bonde }
+  - { it: il treno, pt: o trem }
+  - { it: il biglietto, pt: a passagem / o bilhete }
+  - { it: la fermata, pt: o ponto / a parada }
+  - { it: il binario, pt: a plataforma }
+  - { it: a piedi, pt: a pé }
+  - { it: "Scusi, dov'è…?", pt: Com licença, onde fica…? }

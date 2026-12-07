@@ -1,0 +1,30 @@
+livello: a1
+numero: 5
+titolo: A scuola di italiano
+sottotitolo: Uma aula difícil, a lição de casa no bar do Davide e como funciona a escola na Itália.
+stato: bozza
+grammatica:
+  - Presente dos verbos em -ere
+  - Presente dos verbos em -ire
+  - Verbos em -isc (capire, finire, preferire)
+obiettivi:
+  - Falar dos estudos e da rotina na escola
+  - Conjugar os verbos regulares em -ere e -ire no presente
+  - Usar os verbos com -isc, como capire e finire
+  - Dizer que não entendeu e pedir ajuda (Non capisco! Può ripetere?)
+  - Conhecer a escola e a universidade italianas
+parole:
+  - { it: leggere, pt: ler }
+  - { it: scrivere, pt: escrever }
+  - { it: prendere, pt: pegar / tomar / pedir }
+  - { it: vedere, pt: ver }
+  - { it: dormire, pt: dormir }
+  - { it: aprire, pt: abrir }
+  - { it: partire, pt: partir / viajar }
+  - { it: capire, pt: entender }
+  - { it: finire, pt: terminar }
+  - { it: preferire, pt: preferir }
+  - { it: i compiti, pt: a lição de casa }
+  - { it: il libro / il quaderno, pt: o livro / o caderno }
+  - { it: "Non capisco!", pt: Não entendo! }
+  - { it: "Può ripetere?", pt: Pode repetir? }

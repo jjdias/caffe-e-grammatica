@@ -1,0 +1,27 @@
+livello: a1
+numero: 8
+titolo: Pranzo dai Colombo
+sottotitolo: Almoço de domingo na casa dos pais da Chiara, com fotos de família dos dois lados do oceano.
+stato: bozza
+grammatica:
+  - Possessivos (il mio, la tua, i suoi…)
+  - Possessivos com nomes de família (mia madre × la mia mamma)
+  - Vocabulário da família
+obiettivi:
+  - Falar da sua família
+  - Usar os possessivos com e sem artigo
+  - Entender a ordem dos pratos de um almoço italiano
+  - Agradecer e elogiar a comida (Che buono! Complimenti!)
+  - Conhecer o papel da família na Itália
+parole:
+  - { it: il padre / la madre, pt: o pai / a mãe }
+  - { it: i genitori, pt: os pais }
+  - { it: il fratello / la sorella, pt: o irmão / a irmã }
+  - { it: il figlio / la figlia, pt: o filho / a filha }
+  - { it: il nonno / la nonna, pt: o avô / a avó }
+  - { it: lo zio / la zia, pt: o tio / a tia }
+  - { it: il cugino / la cugina, pt: o primo / a prima }
+  - { it: il marito / la moglie, pt: o marido / a esposa }
+  - { it: il primo / il secondo, pt: o primeiro prato / o segundo prato }
+  - { it: il dolce, pt: a sobremesa }
+  - { it: "Complimenti!", pt: Parabéns! (para quem cozinhou) }

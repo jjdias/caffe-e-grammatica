@@ -1,0 +1,28 @@
+livello: a1
+numero: 9
+titolo: Appuntamento in Comune
+sottotitolo: Uma manhã de fila no cartório e uma festa surpresa no bar do Davide.
+stato: bozza
+grammatica:
+  - Números de 0 a 1.000 e além
+  - As horas (Che ore sono? Sono le tre.)
+  - Dias da semana, meses e datas
+obiettivi:
+  - Contar e dizer preços e números de telefone
+  - Perguntar e dizer as horas
+  - Marcar um compromisso (giorno, ora)
+  - Dizer datas (il 7 dicembre 2026) e a data de nascimento
+  - Conhecer os feriados italianos e a burocracia básica (codice fiscale, residenza)
+parole:
+  - { it: "Che ore sono?", pt: Que horas são? }
+  - { it: "A che ora…?", pt: A que horas…? }
+  - { it: mezzogiorno / mezzanotte, pt: meio-dia / meia-noite }
+  - { it: e mezza / e un quarto, pt: e meia / e quinze }
+  - { it: il giorno / la settimana, pt: o dia / a semana }
+  - { it: il mese / l'anno, pt: o mês / o ano }
+  - { it: oggi / domani / ieri, pt: hoje / amanhã / ontem }
+  - { it: il compleanno, pt: o aniversário }
+  - { it: la data di nascita, pt: a data de nascimento }
+  - { it: l'anagrafe, pt: o registro civil (no Comune) }
+  - { it: il codice fiscale, pt: o "CPF" italiano }
+  - { it: lo sportello, pt: o guichê }
