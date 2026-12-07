@@ -1,0 +1,6 @@
+---
+// Palavra do glossário: <G pt="plataforma">binario</G>
+interface Props { pt: string }
+const { pt } = Astro.props;
+---
+<button type="button" class="g" aria-expanded="false"><slot /><span class="g-pop" role="tooltip">{pt}</span></button>

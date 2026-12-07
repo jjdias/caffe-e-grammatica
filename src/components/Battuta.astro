@@ -1,0 +1,7 @@
+---
+// Fala de diálogo: <Battuta chi="Chiara">Ciao, cara!</Battuta>
+interface Props { chi: string }
+const { chi } = Astro.props;
+const classe = 'chi-' + chi.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[^a-z]+/g, '-');
+---
+<div class={`battuta ${classe}`}><span class="battuta-chi">{chi}</span><span class="battuta-testo"><slot /></span></div>

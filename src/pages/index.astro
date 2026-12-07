@@ -1,0 +1,84 @@
+---
+import Base from '../layouts/Base.astro';
+import { url, LIVELLI, unitaDelLivello, sezioniDellUnita, chiaveSezione } from '../lib/corso';
+import { PERSONAGGI } from '../data/personaggi';
+
+const chiaviPerLivello: Record<string, string[]> = {};
+for (const l of Object.keys(LIVELLI)) {
+  const chiavi: string[] = [];
+  for (const u of await unitaDelLivello(l))
+    for (const s of await sezioniDellUnita(u)) chiavi.push(chiaveSezione(u, s));
+  chiaviPerLivello[l] = chiavi;
+}
+---
+
+<Base titolo="Caffè e Grammatica">
+  <section class="eroe">
+    <p class="eroe-sopra">Curso gratuito · do A1 ao B1</p>
+    <h1>Italiano para brasileiros, <em>passo a passo</em>.</h1>
+    <p class="eroe-testo">
+      Acompanhe Júlio e Heloise, um casal brasileiro que acaba de se mudar para Milano. Ela tem cidadania
+      italiana; ele precisa chegar ao <strong>B1</strong> para conseguir a dele. Você aprende junto com o Júlio,
+      um café de cada vez.
+    </p>
+    <div class="eroe-azioni">
+      <a class="btn btn-primario btn-grande" href={url('a1')}>Começar pelo A1</a>
+      <a class="btn btn-grande continua" data-continua hidden href="#">
+        Continuar: <span class="continua-titolo"></span>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Como funciona cada unidade</h2>
+    <ol class="passi">
+      <li><span>📘</span><strong>Grammatica</strong> Explicação em português, com comparações entre português e italiano.</li>
+      <li><span>✏️</span><strong>Esercizi</strong> Exercícios com correção na hora.</li>
+      <li><span>📖</span><strong>Storie quotidiane</strong> Histórias do dia a dia em Milano, usando a gramática da unidade.</li>
+      <li><span>🇮🇹</span><strong>L'Italia e gli italiani</strong> Como vivem, comem e conversam os italianos.</li>
+      <li><span>✅</span><strong>Autovalutazione</strong> Confira o que você já consegue fazer.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Os personagens</h2>
+    <ul class="personaggi">
+      {
+        PERSONAGGI.map((p) => (
+          <li class="card">
+            <span class="personaggio-emoji" aria-hidden="true">{p.emoji}</span>
+            <strong>{p.nome}</strong>
+            <p>{p.descrizione}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section>
+    <h2>Níveis</h2>
+    <ul class="livelli">
+      {
+        Object.entries(LIVELLI).map(([k, l]) => {
+          const pronto = chiaviPerLivello[k].length > 0;
+          return (
+            <li class:list={['card livello', { 'in-arrivo': !pronto }]}>
+              <span class="livello-sigla">{l.nome}</span>
+              <p>{l.descrizione}</p>
+              {pronto ? (
+                <>
+                  <div class="barra" data-progresso-gruppo={chiaviPerLivello[k].join(',')} role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label={`Progresso no ${l.nome}`}>
+                    <span class="barra-testo" />
+                  </div>
+                  <a class="btn" href={url(k)}>Ver unidades</a>
+                </>
+              ) : (
+                <span class="etichetta">Em breve</span>
+              )}
+            </li>
+          );
+        })
+      }
+    </ul>
+  </section>
+</Base>

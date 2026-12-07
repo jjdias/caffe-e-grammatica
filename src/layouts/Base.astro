@@ -1,0 +1,58 @@
+---
+import '../styles/global.css';
+import { url } from '../lib/corso';
+
+interface Props {
+  titolo: string;
+  descrizione?: string;
+}
+const { titolo, descrizione = 'Italiano para brasileiros, passo a passo. Curso gratuito do A1 ao B1.' } =
+  Astro.props;
+const titoloPagina = titolo === 'Caffè e Grammatica' ? titolo : `${titolo} · Caffè e Grammatica`;
+---
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titoloPagina}</title>
+    <meta name="description" content={descrizione} />
+    <link rel="icon" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/favicon.svg`} type="image/svg+xml" />
+    <meta property="og:title" content={titoloPagina} />
+    <meta property="og:description" content={descrizione} />
+    <meta name="theme-color" content="#3b2416" />
+  </head>
+  <body>
+    <a class="salta" href="#contenuto">Pular para o conteúdo</a>
+    <header class="testata">
+      <div class="contenitore testata-interna">
+        <a class="logo" href={url()}>
+          <span aria-hidden="true">☕</span> Caffè <em>e</em> Grammatica
+        </a>
+        <nav aria-label="Principal">
+          <a href={url('a1')}>A1</a>
+          <a href={url('sobre')}>Sobre</a>
+        </nav>
+      </div>
+    </header>
+    <main id="contenuto" class="contenitore">
+      <slot />
+    </main>
+    <footer class="piede">
+      <div class="contenitore">
+        <p>
+          <strong>Caffè e Grammatica</strong>: material gratuito e sem fins lucrativos para brasileiros que
+          aprendem italiano.
+        </p>
+        <p>
+          Encontrou um erro? <a href="https://github.com/jjdias/caffe-e-grammatica/issues">Conte para a gente</a>.
+          Seu progresso fica salvo só neste navegador.
+        </p>
+      </div>
+    </footer>
+    <script>
+      import '../scripts/progresso-ui';
+    </script>
+  </body>
+</html>

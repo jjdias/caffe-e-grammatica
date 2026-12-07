@@ -1,0 +1,95 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Esercizio from '../../../components/Esercizio.astro';
+import G from '../../../components/G.astro';
+import Box from '../../../components/Box.astro';
+import Battuta from '../../../components/Battuta.astro';
+import { getCollection, render } from 'astro:content';
+import {
+  url, LIVELLI, ETICHETTE, slugUnita, slugSezione, sezioniDellUnita, chiaveSezione, urlSezione, urlUnita,
+  type Unita, type Sezione,
+} from '../../../lib/corso';
+
+export async function getStaticPaths() {
+  const tutte = await getCollection('unita');
+  const out = [];
+  for (const u of tutte) {
+    const sezioni = await sezioniDellUnita(u);
+    sezioni.forEach((s, i) =>
+      out.push({
+        params: { livello: u.data.livello, unita: slugUnita(u), sezione: slugSezione(s) },
+        props: { u, s, sezioni, i },
+      }),
+    );
+  }
+  return out;
+}
+
+const { u, s, sezioni, i } = Astro.props as { u: Unita; s: Sezione; sezioni: Sezione[]; i: number };
+const { Content } = await render(s);
+const chiave = chiaveSezione(u, s);
+const prec = sezioni[i - 1];
+const succ = sezioni[i + 1];
+const et = ETICHETTE[s.data.tipo];
+const titoloUnita = `Unità ${u.data.numero}`;
+---
+
+<Base titolo={`${s.data.titolo} · ${titoloUnita}`} descrizione={s.data.sottotitolo ?? u.data.sottotitolo}>
+  <nav class="briciole" aria-label="Você está em">
+    <a href={url()}>Início</a> › <a href={url(u.data.livello)}>{LIVELLI[u.data.livello].nome}</a> › <a href={urlUnita(u)}>{titoloUnita}</a> › {et.nome}
+  </nav>
+
+  <ol class="puntini" aria-label="Etapas da unidade">
+    {sezioni.map((x, k) => (
+      <li data-progresso-sezione={chiaveSezione(u, x)} class:list={{ attuale: k === i }}>
+        <a href={urlSezione(u, x)} aria-current={k === i ? 'step' : undefined} title={x.data.titolo}>
+          <span aria-hidden="true">{ETICHETTE[x.data.tipo].icona}</span>
+          <span class="sr">{ETICHETTE[x.data.tipo].nome}: {x.data.titolo}</span>
+        </a>
+      </li>
+    ))}
+  </ol>
+
+  <article class={`sezione sezione-${s.data.tipo}`} data-ultima={`${titoloUnita} · ${s.data.titolo}`}>
+    <header>
+      <p class="eroe-sopra"><span aria-hidden="true">{et.icona}</span> {et.nome}</p>
+      <h1 lang={s.data.tipo === 'storia' || s.data.tipo === 'italia' ? 'it' : undefined}>{s.data.titolo}</h1>
+      {s.data.sottotitolo && <p class="sottotitolo">{s.data.sottotitolo}</p>}
+    </header>
+
+    <div class="prosa" lang={s.data.tipo === 'storia' || s.data.tipo === 'italia' ? 'it' : undefined}>
+      <Content components={{ G, Box, Battuta }} />
+    </div>
+
+    {s.data.checklist.length > 0 && (
+      <section class="card checklist">
+        <h2>Consigo…</h2>
+        <ul>
+          {s.data.checklist.map((c, k) => (
+            <li><label><input type="checkbox" data-checklist={`${chiave}#${k}`} /> {c}</label></li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {s.data.esercizi.length > 0 && (
+      <section class="esercizi">
+        {s.data.tipo !== 'esercizi' && <h2>Esercizi</h2>}
+        {s.data.esercizi.map((es, k) => <Esercizio es={es} chiave={`${chiave}#${k}`} numero={k + 1} />)}
+      </section>
+    )}
+  </article>
+
+  <nav class="navigazione" aria-label="Navegação entre etapas">
+    {prec ? <a class="btn" href={urlSezione(u, prec)}>← {ETICHETTE[prec.data.tipo].nome}</a> : <a class="btn" href={urlUnita(u)}>← {titoloUnita}</a>}
+    {succ ? (
+      <a class="btn btn-primario" href={urlSezione(u, succ)} data-segna-fatto={chiave}>Concluir e seguir: {ETICHETTE[succ.data.tipo].nome} →</a>
+    ) : (
+      <a class="btn btn-primario" href={urlUnita(u)} data-segna-fatto={chiave}>Concluir a unidade ✓</a>
+    )}
+  </nav>
+</Base>
+
+<script>
+  import '../../../scripts/esercizi';
+</script>

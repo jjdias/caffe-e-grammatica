@@ -1,0 +1,23 @@
+---
+// Quadros especiais dentro do texto.
+// <Box tipo="pt-it">…</Box>  <Box tipo="falsi-amici">…</Box>  <Box tipo="caffe">…</Box>
+// <Box tipo="sapevi">…</Box>  <Box tipo="nota" titolo="Atenção">…</Box>
+interface Props {
+  tipo: 'pt-it' | 'falsi-amici' | 'caffe' | 'sapevi' | 'nota' | 'osserva';
+  titolo?: string;
+}
+const PREDEFINITI = {
+  'pt-it': { icona: '🇧🇷🇮🇹', titolo: 'Português × Italiano' },
+  'falsi-amici': { icona: '⚠️', titolo: 'Attenzione! Falsi amici' },
+  caffe: { icona: '☕', titolo: 'Pausa caffè' },
+  sapevi: { icona: '💡', titolo: 'Lo sapevi?' },
+  nota: { icona: '📌', titolo: 'Nota' },
+  osserva: { icona: '👀', titolo: 'Osserva' },
+};
+const { tipo, titolo } = Astro.props;
+const p = PREDEFINITI[tipo];
+---
+<aside class={`box box-${tipo}`}>
+  <p class="box-titolo"><span aria-hidden="true">{p.icona}</span> {titolo ?? p.titolo}</p>
+  <div class="box-corpo"><slot /></div>
+</aside>

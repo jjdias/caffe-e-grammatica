@@ -1,0 +1,63 @@
+---
+import Base from '../../layouts/Base.astro';
+import {
+  url, LIVELLI, unitaDelLivello, sezioniDellUnita, chiaveSezione, urlUnita, type Unita,
+} from '../../lib/corso';
+import { PROGRAMMA } from '../../data/programma';
+
+export async function getStaticPaths() {
+  return Object.keys(LIVELLI).map((livello) => ({ params: { livello } }));
+}
+
+const { livello } = Astro.params as { livello: keyof typeof LIVELLI };
+const info = LIVELLI[livello];
+const scritte = await unitaDelLivello(livello);
+const perNumero = new Map<number, { u: Unita; chiavi: string[] }>();
+for (const u of scritte)
+  perNumero.set(u.data.numero, { u, chiavi: (await sezioniDellUnita(u)).map((s) => chiaveSezione(u, s)) });
+const ETICHETTA_STATO = { bozza: 'Rascunho', revisione: 'Em revisão', pronta: '' };
+---
+
+<Base titolo={`Nível ${info.nome}`} descrizione={`Unidades do nível ${info.nome} de italiano para brasileiros.`}>
+  <nav class="briciole" aria-label="Você está em"><a href={url()}>Início</a> › {info.nome}</nav>
+  <h1>Nível {info.nome}</h1>
+  <p class="sottotitolo">{info.descrizione}</p>
+
+  {
+    PROGRAMMA[livello].length === 0 ? (
+      <p class="card">Este nível está em preparação. Volte em breve!</p>
+    ) : (
+      <ol class="lista-unita">
+        {PROGRAMMA[livello].map((p) => {
+          const w = perNumero.get(p.numero);
+          return w ? (
+            <li>
+              <a class="card unita-card" href={urlUnita(w.u)}>
+                <span class="unita-numero">{p.numero}</span>
+                <span class="unita-info">
+                  <strong>{w.u.data.titolo}</strong>
+                  <span>{w.u.data.grammatica.join(' · ')}</span>
+                  <span class="barra barra-piccola" data-progresso-gruppo={w.chiavi.join(',')} role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso">
+                    <span class="barra-testo" />
+                  </span>
+                </span>
+                {ETICHETTA_STATO[w.u.data.stato] && <span class="etichetta">{ETICHETTA_STATO[w.u.data.stato]}</span>}
+              </a>
+            </li>
+          ) : (
+            <li>
+              <div class="card unita-card in-arrivo" aria-disabled="true">
+                <span class="unita-numero">{p.numero}</span>
+                <span class="unita-info">
+                  <strong>{p.titolo}</strong>
+                  <span>{p.grammatica}</span>
+                </span>
+                <span class="etichetta">Em breve</span>
+              </div>
+            </li>
+          );
+        })}
+      </ol>
+    )
+  }
+</Base>

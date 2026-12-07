@@ -1,0 +1,72 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import {
+  url, LIVELLI, ETICHETTE, slugUnita, sezioniDellUnita, chiaveSezione, urlSezione, type Unita, type Sezione,
+} from '../../../lib/corso';
+
+export async function getStaticPaths() {
+  const tutte = await getCollection('unita');
+  const out = [];
+  for (const u of tutte) {
+    out.push({ params: { livello: u.data.livello, unita: slugUnita(u) }, props: { u, sezioni: await sezioniDellUnita(u) } });
+  }
+  return out;
+}
+
+const { u, sezioni } = Astro.props as { u: Unita; sezioni: Sezione[] };
+const d = u.data;
+const livello = LIVELLI[d.livello];
+const chiavi = sezioni.map((s) => chiaveSezione(u, s));
+---
+
+<Base titolo={`Unità ${d.numero}: ${d.titolo}`} descrizione={d.sottotitolo}>
+  <nav class="briciole" aria-label="Você está em">
+    <a href={url()}>Início</a> › <a href={url(d.livello)}>{livello.nome}</a> › Unità {d.numero}
+  </nav>
+
+  <header class="unita-testata">
+    <p class="eroe-sopra">{livello.nome} · Unità {d.numero}</p>
+    <h1>{d.titolo}</h1>
+    <p class="sottotitolo">{d.sottotitolo}</p>
+    {d.stato !== 'pronta' && (
+      <p class="avviso">📝 Esta unidade é um <strong>rascunho</strong> e ainda está em revisão. Viu algo estranho? <a href="https://github.com/jjdias/caffe-e-grammatica/issues">Avise a gente</a>.</p>
+    )}
+    <div class="barra" data-progresso-gruppo={chiavi.join(',')} role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso na unidade">
+      <span class="barra-testo" />
+    </div>
+  </header>
+
+  <div class="griglia-due">
+    <section class="card">
+      <h2>Nesta unidade você vai aprender a…</h2>
+      <ul class="obiettivi">{d.obiettivi.map((o) => <li>{o}</li>)}</ul>
+      <h3>Gramática</h3>
+      <p>{d.grammatica.join(' · ')}</p>
+    </section>
+    <section class="card">
+      <h2>Parole chiave</h2>
+      <dl class="parole">
+        {d.parole.map((p) => (<><dt lang="it">{p.it}</dt><dd>{p.pt}</dd></>))}
+      </dl>
+    </section>
+  </div>
+
+  <h2>Etapas</h2>
+  <ol class="tappe">
+    {sezioni.map((s, i) => (
+      <li data-progresso-sezione={chiavi[i]}>
+        <a class="card tappa" href={urlSezione(u, s)}>
+          <span class="tappa-icona" aria-hidden="true">{ETICHETTE[s.data.tipo].icona}</span>
+          <span class="tappa-info">
+            <span class="tappa-tipo">{ETICHETTE[s.data.tipo].nome}</span>
+            <strong>{s.data.titolo}</strong>
+          </span>
+          <span class="tappa-stato" aria-hidden="true"></span>
+        </a>
+      </li>
+    ))}
+  </ol>
+
+  {sezioni[0] && <p class="centro"><a class="btn btn-primario btn-grande" href={urlSezione(u, sezioni[0])}>Começar →</a></p>}
+</Base>

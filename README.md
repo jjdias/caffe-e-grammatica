@@ -17,6 +17,18 @@ Sem login: o progresso fica salvo no seu navegador.
 
 - [Design pedagógico](docs/01-design-pedagogico.md)
 - [Plano técnico](docs/02-plano-tecnico.md)
+- [Guia de conteúdo: como escrever e revisar](docs/03-guia-de-conteudo.md)
+
+## Rodando localmente
+
+```bash
+npm install
+npm run dev     # http://localhost:4321
+npm test        # testes da correção automática
+npm run build   # gera o site estático em dist/
+```
+
+O site é publicado automaticamente no GitHub Pages a cada push na branch `main`.
 
 ## Como colaborar
 

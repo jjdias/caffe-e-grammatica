@@ -1,0 +1,29 @@
+livello: a1
+numero: 1
+titolo: Benvenuti a Milano!
+sottotitolo: Júlio e Heloise chegam à Itália, e a Chiara recebe os dois na estação.
+stato: bozza
+grammatica:
+  - Alfabeto e pronúncia
+  - Pronomes sujeito
+  - Verbo essere
+obiettivi:
+  - Cumprimentar e se despedir (ciao, buongiorno, buonasera…)
+  - Apresentar-se e dizer de onde você é
+  - Usar os pronomes sujeito e o verbo essere no presente
+  - Pronunciar c, g, ch, gn, gli e as consoantes duplas
+  - Saber quando usar tu e quando usar Lei
+parole:
+  - { it: ciao, pt: oi / tchau (informal) }
+  - { it: buongiorno, pt: bom dia }
+  - { it: buonasera, pt: boa tarde / boa noite (ao chegar) }
+  - { it: arrivederci, pt: até logo / tchau }
+  - { it: piacere!, pt: muito prazer! }
+  - { it: grazie, pt: obrigado / obrigada }
+  - { it: prego, pt: de nada / por favor, entre }
+  - { it: sì / no, pt: sim / não }
+  - { it: la stazione, pt: a estação }
+  - { it: il treno, pt: o trem }
+  - { it: l'amico / l'amica, pt: o amigo / a amiga }
+  - { it: stanco / stanca, pt: cansado / cansada }
+  - { it: di dove sei?, pt: de onde você é? }

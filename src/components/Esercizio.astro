@@ -1,0 +1,218 @@
+---
+// Renderiza um exercício a partir dos dados do frontmatter.
+// O HTML funciona como texto mesmo sem JavaScript; o script esercizi.ts cuida da interação e da correção.
+import type { z } from 'astro/zod';
+import type { esercizioSchema } from '../content.config';
+import { parseLacuna, parseTrova, tokenizzaOrdina } from '../lib/risposte';
+
+type Es = z.infer<typeof esercizioSchema>;
+interface Props {
+  es: Es;
+  chiave: string;
+  numero: number;
+}
+const { es, chiave, numero } = Astro.props;
+const id = chiave.replace(/[^a-z0-9]+/gi, '-');
+const alfabetico = (xs: string[]) => [...xs].sort((a, b) => a.localeCompare(b, 'it'));
+const j = (x: unknown) => JSON.stringify(x);
+---
+
+<section class="es" data-es={chiave} data-tipo={es.tipo} id={id}>
+  <h3 class="es-titolo">
+    <span class="es-numero">{numero}</span>
+    {es.titolo ?? 'Esercizio'}
+  </h3>
+  <p class="istruzione">{es.istruzione}</p>
+  {es.esempio && <p class="esempio"><span>Exemplo:</span> {es.esempio}</p>}
+
+  {
+    es.tipo === 'multipla' && (
+      <ol class="es-items">
+        {es.items.map((it, n) => (
+          <li class="item" data-risposta={it.risposta}>
+            <p class="domanda">{it.domanda}</p>
+            <div class="opzioni" role="radiogroup">
+              {it.opzioni.map((o) => (
+                <label class="opzione">
+                  <input type="radio" name={`${id}-${n}`} value={o} />
+                  <span>{o}</span>
+                </label>
+              ))}
+            </div>
+            {it.spiegazione && <p class="spiegazione" hidden>{it.spiegazione}</p>}
+            <p class="feedback" aria-live="polite" />
+          </li>
+        ))}
+      </ol>
+    )
+  }
+
+  {
+    es.tipo === 'vero-falso' && (
+      <ol class="es-items">
+        {es.items.map((it, n) => (
+          <li class="item" data-risposta={it.risposta ? 'v' : 'f'}>
+            <p class="domanda">{it.frase}</p>
+            <div class="opzioni opzioni-vf" role="radiogroup">
+              <label class="opzione">
+                <input type="radio" name={`${id}-${n}`} value="v" />
+                <span>Vero</span>
+              </label>
+              <label class="opzione">
+                <input type="radio" name={`${id}-${n}`} value="f" />
+                <span>Falso</span>
+              </label>
+            </div>
+            {it.spiegazione && <p class="spiegazione" hidden>{it.spiegazione}</p>}
+            <p class="feedback" aria-live="polite" />
+          </li>
+        ))}
+      </ol>
+    )
+  }
+
+  {
+    es.tipo === 'lacuna' && (
+      <>
+        {es.opzioni && (
+          <p class="banco-parole" aria-label="Opções">
+            {es.opzioni.map((o) => <span class="chip">{o}</span>)}
+          </p>
+        )}
+        <ol class="es-items">
+          {es.items.map((raw) => {
+            const it = typeof raw === 'string' ? { testo: raw, spiegazione: undefined } : raw;
+            let b = 0;
+            return (
+              <li class="item">
+                <p class="frase-lacuna">
+                  {parseLacuna(it.testo).map((seg) => {
+                    if (seg.tipo === 'testo') return seg.valore;
+                    b++;
+                    const larghezza = Math.max(...seg.risposte.map((r) => r.length), 3) + 2;
+                    return es.opzioni ? (
+                      <select class="buco" data-risposte={j(seg.risposte)} aria-label={`Lacuna ${b}`}>
+                        <option value="">…</option>
+                        {es.opzioni.map((o) => (
+                          <option value={o}>{o}</option>
+                        ))}
+                      </select>
+                    ) : (
+                      <input
+                        class="buco"
+                        type="text"
+                        autocomplete="off"
+                        autocapitalize="off"
+                        spellcheck="false"
+                        size={larghezza}
+                        style={`width: ${larghezza + 1}ch`}
+                        data-risposte={j(seg.risposte)}
+                        aria-label={`Lacuna ${b}`}
+                      />
+                    );
+                  })}
+                </p>
+                {it.spiegazione && <p class="spiegazione" hidden>{it.spiegazione}</p>}
+                <p class="feedback" aria-live="polite" />
+              </li>
+            );
+          })}
+        </ol>
+      </>
+    )
+  }
+
+  {
+    es.tipo === 'abbina' && (
+      <ol class="es-items es-abbina">
+        {es.coppie.map(([sx, dx]) => (
+          <li class="item" data-risposta={dx}>
+            <span class="abbina-sx">{sx}</span>
+            <select class="abbina-dx" aria-label={`Par para "${sx}"`}>
+              <option value="">Escolha…</option>
+              {alfabetico(es.coppie.map((c) => c[1])).map((o) => (
+                <option value={o}>{o}</option>
+              ))}
+            </select>
+            <p class="feedback" aria-live="polite" />
+          </li>
+        ))}
+      </ol>
+    )
+  }
+
+  {
+    es.tipo === 'ordina' && (
+      <ol class="es-items">
+        {es.items.map((it) => (
+          <li class="item" data-risposte={j([it.frase, ...(it.alternative ?? [])])}>
+            {it.traduzione && <p class="traduzione">“{it.traduzione}”</p>}
+            <div class="ordina-risposta" aria-label="Sua frase" />
+            <div class="ordina-banco" aria-label="Palavras disponíveis">
+              {alfabetico(tokenizzaOrdina(it.frase)).map((t) => (
+                <button type="button" class="chip chip-btn">
+                  {t}
+                </button>
+              ))}
+            </div>
+            <p class="feedback" aria-live="polite" />
+          </li>
+        ))}
+      </ol>
+    )
+  }
+
+  {
+    es.tipo === 'trova' && (
+      <ol class="es-items es-trova">
+        <li class="item">
+          <p class="trova-testo">
+            {parseTrova(es.testo).map((t) =>
+              t.cliccabile ? (
+                <button type="button" class="parola" aria-pressed="false" data-target={t.target ? '1' : '0'}>
+                  {t.testo}
+                </button>
+              ) : (
+                t.testo
+              ),
+            )}
+          </p>
+          <p class="feedback" aria-live="polite" />
+        </li>
+      </ol>
+    )
+  }
+
+  {
+    es.tipo === 'trasforma' && (
+      <ol class="es-items">
+        {es.items.map((it) => (
+          <li class="item">
+            <p class="trasforma-da">{it.da}</p>
+            <p class="trasforma-riga">
+              <span aria-hidden="true">→</span>
+              <input
+                class="buco buco-lungo"
+                type="text"
+                autocomplete="off"
+                autocapitalize="off"
+                spellcheck="false"
+                data-risposte={j(it.risposta)}
+                aria-label={`Transforme: ${it.da}`}
+              />
+            </p>
+            {it.spiegazione && <p class="spiegazione" hidden>{it.spiegazione}</p>}
+            <p class="feedback" aria-live="polite" />
+          </li>
+        ))}
+      </ol>
+    )
+  }
+
+  <div class="es-azioni">
+    <button type="button" class="btn btn-primario" data-azione="verifica">Verificar</button>
+    <button type="button" class="btn" data-azione="riprova" hidden>Tentar de novo</button>
+    <button type="button" class="btn btn-leggero" data-azione="soluzioni" hidden>Ver respostas</button>
+    <p class="es-esito" aria-live="polite"></p>
+  </div>
+</section>
