@@ -12,7 +12,18 @@ for (const l of Object.keys(LIVELLI)) {
 }
 ---
 
-<Base titolo="Caffè e Grammatica">
+<Base
+  titolo="Caffè e Grammatica"
+  descrizione="Curso gratuito de italiano para brasileiros, do A1 ao B1: gramática explicada em português, exercícios com correção e histórias do dia a dia em Milano."
+  jsonld={{
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'Caffè e Grammatica',
+    url: new URL(url(), Astro.site).href,
+    inLanguage: 'pt-BR',
+    description: 'Curso gratuito de italiano para brasileiros, do A1 ao B1.',
+  }}
+>
   <section class="eroe">
     <p class="eroe-sopra">Curso gratuito · do A1 ao B1</p>
     <h1>Italiano para brasileiros, <em>passo a passo</em>.</h1>

@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/corso';
+---
+
+<Base titolo="Página não encontrada">
+  <article class="prosa">
+    <p class="eroe-sopra">Errore 404</p>
+    <h1>Mi dispiace! Página não encontrada.</h1>
+    <p>
+      Este endereço não existe (ou mudou de lugar). Como diria o Júlio no metrô de Milano:{' '}
+      <em lang="it">«Ehm… dove siamo?»</em>
+    </p>
+    <p>
+      <a class="btn btn-primario" href={url()}>Voltar ao início</a>
+      <a class="btn" href={url('a1')}>Ver as unidades do A1</a>
+    </p>
+  </article>
+</Base>

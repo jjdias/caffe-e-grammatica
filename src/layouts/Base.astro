@@ -5,10 +5,22 @@ import { url } from '../lib/corso';
 interface Props {
   titolo: string;
   descrizione?: string;
+  /** Dados estruturados (schema.org) específicos da página. */
+  jsonld?: Record<string, unknown>;
+  /** URL da página para o link "Encontrou um erro?" (só nas páginas de conteúdo). */
+  segnala?: boolean;
 }
-const { titolo, descrizione = 'Italiano para brasileiros, passo a passo. Curso gratuito do A1 ao B1.' } =
-  Astro.props;
+const {
+  titolo,
+  descrizione = 'Italiano para brasileiros, passo a passo. Curso gratuito do A1 ao B1.',
+  jsonld,
+  segnala = false,
+} = Astro.props;
 const titoloPagina = titolo === 'Caffè e Grammatica' ? titolo : `${titolo} · Caffè e Grammatica`;
+const canonico = new URL(Astro.url.pathname, Astro.site).href;
+const immagine = new URL(url('og.png').replace(/\/$/, ''), Astro.site).href;
+const REPO = 'https://github.com/jjdias/caffe-e-grammatica';
+const linkSegnala = `${REPO}/issues/new?template=erro-no-conteudo.yml&title=${encodeURIComponent(`[Erro] ${titolo}`)}&pagina=${encodeURIComponent(canonico)}`;
 ---
 
 <!doctype html>
@@ -19,8 +31,20 @@ const titoloPagina = titolo === 'Caffè e Grammatica' ? titolo : `${titolo} · C
     <title>{titoloPagina}</title>
     <meta name="description" content={descrizione} />
     <link rel="icon" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/favicon.svg`} type="image/svg+xml" />
+    <link rel="canonical" href={canonico} />
+    <link rel="sitemap" href={url('sitemap.xml').replace(/\/$/, '')} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Caffè e Grammatica" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:url" content={canonico} />
     <meta property="og:title" content={titoloPagina} />
     <meta property="og:description" content={descrizione} />
+    <meta property="og:image" content={immagine} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Caffè e Grammatica: italiano para brasileiros" />
+    <meta name="twitter:card" content="summary_large_image" />
+    {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
     <meta name="theme-color" content="#3b2416" />
   </head>
   <body>
@@ -32,6 +56,7 @@ const titoloPagina = titolo === 'Caffè e Grammatica' ? titolo : `${titolo} · C
         </a>
         <nav aria-label="Principal">
           <a href={url('a1')}>A1</a>
+          <a href={url('como-estudar')} title="Como estudar">Guia</a>
           <a href={url('sobre')}>Sobre</a>
         </nav>
       </div>
@@ -46,7 +71,11 @@ const titoloPagina = titolo === 'Caffè e Grammatica' ? titolo : `${titolo} · C
           aprendem italiano.
         </p>
         <p>
-          Encontrou um erro? <a href="https://github.com/jjdias/caffe-e-grammatica/issues">Conte para a gente</a>.
+          {segnala ? (
+            <>Encontrou um erro nesta página? <a href={linkSegnala}>Conte para a gente</a>.</>
+          ) : (
+            <>Quer ajudar? Veja <a href={url('colabore')}>como colaborar</a>.</>
+          )}{' '}
           Seu progresso fica salvo só neste navegador.
         </p>
       </div>

@@ -20,7 +20,7 @@ const livello = LIVELLI[d.livello];
 const chiavi = sezioni.map((s) => chiaveSezione(u, s));
 ---
 
-<Base titolo={`Unità ${d.numero}: ${d.titolo}`} descrizione={d.sottotitolo}>
+<Base titolo={`Unità ${d.numero}: ${d.titolo}`} descrizione={d.sottotitolo} segnala>
   <nav class="briciole" aria-label="Você está em">
     <a href={url()}>Início</a> › <a href={url(d.livello)}>{livello.nome}</a> › Unità {d.numero}
   </nav>

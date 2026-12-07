@@ -1,0 +1,11 @@
+name: Sugestão
+description: Uma ideia para o curso ou para o site.
+title: "[Sugestão] "
+labels: ["sugestão"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Qual é a sua ideia?
+    validations:
+      required: true

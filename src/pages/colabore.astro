@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/corso';
+const REPO = 'https://github.com/jjdias/caffe-e-grammatica';
+---
+
+<Base
+  titolo="Como colaborar"
+  descrizione="Ajude a melhorar o Caffè e Grammatica: como relatar erros, sugerir melhorias e revisar o conteúdo."
+>
+  <article class="prosa">
+    <nav class="briciole" aria-label="Você está em"><a href={url()}>Início</a> › Como colaborar</nav>
+    <h1>Como colaborar</h1>
+    <p class="sottotitolo">
+      O Caffè e Grammatica é gratuito e feito aos poucos. Toda ajuda conta: de um acento esquecido a uma unidade
+      inteira revisada.
+    </p>
+
+    <h2>Encontrou um erro?</h2>
+    <p>
+      Em toda página de unidade, no rodapé, há o link <strong>"Encontrou um erro nesta página? Conte para a gente"</strong>.
+      Ele abre um formulário no GitHub já com o endereço da página preenchido. Basta dizer:
+    </p>
+    <ul>
+      <li>o que está errado (copie o trecho, se puder);</li>
+      <li>como deveria ser, se você souber;</li>
+      <li>de que tipo é o problema: italiano, português, exercício que não aceita uma resposta certa, informação sobre a Itália, ou o site em si.</li>
+    </ul>
+    <p>
+      Para abrir o formulário é preciso ter uma conta no GitHub (é gratuita). Também é possível
+      <a href={`${REPO}/issues/new/choose`}>escolher o formulário direto por aqui</a>.
+    </p>
+
+    <h2>Quer revisar o conteúdo?</h2>
+    <p>
+      Procuramos <strong>professores de italiano</strong>, <strong>falantes nativos</strong> e <strong>alunos</strong> que
+      queiram testar as unidades. As unidades marcadas como <span class="etichetta">Rascunho</span> são as que mais
+      precisam de olhos novos.
+    </p>
+    <p>O que mais ajuda na revisão:</p>
+    <ul>
+      <li><strong>Professores:</strong> a explicação está clara e correta? Os exercícios praticam o que a unidade ensina?</li>
+      <li><strong>Nativos:</strong> os diálogos soam naturais? Um italiano falaria assim?</li>
+      <li><strong>Alunos:</strong> onde você travou? Que exercício estava confuso? Quanto tempo levou cada unidade?</li>
+      <li><strong>Quem conhece a Itália:</strong> as informações sobre cultura, preços, transporte e burocracia estão atualizadas?</li>
+    </ul>
+    <p>
+      Para propor uma revisão de uma unidade inteira, use o formulário
+      <a href={`${REPO}/issues/new?template=revisao-de-unidade.yml`}>Revisão de unidade</a>.
+    </p>
+
+    <h2>Para quem programa</h2>
+    <p>
+      O site é feito com Astro e o código está no <a href={REPO}>repositório do GitHub</a>. Os textos e exercícios
+      ficam em arquivos MDX, um por etapa, em <code>src/content/corso/</code>. O guia de conteúdo
+      (<code>docs/03-guia-de-conteudo.md</code>) explica como escrever uma unidade e todos os tipos de exercício.
+      <em>Pull requests</em> são bem-vindos.
+    </p>
+
+    <p><a href={url('sobre')}>← Sobre o projeto</a></p>
+  </article>
+</Base>

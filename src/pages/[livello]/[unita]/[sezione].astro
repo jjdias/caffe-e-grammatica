@@ -34,7 +34,7 @@ const et = ETICHETTE[s.data.tipo];
 const titoloUnita = `Unità ${u.data.numero}`;
 ---
 
-<Base titolo={`${s.data.titolo} · ${titoloUnita}`} descrizione={s.data.sottotitolo ?? u.data.sottotitolo}>
+<Base titolo={`${s.data.titolo} · ${titoloUnita}`} descrizione={s.data.sottotitolo ?? u.data.sottotitolo} segnala>
   <nav class="briciole" aria-label="Você está em">
     <a href={url()}>Início</a> › <a href={url(u.data.livello)}>{LIVELLI[u.data.livello].nome}</a> › <a href={urlUnita(u)}>{titoloUnita}</a> › {et.nome}
   </nav>

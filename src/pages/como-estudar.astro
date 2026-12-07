@@ -1,0 +1,73 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/corso';
+---
+
+<Base
+  titolo="Como estudar"
+  descrizione="Como usar o Caffè e Grammatica: a ordem das etapas, quanto tempo dedicar, dicas para fixar o italiano e o caminho até o B1 da cidadania."
+>
+  <article class="prosa">
+    <nav class="briciole" aria-label="Você está em"><a href={url()}>Início</a> › Como estudar</nav>
+    <h1>Como estudar</h1>
+    <p class="sottotitolo">Um pouco todo dia vale mais que muito de vez em quando. <em lang="it">Piano piano si va lontano!</em></p>
+
+    <h2>1. Siga a ordem</h2>
+    <p>
+      As unidades são uma sequência: cada uma usa a gramática e o vocabulário das anteriores, e a história do Júlio
+      e da Heloise continua de uma para a outra. Dentro de cada unidade, faça as etapas nesta ordem:
+    </p>
+    <ol>
+      <li><strong>📘 Grammatica</strong>: leia com calma. Comece pelo quadro <em>Primeiro observe</em>: tente descobrir a regra antes de ler a explicação.</li>
+      <li><strong>✏️ Esercizi</strong>: pratique logo em seguida, enquanto a regra está fresca.</li>
+      <li><strong>📖 Storie</strong>: leia as duas histórias. Toque nas palavras sublinhadas só quando não entender pelo contexto.</li>
+      <li><strong>🇮🇹 L'Italia e gli italiani</strong>: o texto de cultura, em italiano. É normal não entender tudo!</li>
+      <li><strong>✅ Autovalutazione</strong>: marque o que já consegue fazer e responda ao mini-quiz.</li>
+    </ol>
+    <p>
+      A cada 4 ou 5 unidades há uma revisão, <strong>🔁 Facciamo il punto</strong> ("vamos fazer um balanço"). Não pule:
+      é ali que a gramática de várias unidades se mistura, como na vida real.
+    </p>
+
+    <h2>2. Quanto tempo?</h2>
+    <ul>
+      <li>Uma unidade leva de <strong>2 a 4 horas</strong>, dependendo do seu ritmo.</li>
+      <li>Um bom ritmo é <strong>uma unidade por semana</strong>, em 3 ou 4 sessões de 30 a 45 minutos.</li>
+      <li>Nesse ritmo, você termina o A1 em uns <strong>3 a 4 meses</strong>.</li>
+    </ul>
+    <p>Sessões curtas e frequentes funcionam melhor que uma maratona no domingo. O cérebro fixa o que revê.</p>
+
+    <h2>3. Dicas para fixar</h2>
+    <ul>
+      <li><strong>Leia em voz alta.</strong> Principalmente as histórias e os diálogos. O italiano é para ser falado!</li>
+      <li><strong>Erre sem medo.</strong> Use <em>Tentar de novo</em> antes de <em>Ver respostas</em>: o erro corrigido é o que mais ensina.</li>
+      <li><strong>Atenção aos acentos.</strong> Quando a resposta só tem um problema de acento, o site avisa: <em>Quase!</em> Em italiano, <em lang="it">e</em> (e) e <em lang="it">è</em> (é) são palavras diferentes.</li>
+      <li><strong>Tenha um caderno.</strong> Anote as palavras novas de cada unidade (a lista <em>Parole chiave</em> da página da unidade ajuda) e escreva frases suas com elas.</li>
+      <li><strong>Volte às unidades antigas.</strong> Refazer os exercícios de uma unidade de duas semanas atrás é ótima revisão.</li>
+      <li><strong>Cuidado com os falsos amigos.</strong> Cada unidade tem um quadro com eles: <em lang="it">prego</em> não é prego, <em lang="it">burro</em> não é burro!</li>
+      <li><strong>Ouça italiano todo dia</strong>, mesmo sem entender: música, podcasts, séries com legenda em italiano. O ouvido se acostuma antes da cabeça.</li>
+    </ul>
+
+    <h2>4. O seu progresso</h2>
+    <p>
+      O site lembra as etapas que você concluiu e os resultados dos exercícios, <strong>sem login</strong>. Tudo fica salvo só
+      no navegador que você está usando: se trocar de celular ou de computador, ou limpar os dados do navegador, o
+      progresso recomeça do zero. Na página inicial, o botão <em>Continuar</em> leva você de volta para onde parou.
+    </p>
+
+    <h2>5. Rumo ao B1 da cidadania</h2>
+    {/* REVISAR: exigência de B1 para cidadania por casamento (lei 132/2018) e lista de certificações aceitas. */}
+    <p>
+      Como o Júlio, muitos brasileiros estudam italiano para a <strong>cidadania por casamento</strong>, que exige um
+      certificado de italiano de nível <strong>B1</strong> emitido por uma instituição reconhecida (como CILS, CELI,
+      PLIDA ou CERT.IT).
+    </p>
+    <p>
+      O Caffè e Grammatica segue os níveis do Quadro Europeu Comum de Referência (QECR), o mesmo dessas provas.
+      Mas ele é um <strong>material de apoio</strong>: não emite certificado e não substitui um curso preparatório para o
+      exame. Antes de se inscrever, consulte sempre as regras atualizadas do consulado ou da prefeitura italiana.
+    </p>
+
+    <p><a class="btn btn-primario" href={url('a1')}>Começar pelo A1</a></p>
+  </article>
+</Base>

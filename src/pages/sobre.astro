@@ -3,36 +3,40 @@ import Base from '../layouts/Base.astro';
 import { url } from '../lib/corso';
 ---
 
-<Base titolo="Sobre" descrizione="Sobre o Caffè e Grammatica: como estudar e como colaborar.">
+<Base titolo="Sobre" descrizione="Sobre o Caffè e Grammatica: um curso gratuito e sem fins lucrativos de italiano para brasileiros.">
   <article class="prosa">
+    <nav class="briciole" aria-label="Você está em"><a href={url()}>Início</a> › Sobre</nav>
     <h1>Sobre o Caffè e Grammatica</h1>
     <p>
       O <strong>Caffè e Grammatica</strong> é um material de apoio <strong>gratuito e sem fins lucrativos</strong>
       para brasileiros que estudam italiano, do nível A1 ao B1. Ele segue o Quadro Europeu Comum de Referência
       (QECR), o mesmo das certificações CILS, CELI e PLIDA.
     </p>
+    <p>
+      O curso conta a história de Júlio e Heloise, um casal brasileiro que se muda para Milano. A gramática é
+      explicada em português, sempre comparando com o que o brasileiro já sabe, e cada unidade termina com um
+      texto sobre como vivem os italianos. E, claro, com muito café.
+    </p>
 
-    <h2>Como estudar</h2>
+    <h2>Por onde começar</h2>
     <ul>
-      <li>Siga as unidades em ordem: cada uma usa a gramática das anteriores.</li>
-      <li>Leia a <em>Grammatica</em> com calma e só depois faça os <em>Esercizi</em>.</li>
-      <li>Nas histórias, toque nas <button type="button" class="g" aria-expanded="false">palavras sublinhadas<span class="g-pop" role="tooltip">assim!</span></button> para ver a tradução.</li>
-      <li>Errou? Ótimo: é assim que se aprende. Use <em>Tentar de novo</em> antes de ver as respostas.</li>
-      <li>Um pouco todo dia vale mais que muito de vez em quando. <em>Piano piano si va lontano!</em></li>
+      <li><a href={url('como-estudar')}>Como estudar</a>: a ordem das etapas, quanto tempo dedicar e dicas.</li>
+      <li><a href={url('a1')}>Nível A1</a>: as 14 unidades para quem começa do zero.</li>
     </ul>
 
-    <h2>Seu progresso</h2>
+    <h2>Privacidade</h2>
     <p>
-      Não há login nem cadastro. O progresso fica salvo <strong>só neste navegador</strong>. Se você trocar de
-      aparelho ou limpar os dados do navegador, ele recomeça do zero.
+      Não há login, cadastro, anúncios nem rastreamento. O seu progresso fica salvo <strong>só neste
+      navegador</strong> e nunca é enviado a lugar nenhum. Se você trocar de aparelho ou limpar os dados do
+      navegador, ele recomeça do zero.
     </p>
     <p><button type="button" class="btn" data-azzera>Apagar meu progresso</button></p>
 
-    <h2>Colabore</h2>
+    <h2>Revisão e colaboração</h2>
     <p>
-      O conteúdo é revisado aos poucos por professores, falantes nativos e alunos. Encontrou um erro ou tem uma
-      sugestão? <a href="https://github.com/jjdias/caffe-e-grammatica/issues">Abra uma <em>issue</em> no GitHub</a>.
-      Unidades marcadas como <span class="etichetta">Rascunho</span> ainda estão em revisão.
+      O conteúdo é revisado aos poucos por professores, falantes nativos e alunos. Unidades marcadas como
+      <span class="etichetta">Rascunho</span> ainda estão em revisão. Encontrou um erro ou quer ajudar? Veja
+      <a href={url('colabore')}>como colaborar</a>.
     </p>
     <p><a href={url()}>← Voltar ao início</a></p>
   </article>

@@ -1,0 +1,39 @@
+name: Revisão de unidade
+description: Para professores, falantes nativos e alunos que revisaram ou testaram uma unidade inteira.
+title: "[Revisão] Unità "
+labels: ["revisão"]
+body:
+  - type: input
+    id: unidade
+    attributes:
+      label: Unidade
+      placeholder: ex. A1, Unità 5 – A scuola di italiano
+    validations:
+      required: true
+  - type: dropdown
+    id: perfil
+    attributes:
+      label: Você é…
+      options:
+        - Professor(a) de italiano
+        - Falante nativo(a) de italiano
+        - Aluno(a)
+        - Outro
+    validations:
+      required: true
+  - type: textarea
+    id: geral
+    attributes:
+      label: Impressão geral
+      description: A unidade está clara? O nível está adequado? Quanto tempo levou?
+    validations:
+      required: true
+  - type: textarea
+    id: problemi
+    attributes:
+      label: Problemas encontrados
+      description: Liste por etapa (Grammatica, Esercizi, Storia 1, Storia 2, Italia, Autovalutazione).
+  - type: textarea
+    id: idee
+    attributes:
+      label: Sugestões

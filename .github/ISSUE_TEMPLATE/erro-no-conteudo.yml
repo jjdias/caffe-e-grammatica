@@ -1,0 +1,47 @@
+name: Erro no conteúdo
+description: Algo errado no italiano, no português, num exercício ou numa informação sobre a Itália.
+title: "[Erro] "
+labels: ["erro"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudar a melhorar o Caffè e Grammatica! Quanto mais exato, mais rápido corrigimos.
+  - type: input
+    id: pagina
+    attributes:
+      label: Página
+      description: O endereço da página (já vem preenchido se você clicou no link do rodapé).
+      placeholder: https://jjdias.github.io/caffe-e-grammatica/a1/...
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo de problema
+      options:
+        - Italiano (gramática, ortografia, frase pouco natural)
+        - Português (explicação confusa ou errada)
+        - Exercício (não aceita uma resposta certa, ou aceita uma errada)
+        - Informação sobre a Itália (cultura, preços, burocracia)
+        - O site (algo não funciona ou aparece estranho)
+        - Outro
+    validations:
+      required: true
+  - type: textarea
+    id: trecho
+    attributes:
+      label: O que está errado?
+      description: Copie o trecho, se puder.
+    validations:
+      required: true
+  - type: textarea
+    id: correcao
+    attributes:
+      label: Como deveria ser?
+      description: Se você souber. Se for uma informação, uma fonte ajuda muito.
+  - type: input
+    id: aparelho
+    attributes:
+      label: Aparelho e navegador (só para problemas no site)
+      placeholder: ex. iPhone / Safari, Android / Chrome

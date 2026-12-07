@@ -16,9 +16,30 @@ const perNumero = new Map<number, { u: Unita; chiavi: string[] }>();
 for (const u of scritte)
   perNumero.set(u.data.numero, { u, chiavi: (await sezioniDellUnita(u)).map((s) => chiaveSezione(u, s)) });
 const ETICHETTA_STATO = { bozza: 'Rascunho', revisione: 'Em revisão', pronta: '' };
+const descrizioneLivello = `Curso gratuito de italiano nível ${info.nome} para brasileiros: gramática explicada em português, exercícios com correção e histórias do dia a dia em Milano.`;
+const jsonld =
+  PROGRAMMA[livello].length === 0
+    ? undefined
+    : {
+        '@context': 'https://schema.org',
+        '@type': 'Course',
+        name: `Italiano ${info.nome} para brasileiros`,
+        description: descrizioneLivello,
+        inLanguage: 'pt-BR',
+        educationalLevel: info.nome,
+        isAccessibleForFree: true,
+        about: { '@type': 'Language', name: 'Italiano', alternateName: 'it' },
+        provider: {
+          '@type': 'Organization',
+          name: 'Caffè e Grammatica',
+          sameAs: 'https://github.com/jjdias/caffe-e-grammatica',
+        },
+        hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'online', courseWorkload: 'PT40H' },
+        offers: { '@type': 'Offer', price: 0, priceCurrency: 'EUR', category: 'Free' },
+      };
 ---
 
-<Base titolo={`Nível ${info.nome}`} descrizione={`Unidades do nível ${info.nome} de italiano para brasileiros.`}>
+<Base titolo={`Italiano ${info.nome} para brasileiros`} descrizione={descrizioneLivello} jsonld={jsonld}>
   <nav class="briciole" aria-label="Você está em"><a href={url()}>Início</a> › {info.nome}</nav>
   <h1>Nível {info.nome}</h1>
   <p class="sottotitolo">{info.descrizione}</p>
