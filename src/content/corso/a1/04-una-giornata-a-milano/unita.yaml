@@ -1,0 +1,30 @@
+livello: a1
+numero: 4
+titolo: Una giornata a Milano
+sottotitolo: Um dia de trabalho da Chiara, um dia em casa do Júlio, e o ritmo acelerado de Milano.
+stato: bozza
+grammatica:
+  - Presente dos verbos em -are
+  - Verbos em -care, -gare, -iare
+  - A negação (non)
+  - Perguntas
+obiettivi:
+  - Falar da sua rotina e do seu trabalho
+  - Conjugar os verbos regulares em -are no presente
+  - Fazer frases negativas e perguntas
+  - Conhecer Milano, capital do trabalho e do design
+  - Revisar as unidades 1 a 4 (Facciamo il punto)
+parole:
+  - { it: lavorare, pt: trabalhar }
+  - { it: abitare, pt: morar }
+  - { it: parlare, pt: falar }
+  - { it: studiare, pt: estudar }
+  - { it: mangiare, pt: comer }
+  - { it: cercare, pt: procurar }
+  - { it: pagare, pt: pagar }
+  - { it: aspettare, pt: esperar }
+  - { it: tornare, pt: voltar }
+  - { it: cucinare, pt: cozinhar }
+  - { it: l'ufficio, pt: o escritório }
+  - { it: il lavoro, pt: o trabalho }
+  - { it: la sera / la mattina, pt: a noite / a manhã }

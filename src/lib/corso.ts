@@ -16,6 +16,7 @@ export const ETICHETTE: Record<Sezione['data']['tipo'], { nome: string; icona: s
   storia: { nome: 'Storia', icona: '📖' },
   italia: { nome: "L'Italia e gli italiani", icona: '🇮🇹' },
   autovalutazione: { nome: 'Autovalutazione', icona: '✅' },
+  ripasso: { nome: 'Facciamo il punto', icona: '🔁' },
 };
 
 export const LIVELLI = {

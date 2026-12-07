@@ -1,0 +1,29 @@
+livello: a1
+numero: 2
+titolo: Piacere, Júlio!
+sottotitolo: Primeiro dia na escola de italiano, e uma caça aos documentos em casa.
+stato: bozza
+grammatica:
+  - Verbo avere
+  - Expressões com avere (ho fame, ho 35 anni…)
+  - Nacionalidades e adjetivos (gênero e número)
+obiettivi:
+  - Dizer nacionalidade, idade e profissão
+  - Conjugar o verbo avere no presente
+  - Usar expressões como ho fame, ho sete, ho freddo
+  - Fazer o adjetivo concordar com a pessoa (italiano, italiana, italiani…)
+  - Conhecer as regiões da Itália e a história dos italianos no Brasil
+parole:
+  - { it: "Quanti anni hai?", pt: Quantos anos você tem? }
+  - { it: "Come ti chiami?", pt: Como você se chama? }
+  - { it: "Mi chiamo…", pt: Eu me chamo… }
+  - { it: la scuola, pt: a escola }
+  - { it: l'insegnante, pt: o / a professor(a) }
+  - { it: il compagno / la compagna di classe, pt: o / a colega de classe }
+  - { it: il passaporto, pt: o passaporte }
+  - { it: la famiglia, pt: a família }
+  - { it: ho fame / ho sete, pt: estou com fome / com sede }
+  - { it: ho freddo / ho caldo, pt: estou com frio / com calor }
+  - { it: ho sonno, pt: estou com sono }
+  - { it: ho ragione, pt: tenho razão }
+  - { it: simpatico / simpatica, pt: simpático / simpática }

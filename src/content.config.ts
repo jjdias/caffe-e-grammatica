@@ -113,7 +113,7 @@ const unita = defineCollection({
 const sezioni = defineCollection({
   loader: glob({ pattern: '**/*.mdx', base: './src/content/corso' }),
   schema: z.object({
-    tipo: z.enum(['grammatica', 'esercizi', 'storia', 'italia', 'autovalutazione']),
+    tipo: z.enum(['grammatica', 'esercizi', 'storia', 'italia', 'autovalutazione', 'ripasso']),
     titolo: z.string(),
     sottotitolo: z.string().optional(),
     esercizi: z.array(esercizioSchema).default([]),

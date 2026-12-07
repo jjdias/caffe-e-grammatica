@@ -44,7 +44,7 @@ Cada arquivo tem duas partes:
 
 ```mdx
 ---
-tipo: storia            # grammatica | esercizi | storia | italia | autovalutazione
+tipo: storia            # grammatica | esercizi | storia | italia | autovalutazione | ripasso
 titolo: Arrivo a Milano Centrale
 sottotitolo: (opcional)
 esercizi: [...]          # opcional, veja abaixo
@@ -161,6 +161,20 @@ Marque as palavras certas com colchetes.
 - Ignora maiúsculas, espaços extras e a pontuação no começo e no fim.
 - Apóstrofos `'` e `’` contam como iguais.
 - Quando a única diferença é o acento (`e` × `è`), o aluno vê "Quase! Atenção aos acentos.", mas conta como erro.
+
+## Revisões ("Facciamo il punto")
+
+As revisões ficam como a última etapa da unidade que fecha o bloco (unidades 4, 9 e 14), com `tipo: ripasso`. Por exemplo: `04-una-giornata-a-milano/7-ripasso.mdx`.
+
+## Fatos a conferir
+
+Nos textos, os trechos com dados que precisam de checagem têm um comentário invisível no site:
+
+```mdx
+{/* REVISAR: conferir números e datas da imigração italiana para o Brasil. */}
+```
+
+Para listar todos: `grep -rn "REVISAR" src/content`.
 
 ## Regras de escrita (resumo do design pedagógico)
 

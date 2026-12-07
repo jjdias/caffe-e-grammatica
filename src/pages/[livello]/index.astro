@@ -35,13 +35,13 @@ const ETICHETTA_STATO = { bozza: 'Rascunho', revisione: 'Em revisão', pronta: '
               <a class="card unita-card" href={urlUnita(w.u)}>
                 <span class="unita-numero">{p.numero}</span>
                 <span class="unita-info">
+                  {ETICHETTA_STATO[w.u.data.stato] && <span class="etichetta etichetta-sopra">{ETICHETTA_STATO[w.u.data.stato]}</span>}
                   <strong>{w.u.data.titolo}</strong>
-                  <span>{w.u.data.grammatica.join(' · ')}</span>
+                  <span>{p.grammatica}</span>
                   <span class="barra barra-piccola" data-progresso-gruppo={w.chiavi.join(',')} role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso">
                     <span class="barra-testo" />
                   </span>
                 </span>
-                {ETICHETTA_STATO[w.u.data.stato] && <span class="etichetta">{ETICHETTA_STATO[w.u.data.stato]}</span>}
               </a>
             </li>
           ) : (

@@ -1,0 +1,30 @@
+livello: a1
+numero: 3
+titolo: Al bar da Davide
+sottotitolo: O primeiro café do Júlio na Itália, e um presente da fazenda para o Davide.
+stato: bozza
+grammatica:
+  - Substantivos masculinos e femininos
+  - Artigos definidos (il, lo, la, l', i, gli, le)
+  - Artigos indefinidos (un, uno, una, un')
+  - O plural
+obiettivi:
+  - Pedir um café e algo para comer no bar
+  - Usar os artigos definidos e indefinidos
+  - Formar o plural dos substantivos
+  - Conhecer os tipos de café italianos
+  - Entender o ritual do café no balcão
+parole:
+  - { it: il bar, pt: o bar / a cafeteria }
+  - { it: il banco, pt: o balcão }
+  - { it: la cassa, pt: o caixa }
+  - { it: lo scontrino, pt: o recibo / a notinha }
+  - { it: il caffè, pt: o café (espresso) }
+  - { it: il latte, pt: o leite }
+  - { it: la tazzina, pt: a xicrinha }
+  - { it: il bicchiere, pt: o copo }
+  - { it: lo zucchero, pt: o açúcar }
+  - { it: il cornetto / la brioche, pt: o croissant }
+  - { it: "Quant'è?", pt: Quanto é? }
+  - { it: "per favore", pt: por favor }
+  - { it: buono / buona, pt: bom / boa, gostoso / gostosa }

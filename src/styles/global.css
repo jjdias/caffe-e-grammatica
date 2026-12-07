@@ -407,7 +407,12 @@ a.tappa:hover {
   color: var(--espresso);
   font-size: 1.05rem;
 }
-.unita-info > span:not(.barra) {
+.etichetta-sopra {
+  align-self: flex-start;
+  margin-bottom: 0.2rem;
+  font-size: 0.7rem;
+}
+.unita-info > span:not(.barra):not(.etichetta) {
   font-size: 0.9rem;
   color: var(--testo-tenue);
 }
