@@ -1,0 +1,29 @@
+livello: a2
+numero: 9
+titolo: Ci penso io!
+sottotitolo: Um domingo de mudança na torrefação com o Rinaldi, as compras para o aniversário do Júlio e as feiras de Milano.
+stato: bozza
+grammatica:
+  - Ci de lugar (ci vado, ci abito)
+  - Ci em expressões (ci penso io, ci credo, ci vuole / ci vogliono)
+  - Ne de quantidade (ne voglio due, non ne ho)
+  - Ne com o passato prossimo (ne ho comprati tre)
+obiettivi:
+  - Falar de um lugar sem repeti-lo (ci vado domani)
+  - Falar de quantidades sem repetir a coisa (ne prendo un chilo)
+  - Oferecer ajuda e assumir uma tarefa (ci penso io!)
+  - Organizar as compras para uma festa
+  - Conhecer as feiras e os mercados de Milano
+parole:
+  - { it: ci penso io, pt: deixa comigo }
+  - { it: ci vuole / ci vogliono, pt: é preciso / leva (tempo) }
+  - { it: il trasloco, pt: a mudança }
+  - { it: spostare, pt: mudar de lugar }
+  - { it: lo scaffale, pt: a estante, a prateleira }
+  - { it: la scatola, pt: a caixa }
+  - { it: pesante, pt: pesado }
+  - { it: la bancarella, pt: a barraca de feira }
+  - { it: il mercato rionale, pt: a feira do bairro }
+  - { it: un etto, pt: cem gramas }
+  - { it: una dozzina, pt: uma dúzia }
+  - { it: la fiera, pt: a feira (de exposições) }

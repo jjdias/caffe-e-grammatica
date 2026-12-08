@@ -1,0 +1,28 @@
+livello: a2
+numero: 8
+titolo: Al posto tuo…
+sottotitolo: A Chiara apresenta o Luca, que não toma café, e a Sofia pede conselhos amorosos na torrefação.
+stato: bozza
+grammatica:
+  - Condicional presente dos verbos regulares
+  - Condicional dos verbos irregulares (vorrei, potrei, dovrei…)
+  - Usos do condicional (cortesia, desejo, conselho, notícia não confirmada)
+obiettivi:
+  - Pedir coisas com educação (vorrei, potresti…?)
+  - Expressar desejos (mi piacerebbe…)
+  - Dar e pedir conselhos (al posto tuo…, dovresti…)
+  - Convidar alguém (ti andrebbe…?)
+  - Entender os gestos mais comuns dos italianos
+parole:
+  - { it: al posto tuo, pt: no seu lugar }
+  - { it: il consiglio, pt: o conselho }
+  - { it: consigliare, pt: aconselhar }
+  - { it: mi piacerebbe, pt: eu gostaria }
+  - { it: "ti andrebbe di…?", pt: "você toparia…? / teria vontade de…?" }
+  - { it: il fidanzato / la fidanzata, pt: o namorado / a namorada }
+  - { it: innamorarsi, pt: apaixonar-se }
+  - { it: timido, pt: tímido }
+  - { it: il coraggio, pt: a coragem }
+  - { it: magari, pt: quem sabe / tomara }
+  - { it: il gesto, pt: o gesto }
+  - { it: la camomilla, pt: o chá de camomila }

@@ -1,0 +1,27 @@
+livello: a2
+numero: 5
+titolo: Mentre aspettavo il tram
+sottotitolo: Um dia em que tudo deu errado, a bolsa da Olga e as notícias de crônica policial.
+stato: bozza
+grammatica:
+  - Imperfetto × passato prossimo (cenário e fato)
+  - Mentre + imperfetto, quando + passato prossimo
+  - Verbos que mudam de sentido (sapevo / ho saputo, conoscevo / ho conosciuto)
+obiettivi:
+  - Contar um acontecimento do passado com o cenário e os fatos
+  - Dizer o que eu estava fazendo quando algo aconteceu
+  - Contar um pequeno incidente e fazer uma denúncia
+  - Ler uma notícia simples de jornal
+parole:
+  - { it: mentre, pt: enquanto }
+  - { it: all'improvviso, pt: de repente }
+  - { it: a un certo punto, pt: em certo momento }
+  - { it: la fermata, pt: o ponto (de ônibus/bonde) }
+  - { it: la borsa, pt: a bolsa }
+  - { it: il portafoglio, pt: a carteira }
+  - { it: rubare, pt: roubar }
+  - { it: il ladro, pt: o ladrão }
+  - { it: fare la denuncia, pt: registrar queixa / fazer B.O. }
+  - { it: la sveglia, pt: o despertador }
+  - { it: macchiarsi, pt: manchar-se }
+  - { it: la notizia, pt: a notícia }

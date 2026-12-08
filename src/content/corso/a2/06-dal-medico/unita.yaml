@@ -1,0 +1,30 @@
+livello: a2
+numero: 6
+titolo: Dal medico
+sottotitolo: O Júlio pega uma gripe, todos dão ordens a ele, e a médica de família manda dizer "trentatré".
+stato: bozza
+grammatica:
+  - Imperativo informal (tu, noi, voi)
+  - Imperativo negativo (non + infinito)
+  - Imperativo formal (Lei)
+  - Imperativo com pronomes (dimmi, prendilo)
+  - As partes do corpo
+obiettivi:
+  - Dar e entender instruções, conselhos e ordens
+  - Dizer o que dói e descrever sintomas
+  - Marcar uma consulta e falar com o médico de família
+  - Entender as instruções de um remédio na farmácia
+  - Conhecer o sistema de saúde italiano (SSN)
+parole:
+  - { it: la febbre, pt: a febre }
+  - { it: il raffreddore, pt: o resfriado }
+  - { it: l'influenza, pt: a gripe }
+  - { it: la tosse, pt: a tosse }
+  - { it: mi fa male la testa, pt: estou com dor de cabeça }
+  - { it: la gola, pt: a garganta }
+  - { it: lo stomaco, pt: o estômago }
+  - { it: la schiena, pt: as costas }
+  - { it: il medico di base, pt: o médico de família (clínico geral) }
+  - { it: la ricetta, pt: a receita médica }
+  - { it: la medicina, pt: o remédio }
+  - { it: guarire, pt: sarar }

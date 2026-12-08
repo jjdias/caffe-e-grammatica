@@ -1,0 +1,28 @@
+livello: a2
+numero: 7
+titolo: Che cosa farai?
+sottotitolo: A Sofia lê o futuro na borra do café, e o réveillon na casa da Chiara traz promessas e um mistério.
+stato: bozza
+grammatica:
+  - Futuro simples dos verbos regulares
+  - Futuro dos verbos irregulares (sarò, avrò, andrò, farò…)
+  - Usos do futuro (planos, previsões, probabilidade)
+  - Quando e se + futuro
+obiettivi:
+  - Falar dos meus planos para as férias e para o ano novo
+  - Fazer previsões
+  - Fazer suposições sobre o presente (sarà Luca!)
+  - Conhecer o Natal e o Capodanno italianos
+parole:
+  - { it: domani / dopodomani, pt: amanhã / depois de amanhã }
+  - { it: fra / tra una settimana, pt: daqui a uma semana }
+  - { it: l'anno prossimo, pt: o ano que vem }
+  - { it: il proposito, pt: a resolução de ano novo }
+  - { it: le feste, pt: as festas de fim de ano }
+  - { it: la vigilia, pt: a véspera }
+  - { it: il cenone, pt: a ceia }
+  - { it: il panettone, pt: o panetone }
+  - { it: il presepe, pt: o presépio }
+  - { it: i fondi del caffè, pt: a borra do café }
+  - { it: indovinare, pt: adivinhar }
+  - { it: "Auguri!", pt: "Felicidades! / Boas festas!" }
