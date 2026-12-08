@@ -148,7 +148,7 @@ a:hover {
   color: #fff;
   text-decoration: underline;
 }
-@media (max-width: 420px) {
+@media (max-width: 540px) {
   .testata-interna {
     flex-wrap: wrap;
     justify-content: center;

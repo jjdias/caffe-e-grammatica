@@ -115,9 +115,35 @@ O A2 cobre o segundo ano do casal, de setembro a julho. Júlio começa a trabalh
 
 **Revisões ("Facciamo il punto"):** depois das unidades 4, 9 e 14.
 
-### Prévia de B1
+## 4c. Conteúdo do B1 (o terceiro ano: a prova)
 
-- **B1:** congiuntivo, período hipotético, discurso indireto, passato remoto (só reconhecimento). Júlio se prepara para o exame B1 de cidadania. O final da trilha é a prova.
+O B1 cobre o terceiro ano do casal, de setembro a julho. O Rinaldi propõe ao Júlio que um dia assuma a torrefação; o Júlio estuda para o **exame B1 de cidadania** (CILS B1 Cittadinanza ou equivalente) e, no fim, envia o pedido. O final da trilha é a prova.
+
+**Regras do nível:**
+- As **instruções dos exercícios ficam em italiano** (a explicação gramatical continua em PT).
+- Textos mais longos (200–350 palavras), com mais registro formal (cartas, e-mails, documentos).
+- O vocabulário fora do nível continua explicado nos quadros, mas com menos glosas.
+
+**Personagens:** os mesmos do A2. Tommaso (padeiro de via Paolo Sarpi) é o namorado da Sofia; o irmão da Chiara continua sendo o Matteo do A1. Entram o **signor Ferraris** (gerente do banco) e a **nonna Rosalia** (avó da Sofia, de Palermo).
+
+| # | Título | Gramática | Histórias | L'Italia e gli italiani |
+|---|---|---|---|---|
+| 1 | **Si riparte!** | Revisão do A2; *trapassato prossimo* (uso ativo) | A volta das férias em Palermo; a proposta do Rinaldi | As botteghe storiche de Milano |
+| 2 | **Credo che sia una buona idea** | Congiuntivo presente (formas regulares, *essere, avere*); verbos de opinião | Júlio pede a opinião de todos; as dúvidas da Heloise | As pequenas empresas e o *Made in Italy* |
+| 3 | **Spero che vada tutto bene** | Congiuntivo presente irregular; vontade, emoção, dúvida; *bisogna che, è importante che* | A inscrição no exame; a Chiara e o Luca vão se casar | As certificações de italiano (CILS, CELI, PLIDA) |
+| 4 | **Prima che sia troppo tardi** | Congiuntivo com conjunções (*benché, perché, prima che, a meno che, purché*); congiuntivo passato | O susto do Rinaldi; o plano para a torrefação | Abrir um negócio na Itália |
+| 5 | **Pensavo che fosse più facile** | Congiuntivo imperfetto e trapassato; concordância dos tempos | No banco com o signor Ferraris; a Heloise procura a vila do bisavô em Treviso | O Vêneto e a emigração para o Brasil |
+| 6 | **Se avessi più tempo…** | Período hipotético (real e possível) | Trabalho + estudo: o Júlio no limite; sonhos em voz alta | Os italianos e a sorte (*Superenalotto*, *Gratta e vinci*) |
+| 7 | **Se l'avessi saputo…** | Condicional passado; período hipotético irreal | O pedido gigante que deu errado; o casamento da Chiara | Superstição e *scaramanzia* |
+| 8 | **Mi ha detto che…** | Discurso indireto | A fofoca no prédio da signora Pina; o recado mal entendido | O condomínio italiano e a assembleia |
+| 9 | **Il caffè viene tostato a mano** | Voz passiva (*essere, venire, andare*); *si* passivante | Viagem a Trieste, o porto do café | Trieste, capital do café |
+| 10 | **C'era una volta** | Passato remoto (reconhecimento e formas mais comuns) | A nonna Rosalia conta uma lenda siciliana; o diário do pai do Rinaldi | Fábulas e literatura: Pinocchio, Calvino |
+| 11 | **Una volta finito il lavoro…** | Formas implícitas: gerúndio, infinitivo passado, particípio | A reta final de estudos; simulados com a professora Ferri | A escola e a universidade na Itália |
+| 12 | **Le scrivo per…** | Carta e e-mail formal; conectivos (*tuttavia, quindi, infatti*); *fare* + infinitivo | O Júlio escreve ao Comune e ao fornecedor; a reclamação | Escrever para a administração pública: fórmulas e PEC |
+| 13 | **L'esame** | Estratégias de prova: compreensão, escrita, oral | O dia do exame B1 | Como funciona o exame B1 de cidadania |
+| 14 | **Cittadino italiano** | Revisão geral do B1 | O resultado; o pedido enviado; "Torrefazione Rinaldi & Pereira" | Ser cidadão: a Constituição, direitos e deveres, o juramento |
+
+**Revisões ("Facciamo il punto"):** depois das unidades 4, 9 e 14.
 
 ## 5. Guia de estilo de escrita
 

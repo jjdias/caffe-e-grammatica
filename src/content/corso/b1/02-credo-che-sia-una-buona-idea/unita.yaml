@@ -1,0 +1,28 @@
+livello: b1
+numero: 2
+titolo: Credo che sia una buona idea
+sottotitolo: O Júlio pede a opinião de todos sobre a proposta do Rinaldi. Chegou o congiuntivo.
+stato: bozza
+grammatica:
+  - Congiuntivo presente dos verbos regulares
+  - Congiuntivo presente de essere e avere
+  - Verbos de opinião + che + congiuntivo (credo che, penso che, mi sembra che)
+  - Mesmo sujeito → di + infinito (penso di accettare)
+obiettivi:
+  - Dar a minha opinião e perguntar a dos outros
+  - Expressar concordância, discordância e dúvida
+  - Discutir vantagens e desvantagens de uma decisão
+  - Conhecer as pequenas empresas italianas e o Made in Italy
+parole:
+  - { it: secondo me, pt: na minha opinião }
+  - { it: il parere, pt: o parecer, a opinião }
+  - { it: essere d'accordo, pt: concordar }
+  - { it: il rischio / rischioso, pt: o risco / arriscado }
+  - { it: l'occasione, pt: a oportunidade }
+  - { it: il vantaggio, pt: a vantagem }
+  - { it: lo svantaggio, pt: a desvantagem }
+  - { it: il mutuo / il prestito, pt: o financiamento / o empréstimo }
+  - { it: guadagnare, pt: ganhar (dinheiro) }
+  - { it: ritenere, pt: considerar, achar }
+  - { it: dubitare, pt: duvidar }
+  - { it: la scelta, pt: a escolha }

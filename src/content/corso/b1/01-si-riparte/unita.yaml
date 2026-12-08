@@ -1,0 +1,27 @@
+livello: b1
+numero: 1
+titolo: Si riparte!
+sottotitolo: A volta das férias em Palermo, uma revisão do A2 e uma proposta que muda tudo.
+stato: bozza
+grammatica:
+  - Revisão dos tempos do passado (passato prossimo, imperfetto)
+  - Trapassato prossimo (forma e uso ativo)
+  - Dopo che, non… mai, già com o trapassato
+obiettivi:
+  - Contar uma viagem ordenando os fatos no tempo
+  - Dizer o que eu já tinha (ou nunca tinha) feito antes
+  - Entender e discutir uma proposta de trabalho
+  - Conhecer as botteghe storiche de Milano
+parole:
+  - { it: riprendere, pt: retomar }
+  - { it: la proposta, pt: a proposta }
+  - { it: il socio, pt: o sócio }
+  - { it: andare in pensione, pt: aposentar-se }
+  - { it: l'erede, pt: o herdeiro }
+  - { it: l'attività, pt: o negócio, o estabelecimento }
+  - { it: gestire, pt: administrar }
+  - { it: fidarsi di, pt: confiar em }
+  - { it: la bottega, pt: a loja, a oficina artesanal }
+  - { it: "ci devo pensare", pt: preciso pensar }
+  - { it: all'improvviso, pt: de repente }
+  - { it: commosso, pt: emocionado }

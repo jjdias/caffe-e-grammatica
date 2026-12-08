@@ -1,0 +1,28 @@
+livello: b1
+numero: 3
+titolo: Spero che vada tutto bene
+sottotitolo: O Júlio se inscreve no exame de cidadania, e a Chiara e o Luca anunciam que vão se casar.
+stato: bozza
+grammatica:
+  - Congiuntivo presente dos verbos irregulares (vada, faccia, possa, venga…)
+  - Congiuntivo depois de verbos de vontade (voglio che, preferisco che)
+  - Congiuntivo depois de emoções (spero che, ho paura che, sono contento che)
+  - Expressões impessoais (bisogna che, è importante che, è meglio che)
+obiettivi:
+  - Expressar desejos, esperanças e medos sobre os outros
+  - Dar recomendações (è importante che tu…)
+  - Inscrever-se num curso ou num exame
+  - Conhecer as certificações de italiano
+parole:
+  - { it: iscriversi, pt: inscrever-se }
+  - { it: l'iscrizione, pt: a inscrição }
+  - { it: la scadenza, pt: o prazo }
+  - { it: la sessione, pt: a sessão (de exame) }
+  - { it: la prova, pt: a prova }
+  - { it: il fidanzamento, pt: o noivado }
+  - { it: sposarsi, pt: casar-se }
+  - { it: il testimone, pt: a testemunha, o padrinho de casamento }
+  - { it: la cerimonia, pt: a cerimônia }
+  - { it: augurarsi, pt: desejar, esperar }
+  - { it: temere, pt: temer }
+  - { it: è ora che…, pt: já é hora de… }

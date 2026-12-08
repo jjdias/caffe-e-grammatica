@@ -1,0 +1,27 @@
+livello: b1
+numero: 4
+titolo: Prima che sia troppo tardi
+sottotitolo: Um susto no hospital, a decisão de pôr tudo no papel e o primeiro encontro com o contador.
+stato: bozza
+grammatica:
+  - Conjunções + congiuntivo (benché, perché, affinché, prima che, a meno che, purché, senza che)
+  - Prima di, per, senza + infinitivo (mesmo sujeito)
+  - Congiuntivo passato (abbia deciso, sia arrivato)
+obiettivi:
+  - Expressar concessão, finalidade e condição
+  - Falar de algo que já aconteceu, com opinião ou emoção
+  - Entender as etapas para abrir ou assumir um negócio
+  - Conversar com um profissional (contador, médico) usando o Lei
+parole:
+  - { it: lo spavento, pt: o susto }
+  - { it: il pronto soccorso, pt: o pronto-socorro }
+  - { it: ricoverare, pt: internar }
+  - { it: dimettere, pt: dar alta }
+  - { it: il commercialista, pt: o contador }
+  - { it: la società, pt: a sociedade, a empresa }
+  - { it: la quota, pt: a cota, a participação }
+  - { it: la partita IVA, pt: o registro fiscal de autônomo ou empresa (≈ CNPJ) }
+  - { it: firmare, pt: assinar }
+  - { it: il contratto, pt: o contrato }
+  - { it: nonostante, pt: apesar de }
+  - { it: sistemare, pt: arrumar, resolver }

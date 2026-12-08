@@ -34,7 +34,7 @@ export const PERSONAGGI = [
   {
     nome: 'Sofia',
     emoji: '👩🏽‍🍳',
-    descrizione: 'Barista siciliana de Palermo e colega de trabalho do Júlio (no A2). Fala rápido e ri alto.',
+    descrizione: 'Barista siciliana de Palermo e colega de trabalho do Júlio (a partir do A2). Fala rápido, ri alto e lê o futuro na borra do café.',
   },
   {
     nome: 'Luca',
