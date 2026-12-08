@@ -1,0 +1,25 @@
+livello: a2
+numero: 2
+titolo: Cerco lavoro
+sottotitolo: Um telefonema difícil, uma entrevista nada comum e o primeiro emprego do Júlio na Itália.
+stato: bozza
+grammatica:
+  - Pronomes diretos (mi, ti, lo, la, ci, vi, li, le)
+  - Posição do pronome (antes do verbo, depois do infinitivo)
+  - Pronomes com o passato prossimo (l'ho vista, li ho presi)
+obiettivi:
+  - Evitar repetições usando os pronomes (Il curriculum? Lo porto domani.)
+  - Telefonar para uma empresa e marcar uma entrevista
+  - Responder às perguntas de uma entrevista de emprego
+  - Conhecer o mundo do trabalho na Itália
+parole:
+  - { it: l'annuncio, pt: o anúncio }
+  - { it: il colloquio, pt: a entrevista }
+  - { it: il datore di lavoro, pt: o empregador }
+  - { it: assumere, pt: contratar }
+  - { it: il contratto, pt: o contrato }
+  - { it: il periodo di prova, pt: o período de experiência }
+  - { it: lo stipendio, pt: o salário }
+  - { it: "a tempo pieno / part-time", pt: em tempo integral / meio período }
+  - { it: il turno, pt: o turno }
+  - { it: "Pronto?", pt: Alô? }

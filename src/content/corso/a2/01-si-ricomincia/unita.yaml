@@ -1,0 +1,26 @@
+livello: a2
+numero: 1
+titolo: Si ricomincia!
+sottotitolo: Um ano depois, o Júlio volta à escola, conta o verão e decide procurar trabalho.
+stato: bozza
+grammatica:
+  - Revisão do presente e do passato prossimo
+  - Già, appena, ancora, non… ancora
+  - Da + tempo (studio italiano da un anno), fa e per
+obiettivi:
+  - Contar o que fiz nas férias
+  - Dizer há quanto tempo faço algo (abito a Milano da un anno)
+  - Dizer o que já fiz e o que ainda não fiz
+  - Escrever um currículo simples em italiano
+  - Conhecer o rientro de setembro
+parole:
+  - { it: il rientro, pt: a volta (das férias) }
+  - { it: "da quanto tempo?", pt: há quanto tempo? }
+  - { it: già / appena, pt: já / acabou de }
+  - { it: non… ancora, pt: ainda não }
+  - { it: il curriculum (CV), pt: o currículo }
+  - { it: l'esperienza, pt: a experiência }
+  - { it: il lavoro / il posto di lavoro, pt: o trabalho / o emprego }
+  - { it: il colloquio, pt: a entrevista (de emprego) }
+  - { it: "i buoni propositi", pt: as boas intenções (de ano novo) }
+  - { it: disoccupato, pt: desempregado }

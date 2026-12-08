@@ -26,4 +26,14 @@ export const PERSONAGGI = [
     emoji: '👵🏻',
     descrizione: 'A portinaia do prédio. Sabe tudo de todos e só aceita ser tratada por "Lei".',
   },
+  {
+    nome: 'Gianni Rinaldi',
+    emoji: '👴🏻',
+    descrizione: 'Dono de uma torrefação antiga em Milano (no A2). Rabugento por fora, generoso por dentro.',
+  },
+  {
+    nome: 'Sofia',
+    emoji: '👩🏽‍🍳',
+    descrizione: 'Barista siciliana de Palermo e colega de trabalho do Júlio (no A2). Fala rápido e ri alto.',
+  },
 ];

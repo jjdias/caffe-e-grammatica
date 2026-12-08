@@ -1,0 +1,25 @@
+livello: a2
+numero: 3
+titolo: In torrefazione
+sottotitolo: O primeiro dia de trabalho, a primeira torra… e o primeiro desastre.
+stato: bozza
+grammatica:
+  - Pronomes indiretos (mi, ti, gli, le, ci, vi, gli)
+  - Direto ou indireto? (lo vedo × gli parlo)
+  - Verbos que pedem a + pessoa (dare, dire, spiegare, telefonare, chiedere…)
+obiettivi:
+  - Usar os pronomes indiretos (Le telefono, gli dico)
+  - Distinguir pronome direto e indireto
+  - Explicar, pedir e agradecer no trabalho
+  - Conhecer os cafés regionais da Itália
+parole:
+  - { it: tostare / la tostatura, pt: torrar / a torra }
+  - { it: il chicco, pt: o grão }
+  - { it: la miscela, pt: o blend }
+  - { it: il sacco, pt: a saca }
+  - { it: il grembiule, pt: o avental }
+  - { it: il / la collega, pt: o / a colega }
+  - { it: il capo, pt: o chefe }
+  - { it: spiegare, pt: explicar }
+  - { it: insegnare, pt: ensinar }
+  - { it: bruciato, pt: queimado }

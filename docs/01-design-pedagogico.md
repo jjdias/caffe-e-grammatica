@@ -90,9 +90,33 @@ Depois: `dettato` (ditado com áudio) e `abbina-audio`.
 
 **Revisões ("Facciamo il punto"):** depois das unidades 4, 9 e 14.
 
-### Prévia de A2 e B1
+## 4b. Conteúdo do A2 (o segundo ano em Milano)
 
-- **A2:** imperfetto, contraste com o passato prossimo, futuro, condizionale, pronomes diretos e indiretos, *ci* e *ne*. Júlio trabalha, faz amigos e enfrenta a burocracia da cidadania.
+O A2 cobre o segundo ano do casal, de setembro a julho. Júlio começa a trabalhar numa **torrefação** (o fio do café continua), faz amigos italianos e começa a juntar os documentos da cidadania. A turma da professoressa Ferri continua (Mei, Olga, Carlos).
+
+**Personagens novos:** Gianni Rinaldi (60 e poucos anos, dono da Torrefazione Rinaldi, rabugento e generoso), Sofia (26, siciliana de Palermo, barista e colega do Júlio), Luca (namorado novo da Chiara, aparece a partir da U8).
+
+| # | Título | Gramática | Histórias | L'Italia e gli italiani |
+|---|---|---|---|---|
+| 1 | **Si ricomincia!** | Revisão do presente e do passato prossimo; *già, appena, ancora*; *da* + tempo (*studio italiano da un anno*) | A volta às aulas; o currículo do Júlio | O *rientro* de setembro |
+| 2 | **Cerco lavoro** | Pronomes diretos (*lo, la, li, le*), concordância do particípio (*l'ho vista*) | O anúncio da torrefação; a entrevista com o Rinaldi | Trabalho na Itália: CV europeu, contratos, *raccomandazione* |
+| 3 | **In torrefazione** | Pronomes indiretos (*mi, ti, gli, le, ci, vi*) e verbos como *dare, dire, mandare, spiegare* | O primeiro dia; a Sofia ensina o Júlio a torrar | Os cafés regionais da Itália |
+| 4 | **Quando ero piccolo** | Imperfetto: forma e usos (descrição, hábito no passado) | A infância do Júlio na fazenda; o Rinaldi e a Milano dos anos 70 | A Itália dos avós: o *boom* econômico e a emigração |
+| 5 | **Mentre aspettavo il tram** | Imperfetto × passato prossimo | Um dia em que tudo deu errado; o assalto à bolsa da Olga | A Itália e os jornais, *cronaca* |
+| 6 | **Dal medico** | Imperativo (*tu, voi, Lei*) e partes do corpo | Júlio fica doente; o médico de família | O SSN, a *tessera sanitaria*, a farmácia |
+| 7 | **Che cosa farai?** | Futuro simples (e futuro de probabilidade) | Planos de Ano-Novo; a cartomante da Sofia | O Natal e o Capodanno italianos |
+| 8 | **Al posto tuo…** | Condicional presente (cortesia, desejo, conselho) | A Chiara apresenta o Luca; conselhos amorosos | O italiano e a gestualidade |
+| 9 | **Ci penso io!** | *Ci* e *ne* | Mudança de móveis com o Rinaldi; compras para a festa | Feiras e mercados (Fiera di Milano, Salone del Mobile) |
+| 10 | **Te lo spiego io** | Pronomes combinados (*me lo, glielo…*) | O Júlio ensina a Sofia a fazer café coado; a moka quebrada | Presentes e etiqueta |
+| 11 | **Il più buono del mondo** | Comparativos e superlativos (*più… di/che, migliore, -issimo*) | Concurso de café em Milano; o Brasil × a Itália | Os italianos e o futebol |
+| 12 | **Stiamo lavorando!** | *Stare* + gerúndio, *stare per*; *si* impessoal | A torrefação em reforma; a Heloise trabalha de casa | O trabalho remoto e a *pausa pranzo* |
+| 13 | **Le carte per la cittadinanza** | Pronomes relativos (*che, cui, quello che*) | Juntar certidões, apostila e traduções; o consulado | A burocracia italiana e os *patronati* |
+| 14 | **Un anno da ricordare** | Revisão geral do A2 (e reconhecimento do *trapassato prossimo*) | O fim do curso A2; o Júlio passa no exame | As férias de verão no Sul |
+
+**Revisões ("Facciamo il punto"):** depois das unidades 4, 9 e 14.
+
+### Prévia de B1
+
 - **B1:** congiuntivo, período hipotético, discurso indireto, passato remoto (só reconhecimento). Júlio se prepara para o exame B1 de cidadania. O final da trilha é a prova.
 
 ## 5. Guia de estilo de escrita
