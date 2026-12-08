@@ -1,0 +1,27 @@
+livello: a2
+numero: 14
+titolo: Un anno da ricordare
+sottotitolo: O exame de fim de curso, a despedida antes das férias e um verão no Sul. Fim do A2!
+stato: bozza
+grammatica:
+  - Revisão geral dos tempos verbais do A2
+  - Revisão geral dos pronomes (diretos, indiretos, combinados, ci, ne)
+  - Trapassato prossimo (reconhecimento)
+obiettivi:
+  - Contar o meu ano, misturando todos os tempos do A2
+  - Falar do que eu já tinha feito antes de um momento no passado
+  - Despedir-me e desejar boas férias
+  - Conhecer as férias de verão italianas e o Ferragosto
+parole:
+  - { it: l'esame, pt: o exame }
+  - { it: superare / passare un esame, pt: passar numa prova }
+  - { it: il voto, pt: a nota }
+  - { it: le ferie, pt: as férias (do trabalho) }
+  - { it: Ferragosto, pt: o feriado de 15 de agosto }
+  - { it: l'ombrellone, pt: o guarda-sol }
+  - { it: il lido, pt: a praia particular com serviços }
+  - { it: chiuso per ferie, pt: fechado para férias }
+  - { it: salutarsi, pt: despedir-se }
+  - { it: "Buone vacanze!", pt: Boas férias! }
+  - { it: mancare, pt: fazer falta }
+  - { it: ricordare, pt: lembrar }

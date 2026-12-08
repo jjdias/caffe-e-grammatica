@@ -1,0 +1,28 @@
+livello: a2
+numero: 12
+titolo: Stiamo lavorando!
+sottotitolo: A torrefação em reforma, a Heloise trabalhando de casa e a pausa para o almoço dos milaneses.
+stato: bozza
+grammatica:
+  - Stare + gerúndio (sto lavorando)
+  - Gerúndios irregulares (facendo, dicendo, bevendo)
+  - Stare per + infinitivo (sto per uscire)
+  - Si impessoal (si lavora, si vendono)
+obiettivi:
+  - Dizer o que estou fazendo neste momento
+  - Dizer que algo está prestes a acontecer
+  - Falar de regras e costumes (in Italia si mangia alle otto)
+  - Conhecer o trabalho remoto e a pausa pranzo na Itália
+parole:
+  - { it: i lavori, pt: a obra }
+  - { it: ristrutturare, pt: reformar }
+  - { it: l'operaio, pt: o operário }
+  - { it: il rumore, pt: o barulho }
+  - { it: la polvere, pt: a poeira }
+  - { it: lo smart working, pt: o trabalho remoto }
+  - { it: la riunione, pt: a reunião }
+  - { it: la videochiamata, pt: a videochamada }
+  - { it: la scadenza, pt: o prazo }
+  - { it: la pausa pranzo, pt: a pausa do almoço }
+  - { it: la schiscetta, pt: a marmita (em Milano) }
+  - { it: stare per, pt: estar prestes a }

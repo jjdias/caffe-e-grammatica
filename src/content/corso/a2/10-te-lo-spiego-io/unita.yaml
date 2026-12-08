@@ -1,0 +1,28 @@
+livello: a2
+numero: 10
+titolo: Te lo spiego io
+sottotitolo: O Júlio ensina a Sofia a fazer café coado, a moka gigante quebra e um presente de agradecimento para o Rinaldi.
+stato: bozza
+grammatica:
+  - Pronomes combinados (me lo, te lo, glielo, ce lo, ve lo)
+  - Combinados com ne (me ne, gliene)
+  - Posição dos combinados (com infinitivo e imperativo)
+  - Combinados no passato prossimo (te l'ho detto, gliel'ho data)
+obiettivi:
+  - Explicar, emprestar e dar coisas sem repetições (te lo spiego, glielo presto)
+  - Oferecer e aceitar ajuda (te lo faccio io?)
+  - Dar e receber presentes
+  - Conhecer a etiqueta italiana dos presentes
+parole:
+  - { it: spiegare, pt: explicar }
+  - { it: prestare, pt: emprestar }
+  - { it: restituire, pt: devolver }
+  - { it: regalare, pt: dar de presente }
+  - { it: il regalo, pt: o presente }
+  - { it: aggiustare, pt: consertar }
+  - { it: rompersi, pt: quebrar }
+  - { it: la guarnizione, pt: a borracha de vedação }
+  - { it: il filtro, pt: o filtro }
+  - { it: versare, pt: despejar }
+  - { it: il pacchetto, pt: o pacote }
+  - { it: incartare, pt: embrulhar }

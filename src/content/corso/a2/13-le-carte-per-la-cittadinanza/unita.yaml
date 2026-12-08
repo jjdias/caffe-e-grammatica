@@ -1,0 +1,28 @@
+livello: a2
+numero: 13
+titolo: Le carte per la cittadinanza
+sottotitolo: Certidões, apostilas, traduções juramentadas e um patronato. O Júlio começa a juntar os documentos da cidadania.
+stato: bozza
+grammatica:
+  - Pronome relativo che (sujeito e objeto)
+  - Pronome relativo cui com preposição (di cui, in cui, con cui, a cui)
+  - Quello che (o que)
+  - Il quale, la quale (reconhecimento)
+obiettivi:
+  - Ligar frases sem repetir palavras (il documento che…)
+  - Explicar e pedir informações num escritório
+  - Entender uma lista de documentos
+  - Conhecer os passos da cidadania por casamento e os patronati
+parole:
+  - { it: la cittadinanza, pt: a cidadania }
+  - { it: la domanda, pt: o pedido, o requerimento (e a pergunta) }
+  - { it: il certificato, pt: a certidão, o atestado }
+  - { it: l'atto di nascita, pt: a certidão de nascimento }
+  - { it: il casellario giudiziale, pt: os antecedentes criminais }
+  - { it: l'apostille, pt: a apostila de Haia }
+  - { it: la traduzione giurata, pt: a tradução juramentada }
+  - { it: il patronato, pt: o patronato (escritório de assistência) }
+  - { it: la marca da bollo, pt: o selo fiscal }
+  - { it: la ricevuta, pt: o recibo, o comprovante }
+  - { it: compilare, pt: preencher (um formulário) }
+  - { it: la pratica, pt: o processo (burocrático) }

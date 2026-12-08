@@ -1,0 +1,28 @@
+livello: a2
+numero: 11
+titolo: Il più buono del mondo
+sottotitolo: Brasil contra Itália na torrefação, o concurso de café em Milano e a paixão italiana pelo futebol.
+stato: bozza
+grammatica:
+  - Comparativo de superioridade e inferioridade (più / meno… di / che)
+  - Comparativo de igualdade (così… come, tanto… quanto)
+  - Superlativo relativo (il più… di) e absoluto (-issimo)
+  - Formas irregulares (migliore, peggiore, meglio, peggio, ottimo, pessimo)
+obiettivi:
+  - Comparar pessoas, lugares e coisas
+  - Dizer qual é o melhor, o pior, o mais…
+  - Descrever sabores e aromas do café
+  - Conversar sobre futebol
+parole:
+  - { it: migliore / peggiore, pt: melhor / pior (adjetivo) }
+  - { it: meglio / peggio, pt: melhor / pior (advérbio) }
+  - { it: il concorso, pt: o concurso }
+  - { it: la giuria, pt: o júri }
+  - { it: il premio, pt: o prêmio }
+  - { it: vincere (vinto), pt: vencer, ganhar }
+  - { it: perdere (perso), pt: perder }
+  - { it: amaro, pt: amargo }
+  - { it: acido, pt: ácido }
+  - { it: il sapore, pt: o sabor }
+  - { it: la squadra, pt: o time }
+  - { it: la partita, pt: a partida, o jogo }
