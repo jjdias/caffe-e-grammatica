@@ -1151,3 +1151,116 @@ select:disabled {
 .pal-da-rivedere ul {
   margin-top: 0.3rem;
 }
+
+/* Palestra, fase 2: estatísticas e etiquetas */
+.pal-statistiche[hidden] {
+  display: none;
+}
+.pal-statistiche {
+  margin-top: 1.25rem;
+}
+.pal-statistiche h2 {
+  margin-top: 0;
+}
+.pal-lista-unita .pal-titolo {
+  flex: 1;
+  min-width: 0;
+}
+.pal-stat {
+  flex: none;
+  font-size: 0.8rem;
+  color: var(--testo-tenue);
+  white-space: nowrap;
+}
+.pal-stat-sintesi {
+  margin: 0 0 0.6rem;
+}
+.pal-tabella {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.pal-tabella th,
+.pal-tabella td {
+  padding: 0.4rem 0.5rem;
+  border-bottom: 1px solid var(--bordo);
+  text-align: left;
+}
+.pal-tabella thead th {
+  font-size: 0.82rem;
+  color: var(--testo-tenue);
+}
+.pal-tabella tbody th {
+  font-weight: 600;
+}
+.pal-tabella td {
+  white-space: nowrap;
+}
+.pal-mai {
+  color: var(--testo-tenue);
+}
+.pal-mai th {
+  font-weight: 400;
+}
+.pal-perc {
+  --p: 0%;
+  display: inline-block;
+  min-width: 4.2rem;
+  padding: 0.05rem 0.45rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  background: linear-gradient(90deg, var(--c) var(--p), var(--cc) var(--p));
+}
+.pal-alto {
+  --c: #bfe3cd;
+  --cc: var(--verde-chiaro);
+  color: var(--verde);
+}
+.pal-medio {
+  --c: #f5dc9a;
+  --cc: var(--giallo-chiaro);
+  color: var(--giallo);
+}
+.pal-basso {
+  --c: #f3c3be;
+  --cc: var(--rosso-chiaro);
+  color: var(--rosso);
+}
+.pal-nuova {
+  background: var(--blu-chiaro);
+  color: #24508f;
+  margin-left: 0.3rem;
+}
+.pal-revisione {
+  background: var(--verde-chiaro);
+  color: var(--verde);
+  margin-left: 0.3rem;
+}
+.pal-prossimo:empty {
+  display: none;
+}
+.pal-stat-card {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--testo-tenue);
+}
+.pal-stat-card[hidden] {
+  display: none;
+}
+@media (max-width: 480px) {
+  .pal-tabella {
+    font-size: 0.85rem;
+  }
+  .pal-tabella th,
+  .pal-tabella td {
+    padding: 0.35rem 0.25rem;
+  }
+  .pal-tabella thead th {
+    font-size: 0.72rem;
+  }
+  .pal-perc {
+    min-width: 3rem;
+    padding: 0.05rem 0.3rem;
+  }
+}

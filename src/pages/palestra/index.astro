@@ -1,14 +1,23 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { url, LIVELLI, unitaDelLivello } from '../../lib/corso';
+import { bancoDelLivello } from '../../lib/palestra';
 
 const livelli = await Promise.all(
-  (Object.keys(LIVELLI) as (keyof typeof LIVELLI)[]).map(async (l) => ({
-    sigla: l,
-    nome: LIVELLI[l].nome,
-    unita: (await unitaDelLivello(l)).map((u) => ({ numero: u.data.numero, titolo: u.data.titolo })),
-    banco: url(`palestra/${l}.json`).replace(/\/$/, ''),
-  })),
+  (Object.keys(LIVELLI) as (keyof typeof LIVELLI)[]).map(async (l) => {
+    const banco = await bancoDelLivello(l);
+    const perUnita = (n: number) => banco.domande.filter((d) => d.u === n).length;
+    return {
+      sigla: l,
+      nome: LIVELLI[l].nome,
+      unita: (await unitaDelLivello(l)).map((u) => ({
+        numero: u.data.numero,
+        titolo: u.data.titolo,
+        totale: perUnita(u.data.numero),
+      })),
+      banco: url(`palestra/${l}.json`).replace(/\/$/, ''),
+    };
+  }),
 );
 const descrizione =
   'Treino livre de italiano: escolha o nível e as unidades e responda a perguntas sorteadas, com correção na hora. As que você errar voltam depois.';
@@ -52,8 +61,10 @@ const descrizione =
             {l.unita.map((u) => (
               <li>
                 <label>
-                  <input type="checkbox" name={`unita-${l.sigla}`} value={u.numero} checked />
-                  <span class="pal-num">{u.numero}</span> {u.titolo}
+                  <input type="checkbox" name={`unita-${l.sigla}`} value={u.numero} data-totale={u.totale} checked />
+                  <span class="pal-num">{u.numero}</span>
+                  <span class="pal-titolo">{u.titolo}</span>
+                  <span class="pal-stat"></span>
                 </label>
               </li>
             ))}
@@ -74,14 +85,21 @@ const descrizione =
     <p class="pal-errore-scelta" role="alert" hidden>Marque pelo menos uma unidade.</p>
     <div class="pal-azioni">
       <button type="submit" class="btn btn-primario btn-grande">Começar</button>
+      <button type="button" class="btn" id="pal-ripasso-oggi" hidden>Revisão do dia</button>
       <button type="button" class="btn" id="pal-ripassa-errori" hidden>Revisar meus erros</button>
     </div>
     <p class="pal-nota">
-      As perguntas vêm dos exercícios, das autoavaliações e das revisões. As que você errar voltam algumas perguntas
-      depois e ficam guardadas neste navegador. Uma pergunta sai da lista de erros quando você acerta duas vezes
-      seguidas.
+      As perguntas vêm dos exercícios, das autoavaliações e das revisões. Cada rodada começa pelas perguntas que estão
+      para revisar, depois traz perguntas novas. Quem você acerta volta daqui a alguns dias (1, 3, 7, 16, 35…); quem
+      você erra volta logo, na mesma rodada, e na <em>Revisão do dia</em>. Tudo fica guardado só neste navegador.
     </p>
   </form>
+
+  <section id="pal-statistiche" class="card pal-statistiche" aria-live="polite">
+    <h2>Seu desempenho</h2>
+    <div class="pal-stat-corpo"></div>
+    <p><button type="button" class="btn btn-leggero" id="pal-azzera">Apagar meu histórico da Palestra</button></p>
+  </section>
 
   <section id="pal-gioco" class="pal-gioco" hidden aria-live="polite">
     <div class="pal-testata">
@@ -98,8 +116,10 @@ const descrizione =
     <h2>Fim da rodada</h2>
     <p class="pal-risultato"></p>
     <div class="pal-da-rivedere"></div>
+    <p class="pal-prossimo"></p>
     <div class="pal-azioni">
       <button type="button" class="btn btn-primario" id="pal-ancora">Treinar de novo</button>
+      <button type="button" class="btn" id="pal-ripasso-fine" hidden>Revisão do dia</button>
       <button type="button" class="btn" id="pal-errori-fine" hidden>Revisar meus erros</button>
       <button type="button" class="btn btn-leggero" id="pal-cambia">Mudar a escolha</button>
     </div>

@@ -6,54 +6,11 @@ import {
   MESSAGGI, mescola, mostraSoluzione, preparaOrdina, preparaTrova, verificaItem, verificaTrova,
   type Risultato,
 } from './esercizi-core';
-
-// ---------- memória (localStorage) ----------
-
-const CHIAVE = 'caffe-e-grammatica:palestra:v1';
-/** Acertos seguidos para uma pergunta sair da lista de erros. */
-const ACERTI_PER_USCIRE = 2;
-
-interface Memoria {
-  errori: Record<string, { l: string; serie: number; quando: string }>;
-  scelta?: { livello: string; unita: number[]; quantita: number };
-}
-
-function leggiMemoria(): Memoria {
-  try {
-    const m = JSON.parse(localStorage.getItem(CHIAVE) ?? '{}');
-    return { errori: {}, ...m };
-  } catch {
-    return { errori: {} };
-  }
-}
-
-function scriviMemoria(m: Memoria): void {
-  try {
-    localStorage.setItem(CHIAVE, JSON.stringify(m));
-  } catch {
-    /* navegação privada: o treino funciona, só não guarda os erros */
-  }
-}
-
-function registraRisposta(id: string, livello: string, giusta: boolean): void {
-  const m = leggiMemoria();
-  const e = m.errori[id];
-  if (!giusta) m.errori[id] = { l: livello, serie: 0, quando: new Date().toISOString() };
-  else if (e) {
-    e.serie += 1;
-    if (e.serie >= ACERTI_PER_USCIRE) delete m.errori[id];
-  }
-  scriviMemoria(m);
-}
-
-function erroriDelLivello(livello: string, banco?: BancoPalestra): string[] {
-  const ids = Object.entries(leggiMemoria().errori)
-    .filter(([, e]) => e.l === livello)
-    .map(([id]) => id);
-  if (!banco) return ids;
-  const esistenti = new Set(banco.domande.map((d) => d.id));
-  return ids.filter((id) => esistenti.has(id));
-}
+import { giorno, ordinaPerRipasso, type StatUnita } from '../lib/ripetizione';
+import {
+  azzeraPalestra, idsDaRipassare, idsErrori, leggiMemoria, quanteInScadenza, registraRisposta, scriviMemoria,
+  statistiche,
+} from './palestra-memoria';
 
 // ---------- banco de perguntas ----------
 
@@ -165,12 +122,15 @@ interface Voce {
   ripetizione: boolean;
 }
 
+/** normale = unidades escolhidas; ripasso = revisão do dia; errori = lista de erros */
+type Modo = 'normale' | 'ripasso' | 'errori';
+
 interface Partita {
   banco: BancoPalestra;
   pool: DomandaPalestra[];
   /** 0 = sem fim */
   quantita: number;
-  modoErrori: boolean;
+  modo: Modo;
   coda: Voce[];
   nuoveFatte: number;
   giusteAlPrimoColpo: number;
@@ -195,18 +155,23 @@ function unitaDi(p: Partita, q: DomandaPalestra): UnitaPalestra | undefined {
   return p.banco.unita.find((u) => u.numero === q.u);
 }
 
-function riempiCoda(p: Partita): void {
-  // Sem fim: quando acaba, embaralha tudo de novo.
-  p.coda.push(...mescola(p.pool).map((q) => ({ q, ripetizione: false })));
+/** Ordem de estudo: primeiro as que estão para revisar, depois as novas, depois as outras. */
+function ordinaPool(pool: DomandaPalestra[]): DomandaPalestra[] {
+  return ordinaPerRipasso(pool, leggiMemoria().schede, giorno(), mescola);
 }
 
-function iniziaPartita(banco: BancoPalestra, pool: DomandaPalestra[], quantita: number, modoErrori: boolean): void {
+function riempiCoda(p: Partita): void {
+  // Sem fim: quando acaba, monta a fila de novo.
+  p.coda.push(...ordinaPool(p.pool).map((q) => ({ q, ripetizione: false })));
+}
+
+function iniziaPartita(banco: BancoPalestra, pool: DomandaPalestra[], quantita: number, modo: Modo): void {
   const n = quantita > 0 ? Math.min(quantita, pool.length) : 0;
   partita = {
     banco,
     pool,
     quantita: n,
-    modoErrori,
+    modo,
     coda: [],
     nuoveFatte: 0,
     giusteAlPrimoColpo: 0,
@@ -214,9 +179,11 @@ function iniziaPartita(banco: BancoPalestra, pool: DomandaPalestra[], quantita: 
     ripetute: new Map(),
     numero: 0,
   };
-  if (n > 0) partita.coda = mescola(pool).slice(0, n).map((q) => ({ q, ripetizione: false }));
+  // Rodada com número fixo: pega as primeiras da ordem de estudo e embaralha (revisões e novas misturadas).
+  if (n > 0) partita.coda = mescola(ordinaPool(pool).slice(0, n)).map((q) => ({ q, ripetizione: false }));
   else riempiCoda(partita);
   form.hidden = true;
+  document.getElementById('pal-statistiche')!.hidden = true;
   fine.hidden = true;
   gioco.hidden = false;
   btnTermina.textContent = n > 0 ? 'Encerrar' : 'Encerrar e ver o resultado';
@@ -251,15 +218,21 @@ function prossima(): void {
   mostraDomanda(p, p.corrente);
 }
 
+function etichettaDomanda(v: Voce): string {
+  if (v.ripetizione) return ' <span class="etichetta pal-di-nuovo">De novo</span>';
+  const s = leggiMemoria().schede[v.q.id];
+  if (!s) return ' <span class="etichetta pal-nuova">Nova</span>';
+  if (s.d <= giorno()) return ' <span class="etichetta pal-revisione">Revisão</span>';
+  return '';
+}
+
 function mostraDomanda(p: Partita, v: Voce): void {
   const { q } = v;
   const u = unitaDi(p, q);
   const livello = p.banco.livello.toUpperCase();
   contenitore.innerHTML = `
     <section class="es pal-es" data-tipo="${q.tipo}">
-      <p class="pal-origine">${livello} · Unità ${q.u}${u ? `: ${esc(u.titolo)}` : ''}${
-        v.ripetizione ? ' <span class="etichetta pal-di-nuovo">De novo</span>' : ''
-      }</p>
+      <p class="pal-origine">${livello} · Unità ${q.u}${u ? `: ${esc(u.titolo)}` : ''}${etichettaDomanda(v)}</p>
       ${q.titolo ? `<h2 class="es-titolo">${esc(q.titolo)}</h2>` : ''}
       <p class="istruzione">${esc(q.istruzione)}</p>
       ${q.esempio ? `<p class="esempio"><span>Exemplo:</span> ${esc(q.esempio)}</p>` : ''}
@@ -364,6 +337,10 @@ function mostraFine(): void {
         perc === 100 ? 'Perfetto! 🎉' : perc >= 70 ? 'Molto bene! 👏' : perc >= 40 ? 'Bene, continue treinando. 💪' : 'Coraggio! Vale rever a gramática.'
       }`
     : 'Você não respondeu nenhuma pergunta.';
+  const domani = quanteInScadenza(p.banco.livello, 1);
+  fine.querySelector('.pal-prossimo')!.textContent = domani
+    ? `Até amanhã, ${domani} ${domani === 1 ? 'pergunta estará' : 'perguntas estarão'} na sua revisão do dia do ${p.banco.livello.toUpperCase()}.`
+    : '';
 
   // Unidades em que houve erro, com link para a gramática.
   const perUnita = new Map<number, number>();
@@ -380,7 +357,7 @@ function mostraFine(): void {
         })
         .join('')}</ul>`
     : '';
-  aggiornaBottoniErrori();
+  aggiornaBottoni();
   fine.scrollIntoView({ block: 'start' });
   (document.getElementById('pal-ancora') as HTMLButtonElement).focus({ preventScroll: true });
 }
@@ -389,6 +366,8 @@ function mostraFine(): void {
 
 const btnErrori = document.getElementById('pal-ripassa-errori') as HTMLButtonElement;
 const btnErroriFine = document.getElementById('pal-errori-fine') as HTMLButtonElement;
+const btnRipasso = document.getElementById('pal-ripasso-oggi') as HTMLButtonElement;
+const btnRipassoFine = document.getElementById('pal-ripasso-fine') as HTMLButtonElement;
 const avvisoScelta = form.querySelector<HTMLElement>('.pal-errore-scelta')!;
 
 function livelloScelto(): string {
@@ -406,16 +385,81 @@ function quantitaScelta(): number {
 function mostraUnitaDel(livello: string): void {
   form.querySelectorAll<HTMLElement>('.pal-unita').forEach((f) => (f.hidden = f.dataset.livello !== livello));
   avvisoScelta.hidden = true;
-  aggiornaBottoniErrori();
+  aggiornaBottoni();
 }
 
-function aggiornaBottoniErrori(): void {
+function aggiornaBottoni(): void {
   const livello = partita?.banco.livello ?? livelloScelto();
-  const n = erroriDelLivello(livello).length;
+  const sigla = livello.toUpperCase();
+  const nErr = idsErrori(livello).length;
   for (const b of [btnErrori, btnErroriFine]) {
-    b.hidden = n === 0;
-    b.textContent = `Revisar meus erros do ${livello.toUpperCase()} (${n})`;
+    b.hidden = nErr === 0;
+    b.textContent = `Revisar meus erros do ${sigla} (${nErr})`;
   }
+  const nRip = idsDaRipassare(livello).length;
+  for (const b of [btnRipasso, btnRipassoFine]) {
+    b.hidden = nRip === 0;
+    b.textContent = `Revisão do dia do ${sigla} (${nRip})`;
+  }
+  aggiornaStatistiche(livello);
+}
+
+// ---------- estatísticas ----------
+
+const statBox = document.getElementById('pal-statistiche')!;
+
+function percento(a: number, b: number): number {
+  return b ? Math.round((a / b) * 100) : 0;
+}
+
+function aggiornaStatistiche(livello: string): void {
+  const st = statistiche(livello);
+  const totali = new Map<number, number>(
+    [...form.querySelectorAll<HTMLInputElement>(`input[name="unita-${livello}"]`)].map((c) => [
+      Number(c.value),
+      Number(c.dataset.totale),
+    ]),
+  );
+  // Ao lado de cada unidade: perguntas vistas e acertos.
+  form.querySelectorAll<HTMLInputElement>(`input[name="unita-${livello}"]`).forEach((c) => {
+    const s = st.get(Number(c.value));
+    const el = c.closest('label')!.querySelector<HTMLElement>('.pal-stat')!;
+    el.textContent = s ? `${s.viste}/${totali.get(Number(c.value))} · ${percento(s.giuste, s.tentativi)}%` : '';
+  });
+
+  // Tabela "Seu desempenho"
+  const righe = [...totali.keys()].map((n) => ({ n, s: st.get(n), tot: totali.get(n)! }));
+  const viste = righe.filter((r) => r.s);
+  const titolo = statBox.querySelector('h2')!;
+  titolo.textContent = `Seu desempenho no ${livello.toUpperCase()}`;
+  const corpo = statBox.querySelector<HTMLElement>('.pal-stat-corpo')!;
+  if (viste.length === 0) {
+    corpo.innerHTML = '<p>Você ainda não treinou este nível. Os números aparecem aqui depois da primeira rodada.</p>';
+    return;
+  }
+  const somma = (k: keyof StatUnita) => viste.reduce((a, r) => a + r.s![k], 0);
+  const totDomande = righe.reduce((a, r) => a + r.tot, 0);
+  corpo.innerHTML = `
+    <p class="pal-stat-sintesi">
+      <strong>${somma('viste')}</strong> de ${totDomande} perguntas vistas ·
+      <strong>${percento(somma('giuste'), somma('tentativi'))}%</strong> de acertos ·
+      <strong>${somma('dominate')}</strong> dominadas
+    </p>
+    <div class="tabella-scorri"><table class="pal-tabella">
+      <thead><tr><th scope="col">Unidade</th><th scope="col">Vistas</th><th scope="col">Acertos</th><th scope="col">Dominadas</th></tr></thead>
+      <tbody>${righe
+        .map(({ n, s, tot }) => {
+          const nome = form.querySelector(`input[name="unita-${livello}"][value="${n}"]`)?.closest('label')?.querySelector('.pal-titolo')?.textContent ?? '';
+          if (!s) return `<tr class="pal-mai"><th scope="row">${n}. ${esc(nome)}</th><td>0/${tot}</td><td>–</td><td>–</td></tr>`;
+          const p = percento(s.giuste, s.tentativi);
+          const classe = p >= 80 ? 'alto' : p >= 50 ? 'medio' : 'basso';
+          return `<tr><th scope="row">${n}. ${esc(nome)}</th><td>${s.viste}/${tot}</td>
+            <td><span class="pal-perc pal-${classe}" style="--p:${p}%">${p}%</span></td><td>${s.dominate}</td></tr>`;
+        })
+        .join('')}</tbody>
+    </table></div>
+    <p class="pal-nota"><em>Acertos</em> conta todas as respostas, inclusive as repetidas. Uma pergunta fica
+    <em>dominada</em> quando você acerta nas revisões espaçadas: ela volta em 1, 3, 7, 16 e 35 dias.</p>`;
 }
 
 function salvaScelta(): void {
@@ -446,9 +490,9 @@ function ripristinaScelta(): void {
   mostraUnitaDel(l);
 }
 
-async function avvia(soloErrori: boolean, livello = livelloScelto()): Promise<void> {
+async function avvia(modo: Modo, livello = livelloScelto()): Promise<void> {
   const unita = unitaScelte(livello);
-  if (!soloErrori && unita.length === 0) {
+  if (modo === 'normale' && unita.length === 0) {
     avvisoScelta.hidden = false;
     avvisoScelta.focus();
     return;
@@ -462,20 +506,29 @@ async function avvia(soloErrori: boolean, livello = livelloScelto()): Promise<vo
     return;
   }
   let pool: DomandaPalestra[];
-  if (soloErrori) {
-    const ids = new Set(erroriDelLivello(livello, banco));
-    pool = banco.domande.filter((d) => ids.has(d.id));
-  } else {
+  const esistenti = new Set(banco.domande.map((d) => d.id));
+  if (modo === 'normale') {
     const set = new Set(unita);
     pool = banco.domande.filter((d) => set.has(d.u));
+  } else {
+    const ids = new Set(modo === 'errori' ? idsErrori(livello, esistenti) : idsDaRipassare(livello, esistenti));
+    pool = banco.domande.filter((d) => ids.has(d.id));
   }
   if (pool.length === 0) {
-    avvisoScelta.textContent = soloErrori ? 'Sua lista de erros está vazia. 🎉' : 'Não há perguntas para essas unidades.';
+    avvisoScelta.textContent =
+      modo === 'errori'
+        ? 'Sua lista de erros está vazia. 🎉'
+        : modo === 'ripasso'
+          ? 'Nada para revisar hoje. 🎉'
+          : 'Não há perguntas para essas unidades.';
     avvisoScelta.hidden = false;
+    form.hidden = false;
+    statBox.hidden = false;
+    fine.hidden = true;
     return;
   }
-  // Nos erros, cada pergunta aparece uma vez (mais as repetições de quem errar de novo).
-  iniziaPartita(banco, pool, soloErrori ? pool.length : quantitaScelta(), soloErrori);
+  // Na revisão do dia e nos erros, cada pergunta aparece uma vez (mais as repetições de quem errar de novo).
+  iniziaPartita(banco, pool, modo === 'normale' ? quantitaScelta() : pool.length, modo);
 }
 
 form.addEventListener('change', (e) => {
@@ -498,17 +551,19 @@ form.addEventListener('submit', (e) => {
   e.preventDefault();
   avvisoScelta.textContent = 'Marque pelo menos uma unidade.';
   salvaScelta();
-  void avvia(false);
+  void avvia('normale');
 });
 
-btnErrori.addEventListener('click', () => void avvia(true));
-btnErroriFine.addEventListener('click', () => void avvia(true, partita?.banco.livello));
+btnErrori.addEventListener('click', () => void avvia('errori'));
+btnErroriFine.addEventListener('click', () => void avvia('errori', partita?.banco.livello));
+btnRipasso.addEventListener('click', () => void avvia('ripasso'));
+btnRipassoFine.addEventListener('click', () => void avvia('ripasso', partita?.banco.livello));
 btnTermina.addEventListener('click', mostraFine);
 
 document.getElementById('pal-ancora')!.addEventListener('click', () => {
   const p = partita!;
-  if (p.modoErrori) return void avvia(true, p.banco.livello);
-  iniziaPartita(p.banco, p.pool, p.quantita, false);
+  if (p.modo !== 'normale') return void avvia(p.modo, p.banco.livello);
+  iniziaPartita(p.banco, p.pool, p.quantita, 'normale');
 });
 
 document.getElementById('pal-cambia')!.addEventListener('click', () => {
@@ -516,8 +571,17 @@ document.getElementById('pal-cambia')!.addEventListener('click', () => {
   fine.hidden = true;
   gioco.hidden = true;
   form.hidden = false;
-  aggiornaBottoniErrori();
+  statBox.hidden = false;
+  aggiornaBottoni();
   form.scrollIntoView({ block: 'start' });
+});
+
+document.getElementById('pal-azzera')!.addEventListener('click', () => {
+  if (!confirm('Apagar todo o seu histórico da Palestra (estatísticas, revisões e erros) neste navegador?')) return;
+  const scelta = leggiMemoria().scelta;
+  azzeraPalestra();
+  if (scelta) scriviMemoria({ errori: {}, schede: {}, scelta });
+  aggiornaBottoni();
 });
 
 ripristinaScelta();

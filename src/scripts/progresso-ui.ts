@@ -1,5 +1,6 @@
 // Liga os elementos da página ao progresso salvo. Roda em todas as páginas.
 import { aggiorna, azzera, leggi, segnaFatto } from './progresso';
+import { azzeraPalestra } from './palestra-memoria';
 
 function mostra(): void {
   const s = leggi();
@@ -52,8 +53,9 @@ function collega(): void {
 
   document.querySelectorAll<HTMLButtonElement>('[data-azzera]').forEach((el) => {
     el.addEventListener('click', () => {
-      if (confirm('Apagar todo o seu progresso salvo neste navegador?')) {
+      if (confirm('Apagar todo o seu progresso salvo neste navegador, inclusive o histórico da Palestra?')) {
         azzera();
+        azzeraPalestra();
         location.reload();
       }
     });

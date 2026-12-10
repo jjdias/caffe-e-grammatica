@@ -4,6 +4,7 @@ import {
   url, LIVELLI, unitaDelLivello, sezioniDellUnita, chiaveSezione, urlUnita, type Unita,
 } from '../../lib/corso';
 import { PROGRAMMA } from '../../data/programma';
+import { bancoDelLivello } from '../../lib/palestra';
 
 export async function getStaticPaths() {
   return Object.keys(LIVELLI).map((livello) => ({ params: { livello } }));
@@ -15,6 +16,8 @@ const scritte = await unitaDelLivello(livello);
 const perNumero = new Map<number, { u: Unita; chiavi: string[] }>();
 for (const u of scritte)
   perNumero.set(u.data.numero, { u, chiavi: (await sezioniDellUnita(u)).map((s) => chiaveSezione(u, s)) });
+const domandePalestra = (await bancoDelLivello(livello)).domande;
+const totalePalestra = (n: number) => domandePalestra.filter((d) => d.u === n).length;
 const ETICHETTA_STATO = { bozza: 'Rascunho', revisione: 'Em revisão', pronta: '' };
 const descrizioneLivello = `Curso gratuito de italiano nível ${info.nome} para brasileiros: gramática explicada em português, exercícios com correção e histórias do dia a dia em Milano.`;
 const jsonld =
@@ -75,6 +78,7 @@ const jsonld =
                   <span class="barra barra-piccola" data-progresso-gruppo={w.chiavi.join(',')} role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso">
                     <span class="barra-testo" />
                   </span>
+                  <span class="pal-stat-card" data-pal-livello={livello} data-pal-unita={p.numero} data-pal-totale={totalePalestra(p.numero)} hidden />
                 </span>
               </a>
             </li>
@@ -95,3 +99,7 @@ const jsonld =
     )
   }
 </Base>
+
+<script>
+  import '../../scripts/palestra-stat-ui';
+</script>
