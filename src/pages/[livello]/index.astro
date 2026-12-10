@@ -43,6 +43,13 @@ const jsonld =
   <nav class="briciole" aria-label="Você está em"><a href={url()}>Início</a> › {info.nome}</nav>
   <h1>Nível {info.nome}</h1>
   <p class="sottotitolo">{info.descrizione}</p>
+  {livello === 'b1' && (
+    <p class="card">
+      🎯 Vai fazer a prova de italiano para a cidadania? Leia o guia{' '}
+      <a href={url('prova-b1')}>Prova B1: como funciona e como se preparar</a>, com a estrutura das provas, dicas e os
+      erros mais comuns dos brasileiros.
+    </p>
+  )}
 
   {
     PROGRAMMA[livello].length === 0 ? (

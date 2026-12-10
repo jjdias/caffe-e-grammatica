@@ -1,0 +1,29 @@
+livello: b1
+numero: 11
+titolo: Una volta finito il lavoro…
+sottotitolo: Fim de maio. Simulados de prova com a professora Ferri e, terminada a reforma, a inauguração da torrefação com a nova mistura do Júlio.
+stato: bozza
+grammatica:
+  - Gerúndio presente com valor de tempo, causa, modo e condição
+  - Gerúndio passado (avendo finito, essendo arrivato)
+  - Infinitivo passado (dopo aver mangiato)
+  - Particípio passado absoluto (finito il lavoro…)
+  - Pronomes com o gerúndio e o infinitivo (vedendolo, dopo averlo fatto)
+obiettivi:
+  - Construir frases mais curtas e elegantes, típicas da escrita
+  - Expressar tempo, causa e modo sem conjunções
+  - Fazer um simulado de prova B1
+  - Conhecer o sistema escolar e universitário italiano
+parole:
+  - { it: la simulazione, pt: o simulado }
+  - { it: la prova d'ascolto, pt: a prova de compreensão oral }
+  - { it: la comprensione scritta, pt: a compreensão escrita (leitura) }
+  - { it: la produzione scritta, pt: a produção escrita (redação) }
+  - { it: il cronometro, pt: o cronômetro }
+  - { it: il punteggio, pt: a pontuação }
+  - { it: superare (un esame), pt: passar (numa prova) }
+  - { it: bocciare / essere bocciato, pt: reprovar / ser reprovado }
+  - { it: l'inaugurazione, pt: a inauguração }
+  - { it: il taglio del nastro, pt: o corte da fita }
+  - { it: l'insegna, pt: o letreiro da loja }
+  - { it: il vigile, pt: o guarda municipal }

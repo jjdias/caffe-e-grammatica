@@ -140,10 +140,19 @@ O B1 cobre o terceiro ano do casal, de setembro a julho. O Rinaldi propõe ao J�
 | 10 | **C'era una volta** | Passato remoto (reconhecimento e formas mais comuns) | A nonna Rosalia conta uma lenda siciliana; o diário do pai do Rinaldi | Fábulas e literatura: Pinocchio, Calvino |
 | 11 | **Una volta finito il lavoro…** | Formas implícitas: gerúndio, infinitivo passado, particípio | A reta final de estudos; simulados com a professora Ferri | A escola e a universidade na Itália |
 | 12 | **Le scrivo per…** | Carta e e-mail formal; conectivos (*tuttavia, quindi, infatti*); *fare* + infinitivo | O Júlio escreve ao Comune e ao fornecedor; a reclamação | Escrever para a administração pública: fórmulas e PEC |
-| 13 | **L'esame** | Estratégias de prova: compreensão, escrita, oral | O dia do exame B1 | Como funciona o exame B1 de cidadania |
-| 14 | **Cittadino italiano** | Revisão geral do B1 | O resultado; o pedido enviado; "Torrefazione Rinaldi & Pereira" | Ser cidadão: a Constituição, direitos e deveres, o juramento |
+| 13 | **L'esame** | Revisão estratégica: erros típicos dos brasileiros (dobradas, acentos, preposições, artigos), escolha do modo, frases para a prova oral | O dia do exame B1: prova escrita e prova oral | Como funciona o exame B1 de cidadania (com link para a página "Prova B1") |
+| 14 | **Cittadino italiano** | Revisão geral do B1 | O resultado; o pedido enviado; a chave do Brambilla; epílogo: o juramento | Ser cidadão: a Constituição, direitos e deveres, o juramento |
 
-**Revisões ("Facciamo il punto"):** depois das unidades 4, 9 e 14.
+**Revisões ("Facciamo il punto"):** depois das unidades 4, 9 e 14 (e-mail do Júlio para a Ana; e-mail da Heloise para a prima Daniela; discurso do Júlio na festa de fim de curso).
+
+**Personagens e fatos novos das unidades 5–14 (conferir continuidade):**
+- **Don Sergio** (pároco de Colbello, vila inventada perto do Piave) e **Teresa Bortolin** (prima distante da Heloise, 80 anos). O bisavô se chamava **Angelo Bortolin**, batizado em 1871.
+- A Heloise é de **Belo Horizonte**; a avó que falava *talian* seria gaúcha. A prima **Daniela** estuda italiano e se casa em agosto.
+- **Dottoressa Ricci** (diretora do Hotel Bellavista), **ragionier Colli** (administrador do condomínio), **signor Galbiati** (vizinho do terceiro andar), **Marina Zorzi** (importadora de café verde em Trieste).
+- O pai do Rinaldi se chamava **Nicola** (de perto de Bari, chegou a Milano em 1958); a mãe, **Rosa**, de Bergamo. O Rinaldi nasceu em 1966 e parece ser **viúvo** ("mia moglie diceva…").
+- O Luca tem um irmão (a testemunha dele). O casamento da Chiara foi civil, numa villa do Comune no lago de Como, em 21 de março.
+- A **Fazenda Santa Rita** (vizinha da família do Júlio, perto de Varginha) e a mistura **Radici**.
+- A Sofia e o Tommaso ficam noivos em maio.
 
 ## 5. Guia de estilo de escrita
 

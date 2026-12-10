@@ -1,0 +1,208 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/corso';
+---
+
+<Base
+  titolo="Prova B1 para a cidadania: como funciona e como se preparar"
+  descrizione="Guia da prova de italiano B1 para a cidadania italiana: certificados aceitos (CILS, CELI, PLIDA, CERT.IT), estrutura da prova, dicas para cada parte e os erros mais comuns dos brasileiros."
+>
+  <article class="prosa">
+    <nav class="briciole" aria-label="Você está em"><a href={url()}>Início</a> › <a href={url('b1')}>B1</a> › Prova B1</nav>
+    <h1>Prova B1: como funciona e como se preparar</h1>
+    <p class="sottotitolo">
+      Tudo o que você precisa saber antes de se inscrever, com dicas para cada parte da prova.{' '}
+      <em lang="it">In bocca al lupo!</em>
+    </p>
+
+    {/* REVISAR: informações conferidas em dezembro de 2026 nos documentos oficiais da CILS (sillabo e critérios do B1 Cittadinanza, comparativo do IIC de Nova York) e da CELI (descrição do CELI 2 i B1 Cittadinanza), e no regulamento geral do PLIDA. O site do CERT.IT estava fora do ar. Revisar preços, sessões, limiares de aprovação e regras da cidadania antes de cada atualização. */}
+
+    <p class="avviso">
+      <strong>Atenção:</strong> as regras, os preços e as datas mudam. Esta página é um guia de estudo, não uma fonte
+      oficial. Antes de se inscrever, confira sempre o site do órgão certificador, do centro de exame e do consulado ou
+      da prefeitura italiana. Informações conferidas em <strong>dezembro de 2026</strong>.
+    </p>
+
+    <h2>1. Quem precisa da prova?</h2>
+    <p>
+      Desde 2018 (Lei 132/2018), quem pede a cidadania italiana <strong>por casamento</strong> ou <strong>por
+      residência</strong> precisa comprovar que conhece o italiano pelo menos no nível <strong>B1</strong> do Quadro
+      Europeu Comum de Referência. A reforma da cidadania de 2025 manteve essa exigência. A comprovação é feita com um{' '}
+      <strong>certificado</strong> emitido por um órgão reconhecido pelo Estado italiano.
+    </p>
+    <p>
+      Quem pede a cidadania por descendência (<em lang="it">iure sanguinis</em>) não faz essa prova. Existem também
+      algumas isenções (por exemplo, para quem tem um diploma de escola italiana): confira no consulado ou na prefeitura.
+    </p>
+
+    <h2>2. Quais certificados valem?</h2>
+    <table>
+      <thead>
+        <tr><th>Certificado</th><th>Órgão</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>CILS</strong></td><td>Università per Stranieri di Siena</td></tr>
+        <tr><td><strong>CELI</strong></td><td>Università per Stranieri di Perugia</td></tr>
+        <tr><td><strong>PLIDA</strong></td><td>Società Dante Alighieri</td></tr>
+        <tr><td><strong>CERT.IT</strong></td><td>Università Roma Tre</td></tr>
+      </tbody>
+    </table>
+    <p>
+      Alguns órgãos oferecem duas versões do nível B1: o <strong>B1 "normal"</strong>, que vale também para trabalho e
+      estudo, e o <strong>B1 Cittadinanza</strong>, uma prova mais curta, pensada para quem vive (ou quer viver) na Itália,
+      que <strong>só vale para o pedido de cidadania</strong>. Se o seu objetivo é só a cidadania, o B1 Cittadinanza costuma
+      ser a escolha mais simples.
+    </p>
+
+    <h2>3. Como é a prova</h2>
+    <p>
+      Todas as provas avaliam as <strong>quatro habilidades</strong>: ouvir (<em lang="it">ascolto</em>), ler
+      (<em lang="it">lettura</em>), escrever (<em lang="it">scrittura</em>) e falar (<em lang="it">orale</em>). Cada parte
+      vale mais ou menos o mesmo. Veja dois exemplos, segundo os documentos oficiais:
+    </p>
+
+    <h3>CILS B1 Cittadinanza (Siena)</h3>
+    <table>
+      <thead>
+        <tr><th>Parte</th><th>O que é</th><th>Tempo</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Ascolto</td><td>2 provas (múltipla escolha e localizar informações); os áudios tocam <strong>duas vezes</strong></td><td>cerca de 30 min</td></tr>
+        <tr><td>Lettura e riflessione grammaticale</td><td>2 provas: localizar informações em textos do dia a dia e completar um texto (cloze)</td><td>40 min</td></tr>
+        <tr><td>Produzione scritta</td><td>1 e-mail (pedir informações, resolver um problema…) de <strong>80 a 120 palavras</strong></td><td>40 min</td></tr>
+        <tr><td>Produzione orale</td><td>uma breve apresentação pessoal e um diálogo com o examinador</td><td>cerca de 10 min</td></tr>
+      </tbody>
+    </table>
+    <p>
+      Cada parte vale 12 pontos. Na redação contam a eficácia comunicativa, a adequação do estilo, a gramática, o
+      vocabulário e a ortografia; na prova oral também a pronúncia. <strong>Importante:</strong> no CILS B1 Cittadinanza não
+      existe <em lang="it">capitalizzazione</em>. Se você não passar em uma das partes, precisa refazer a prova inteira.
+    </p>
+
+    <h3>CELI B1 Cittadinanza (Perugia)</h3>
+    <table>
+      <thead>
+        <tr><th>Parte</th><th>O que é</th><th>Tempo</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Leitura + escrita (um caderno só)</td><td>4 provas de leitura (múltipla escolha, localizar informações, completar textos) e 3 de escrita: respostas curtas a perguntas sobre um blog, um <strong>e-mail formal de 40 a 50 palavras</strong> e uma <strong>mensagem informal de 80 a 90 palavras</strong></td><td>2 h</td></tr>
+        <tr><td>Ascolto</td><td>4 provas: múltipla escolha, verdadeiro ou falso, distinguir palavras parecidas e entender uma entrevista</td><td>20 min</td></tr>
+        <tr><td>Orale</td><td>apresentar-se, descrever imagens, comparar a Itália com o seu país, responder a perguntas de <strong>educação cívica</strong> e um <em lang="it">role play</em></td><td>10 a 12 min</td></tr>
+      </tbody>
+    </table>
+
+    <h3>PLIDA e CERT.IT</h3>
+    <p>
+      Pelo regulamento geral do PLIDA, a prova é aprovada com pelo menos <strong>18/30 em cada uma das quatro
+      habilidades</strong>. Para o formato exato da versão para cidadania, os preços e as datas do PLIDA e do CERT.IT,
+      consulte os sites oficiais.
+    </p>
+
+    <h2>4. Inscrição, datas, preço e resultado</h2>
+    <ul>
+      <li><strong>Onde:</strong> nos centros credenciados de cada órgão, na Itália e no exterior. No Brasil, as provas são aplicadas, por exemplo, por <strong>Institutos Italianos de Cultura</strong> e por centros credenciados em várias cidades.</li>
+      <li><strong>Quando:</strong> cada órgão tem o seu calendário. O CILS B1 Cittadinanza, por exemplo, tem várias sessões por ano. A inscrição fecha <strong>semanas antes</strong> da prova: não deixe para a última hora.</li>
+      <li><strong>Quanto:</strong> o preço muda com o órgão e o país. Na Itália, o CILS B1 Cittadinanza custava 100 euros; no Brasil, os valores em reais são definidos por cada centro.</li>
+      <li><strong>Resultado:</strong> não sai no mesmo dia. No CILS B1 Cittadinanza leva cerca de <strong>dois meses</strong>; no PLIDA, até 60 dias úteis. Planeje o pedido de cidadania contando com essa espera.</li>
+      <li><strong>No dia:</strong> leve um <strong>documento de identidade válido</strong> (o mesmo da inscrição) e chegue cedo.</li>
+    </ul>
+
+    <h2>5. Dicas para cada parte</h2>
+
+    <h3>🎧 Ascolto</h3>
+    <ul>
+      <li>Leia as perguntas <strong>antes</strong> de o áudio começar: elas dizem o que você precisa procurar.</li>
+      <li>Na primeira vez, ouça para entender o sentido geral; na segunda, confira as respostas.</li>
+      <li>Se não entendeu uma pergunta, escolha a resposta mais lógica e <strong>passe para a próxima</strong>: não perca o resto do áudio.</li>
+      <li>Treine com áudios do dia a dia: avisos de estação, mensagens de voz, rádio, podcasts lentos.</li>
+    </ul>
+
+    <h3>📄 Lettura</h3>
+    <ul>
+      <li>Leia primeiro a pergunta, depois procure a informação no texto. Não é preciso entender cada palavra.</li>
+      <li>Cuidado com as armadilhas: a resposta errada muitas vezes usa <strong>as mesmas palavras</strong> do texto com outro sentido.</li>
+      <li>Nos exercícios de completar, olhe o que vem <strong>antes e depois</strong> da lacuna: artigo, gênero, número, preposição.</li>
+      <li>Treine com textos reais: avisos do Comune, regulamentos de condomínio, anúncios, e-mails.</li>
+    </ul>
+
+    <h3>✍️ Scrittura</h3>
+    <ul>
+      <li><strong>Respeite o número de palavras.</strong> Escrever demais também tira pontos (e aumenta os erros).</li>
+      <li>Responda a <strong>todos os pontos</strong> pedidos no enunciado (<em lang="it">consegna</em>).</li>
+      <li>Escolha o <strong>registro</strong> certo: <em lang="it">tu</em> e <em lang="it">Ciao</em> para amigos; <em lang="it">Lei</em>, <em lang="it">Gentile…</em> e <em lang="it">Distinti saluti</em> para e-mails formais.</li>
+      <li>Faça um rascunho (<em lang="it">brutta copia</em>), passe a limpo e <strong>releia procurando os seus erros típicos</strong>.</li>
+      <li>Prefira frases simples e corretas a frases longas e arriscadas. Uma ou duas estruturas de B1 (um congiuntivo, um <em lang="it">se avessi…</em>) já mostram o nível.</li>
+    </ul>
+
+    <h3>🗣️ Orale</h3>
+    <ul>
+      <li>Prepare uma <strong>apresentação de um minuto</strong>: nome, de onde você é, há quanto tempo está na Itália (ou por que quer ir), trabalho, família.</li>
+      <li>Treine descrever fotos: quem, onde, o que fazem, o que você imagina (<em lang="it">mi sembra che…, forse…</em>).</li>
+      <li>Prepare opiniões sobre temas comuns: trabalho, família, cidade × campo, tradições, Itália × Brasil.</li>
+      <li>Revise o básico de <strong>educação cívica</strong>: a Constituição, o 2 de junho, as principais instituições.</li>
+      <li>Não fique em silêncio: se esquecer uma palavra, <strong>descreva</strong> (<em lang="it">è una cosa che serve per…</em>). Se não entender, peça para repetir.</li>
+    </ul>
+
+    <h2>6. Os erros mais comuns dos brasileiros</h2>
+    <ul>
+      <li><strong>Dobradas:</strong> <em lang="it">caro</em> × <em lang="it">carro</em>, <em lang="it">nono</em> × <em lang="it">nonno</em>, <em lang="it">verremo</em> (futuro) × <em lang="it">verremmo</em> (condicional).</li>
+      <li><strong>Acentos:</strong> <em lang="it">è</em> (verbo) × <em lang="it">e</em> (e); <em lang="it">perché, più, già, città, caffè</em>.</li>
+      <li><strong>Preposições:</strong> <em lang="it">a Milano</em>, <em lang="it">in Italia</em>, <em lang="it">vado da Davide</em>, <em lang="it">vado in banca</em>.</li>
+      <li><strong>Possessivo com parentes:</strong> <em lang="it">mia moglie</em> (sem artigo), mas <em lang="it">i miei genitori</em>.</li>
+      <li><strong>Congiuntivo depois de opinião:</strong> <em lang="it">penso che sia</em>, não <em lang="it">penso che è</em>.</li>
+      <li><strong>Condicional depois de "se":</strong> <em lang="it">se avessi tempo</em>, nunca <em lang="it">se avrei tempo</em>.</li>
+      <li><strong>Futuro do subjuntivo:</strong> não existe! <em lang="it">Se piove</em> (se chover), <em lang="it">quando arrivo</em> (quando eu chegar).</li>
+      <li><strong>Falsos amigos:</strong> <em lang="it">prendere</em> (pegar), <em lang="it">salire</em> (subir), <em lang="it">burro</em> (manteiga), <em lang="it">eventualmente</em> (se for o caso).</li>
+    </ul>
+    <p>
+      Uma dica que funciona: faça uma lista dos <strong>seus</strong> cinco erros mais frequentes e releia a lista antes de
+      cada redação.
+    </p>
+
+    <h2>7. Frases que salvam na prova oral</h2>
+    <table>
+      <thead>
+        <tr><th>Situação</th><th>Frase</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Não entendeu</td><td lang="it">Scusi, può ripetere, per favore? / Può parlare più lentamente?</td></tr>
+        <tr><td>Precisa de tempo</td><td lang="it">Bella domanda… Mi lasci pensare un attimo.</td></tr>
+        <tr><td>Esqueceu uma palavra</td><td lang="it">Non mi viene la parola… è una cosa che serve per…</td></tr>
+        <tr><td>Dar opinião</td><td lang="it">Secondo me… / Per quanto mi riguarda… / Credo che…</td></tr>
+        <tr><td>Comparar</td><td lang="it">Da una parte…, dall'altra… / Rispetto al Brasile, in Italia…</td></tr>
+        <tr><td>Concluir</td><td lang="it">Insomma… / Per concludere…</td></tr>
+      </tbody>
+    </table>
+
+    <h2>8. Checklist do dia da prova</h2>
+    <ul>
+      <li>☐ Documento de identidade válido (o mesmo da inscrição) e comprovante de inscrição.</li>
+      <li>☐ Canetas (mais de uma), água e um lanche.</li>
+      <li>☐ Endereço e horário confirmados; chegar com antecedência.</li>
+      <li>☐ Celular desligado. Dicionário não é permitido.</li>
+      <li>☐ Na escrita: contar as palavras, conferir o registro, reler procurando os erros típicos.</li>
+      <li>☐ Na oral: respirar, sorrir, falar devagar. Errar faz parte; ficar em silêncio, não.</li>
+    </ul>
+
+    <h2>9. Como treinar com o Caffè e Grammatica</h2>
+    <ul>
+      <li><a href={url('b1/11-una-volta-finito-il-lavoro/storia-1')}>B1, Unidade 11: um simulado completo</a> com a professora Ferri.</li>
+      <li><a href={url('b1/12-le-scrivo-per')}>B1, Unidade 12: carta e e-mail formal</a>, com fórmulas e conectivos.</li>
+      <li><a href={url('b1/13-lesame')}>B1, Unidade 13: os erros típicos e o dia da prova</a>.</li>
+      <li><a href={url('b1/14-cittadino-italiano')}>B1, Unidade 14: a revisão geral do nível</a>.</li>
+    </ul>
+    <p>
+      Lembre: o Caffè e Grammatica é um <strong>material de apoio</strong>. Ele segue o mesmo quadro de níveis das provas,
+      mas não emite certificado e não substitui as provas de exemplo oficiais. Os órgãos certificadores publicam{' '}
+      <strong>provas de exemplo</strong> nos seus sites: faça pelo menos uma completa, com cronômetro, antes do dia.
+    </p>
+    <ul>
+      <li>CILS: <a href="https://cils.unistrasi.it/" rel="noopener">cils.unistrasi.it</a></li>
+      <li>CELI: <a href="https://www.unistrapg.it/" rel="noopener">unistrapg.it</a> (área de certificações)</li>
+      <li>PLIDA: <a href="https://plida.dante.global/" rel="noopener">plida.dante.global</a></li>
+      <li>CERT.IT: <a href="https://www.certificazioneitaliano.uniroma3.it/" rel="noopener">certificazioneitaliano.uniroma3.it</a></li>
+    </ul>
+
+    <p><a class="btn btn-primario" href={url('b1')}>Ver as unidades do B1</a></p>
+  </article>
+</Base>

@@ -1,0 +1,28 @@
+livello: b1
+numero: 12
+titolo: Le scrivo per…
+sottotitolo: Junho. O Júlio escreve à prefeitura para regularizar o letreiro e manda uma reclamação a um fornecedor. Registro formal, conectivos e muita paciência.
+stato: bozza
+grammatica:
+  - A carta e o e-mail formais (estrutura e fórmulas fixas)
+  - Conectivos (inoltre, tuttavia, quindi, poiché, pertanto…)
+  - fare + infinitivo (faccio riparare, me lo faccio mandare)
+  - lasciare + infinitivo (lasciami parlare)
+obiettivi:
+  - Escrever uma carta ou um e-mail formal
+  - Fazer um pedido e uma reclamação por escrito
+  - Organizar um texto com conectivos
+  - Conhecer a comunicação com a administração pública (PEC, SPID)
+parole:
+  - { it: l'oggetto, pt: o assunto (de uma carta) }
+  - { it: "gentile, egregio, spettabile", pt: "prezado(a), ilustre, à empresa…" }
+  - { it: la richiesta, pt: "o pedido, a solicitação" }
+  - { it: il reclamo, pt: a reclamação }
+  - { it: il rimborso, pt: o reembolso }
+  - { it: allegare / l'allegato, pt: anexar / o anexo }
+  - { it: in attesa di riscontro, pt: aguardando resposta }
+  - { it: distinti saluti, pt: atenciosamente }
+  - { it: il modulo, pt: o formulário }
+  - { it: l'ufficio competente, pt: o setor responsável }
+  - { it: il fornitore, pt: o fornecedor }
+  - { it: la merce danneggiata, pt: a mercadoria danificada }

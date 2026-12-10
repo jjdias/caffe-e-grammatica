@@ -1,0 +1,28 @@
+livello: b1
+numero: 13
+titolo: L'esame
+sottotitolo: Junho. O grande dia. Prova escrita de manhã, prova oral à tarde, e uma torcida inteira esperando do lado de fora com café.
+stato: bozza
+grammatica:
+  - Revisão estratégica para a prova
+  - Os erros mais comuns dos brasileiros (dobradas, acentos, preposições, artigos)
+  - Indicativo × congiuntivo × condizionale (escolha rápida)
+  - Frases úteis para a prova oral
+obiettivi:
+  - Reconhecer e corrigir os meus erros típicos
+  - Organizar o tempo numa prova escrita
+  - Usar frases prontas para ganhar tempo na prova oral
+  - Saber como funciona a prova B1 para a cidadania
+parole:
+  - { it: la sede d'esame, pt: o local da prova }
+  - { it: il documento d'identità, pt: o documento de identidade }
+  - { it: l'esaminatore / l'esaminatrice, pt: o examinador / a examinadora }
+  - { it: la consegna, pt: o enunciado; a entrega }
+  - { it: la brutta copia, pt: o rascunho }
+  - { it: la bella copia, pt: "a versão final, passada a limpo" }
+  - { it: il tempo a disposizione, pt: o tempo disponível }
+  - { it: rileggere, pt: reler }
+  - { it: l'ansia, pt: a ansiedade }
+  - { it: in bocca al lupo! / crepi!, pt: boa sorte! / obrigado! }
+  - { it: il colloquio, pt: "a entrevista, a conversa (prova oral)" }
+  - { it: "ripetere, per favore?", pt: "pode repetir, por favor?" }

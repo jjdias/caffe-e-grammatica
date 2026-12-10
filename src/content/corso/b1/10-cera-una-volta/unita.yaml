@@ -1,0 +1,28 @@
+livello: b1
+numero: 10
+titolo: C'era una volta
+sottotitolo: Maio. A nonna Rosalia vem de Palermo e conta a lenda de Colapesce. E o Rinaldi entrega ao Júlio o diário do pai, escrito em 1958.
+stato: bozza
+grammatica:
+  - Passato remoto dos verbos regulares
+  - Passato remoto dos principais irregulares (fui, ebbi, feci, dissi, venni…)
+  - Passato remoto × passato prossimo × imperfetto
+  - Trapassato remoto (só reconhecimento)
+obiettivi:
+  - Ler fábulas, lendas, biografias e textos de história
+  - Reconhecer o passato remoto em livros e jornais
+  - Contar uma lenda ou uma história antiga
+  - Conhecer Pinocchio e as fábulas italianas
+parole:
+  - { it: la leggenda, pt: a lenda }
+  - { it: la fiaba, pt: "o conto de fadas, a fábula" }
+  - { it: c'era una volta, pt: era uma vez }
+  - { it: il re / la regina, pt: o rei / a rainha }
+  - { it: il pescatore, pt: o pescador }
+  - { it: tuffarsi, pt: mergulhar }
+  - { it: il fondo del mare, pt: o fundo do mar }
+  - { it: la colonna, pt: a coluna }
+  - { it: il diario, pt: o diário }
+  - { it: la valigia di cartone, pt: a mala de papelão }
+  - { it: emigrare, pt: emigrar }
+  - { it: la nostalgia, pt: a saudade }

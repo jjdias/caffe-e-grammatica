@@ -1,0 +1,28 @@
+livello: b1
+numero: 14
+titolo: Cittadino italiano
+sottotitolo: Julho. O resultado da prova chega, o pedido de cidadania é enviado, e o Rinaldi finalmente entrega a chave. E um salto no tempo até o dia do juramento.
+stato: bozza
+grammatica:
+  - "Revisão geral do B1: o quadro completo dos tempos e modos"
+  - Concordância dos tempos (indicativo e congiuntivo)
+  - Os três tipos de período hipotético
+  - Discurso indireto, passiva e formas implícitas (revisão)
+obiettivi:
+  - Usar com segurança as estruturas do nível B1
+  - Contar uma história longa misturando tempos e modos
+  - Falar dos direitos e deveres de um cidadão
+  - Conhecer a Constituição italiana e o juramento de cidadania
+parole:
+  - { it: il risultato, pt: o resultado }
+  - { it: superato / non superato, pt: aprovado / reprovado }
+  - { it: la domanda di cittadinanza, pt: o pedido de cidadania }
+  - { it: il decreto, pt: o decreto }
+  - { it: il giuramento, pt: o juramento }
+  - { it: giurare, pt: jurar }
+  - { it: il sindaco, pt: o prefeito }
+  - { it: la Costituzione, pt: a Constituição }
+  - { it: i diritti e i doveri, pt: os direitos e os deveres }
+  - { it: votare / il voto, pt: votar / o voto }
+  - { it: la chiave, pt: a chave }
+  - { it: il traguardo, pt: "a linha de chegada, a meta alcançada" }
