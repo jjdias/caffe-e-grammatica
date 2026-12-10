@@ -193,6 +193,10 @@ esercizi:
 - Respeite a progressão: só a gramática e o vocabulário da unidade e das anteriores.
 - **Cuidado com o YAML:** valores com `: ` ou que começam com `{` vão entre aspas; numa lista `[...]`, cada resposta que tem vírgula vai entre aspas (`risposta: ["Sì, l'ho chiamato."]`), senão vira duas respostas.
 
+#### Simulado B1
+
+O conteúdo da página [Simulado B1](https://jjdias.github.io/caffe-e-grammatica/simulado-b1/) fica em `src/data/simulado-b1.ts`: os textos e as perguntas da leitura (mesmo formato dos exercícios), as duas tarefas de escrita (enunciado, limite de palavras, lista de verificação e modelo) e os cartões do oral. Também é rascunho: revise os textos, as respostas, os modelos e, com atenção, as respostas de educação cívica.
+
 ## Revisões ("Facciamo il punto")
 
 As revisões ficam como a última etapa da unidade que fecha o bloco (unidades 4, 9 e 14), com `tipo: ripasso`. Por exemplo: `04-una-giornata-a-milano/7-ripasso.mdx`.

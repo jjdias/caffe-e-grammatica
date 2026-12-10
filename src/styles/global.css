@@ -1264,3 +1264,214 @@ select:disabled {
     padding: 0.05rem 0.3rem;
   }
 }
+
+/* ---------- Simulado B1 ---------- */
+.sim-indice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 0.5rem;
+}
+.sim-indice a {
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--bordo);
+  border-radius: 999px;
+  background: var(--carta);
+  text-decoration: none;
+}
+.sim-parte {
+  margin-top: 2.5rem;
+  scroll-margin-top: 1rem;
+}
+.sim-blocco {
+  margin-top: 1.75rem;
+}
+.sim-timer {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  padding: 0.6rem 0.9rem;
+  margin: 1rem 0;
+  background: var(--schiuma);
+  border-radius: var(--raggio);
+}
+.sim-timer-piccolo {
+  position: static;
+  margin: 0;
+  background: var(--crema);
+}
+.sim-timer-tempo {
+  font: 700 1.5rem/1 var(--font-testo);
+  font-variant-numeric: tabular-nums;
+  min-width: 4ch;
+}
+.sim-timer-piccolo .sim-timer-tempo {
+  font-size: 1.2rem;
+}
+.sim-timer-etichetta {
+  font-weight: 600;
+  color: var(--testo-tenue);
+}
+.sim-timer.in-corso .sim-timer-tempo {
+  color: var(--verde);
+}
+.sim-timer.scaduto {
+  background: var(--rosso-chiaro);
+}
+.sim-timer.scaduto .sim-timer-tempo,
+.sim-timer-msg {
+  color: var(--rosso);
+  font-weight: 600;
+}
+.sim-orologi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0.75rem 0;
+}
+.sim-avvisi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.75rem;
+}
+.sim-avviso,
+.sim-testo {
+  position: relative;
+  background: var(--carta);
+  border: 1px solid var(--bordo);
+  border-radius: var(--raggio);
+  padding: 0.9rem 1rem;
+}
+.sim-avviso p {
+  margin: 0 0 0.5rem;
+}
+.sim-avviso p:first-of-type {
+  padding-right: 2rem;
+}
+.sim-lettera {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.7rem;
+  display: grid;
+  place-items: center;
+  width: 1.8rem;
+  height: 1.8rem;
+  border-radius: 50%;
+  background: var(--caffe);
+  color: #fff;
+  font-weight: 700;
+}
+.sim-testo h4 {
+  margin-top: 0;
+  font-family: var(--font-titoli);
+  font-size: 1.15rem;
+}
+/* No simulado, a leitura é corrigida toda de uma vez. */
+.sim-lettura .es [data-azione='verifica'],
+.sim-lettura .es [data-azione='riprova'] {
+  display: none;
+}
+.sim-consegna {
+  margin-top: 1.5rem;
+}
+.sim-risultato {
+  margin: 0.75rem 0 0;
+  font-weight: 600;
+}
+.sim-nota {
+  margin: 0.5rem 0 0;
+  color: var(--testo-tenue);
+  font-size: 0.95rem;
+}
+.sim-consegna-testo {
+  background: var(--blu-chiaro);
+  border-radius: var(--raggio);
+  padding: 0.7rem 1rem;
+}
+.sim-label {
+  display: block;
+  font-weight: 600;
+  margin: 0.75rem 0 0.3rem;
+}
+.sim-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.7rem;
+  border: 1.5px solid var(--bordo);
+  border-radius: 10px;
+  font: 1rem/1.5 var(--font-testo);
+  resize: vertical;
+}
+.sim-textarea:focus {
+  outline: 2px solid var(--caffe-chiaro);
+  border-color: var(--caffe-chiaro);
+}
+.sim-conta {
+  margin: 0.3rem 0;
+  color: var(--testo-tenue);
+}
+.sim-conta.ok {
+  color: var(--verde);
+  font-weight: 600;
+}
+.sim-conta.fuori {
+  color: var(--rosso);
+  font-weight: 600;
+}
+.sim-azioni {
+  margin: 0.4rem 0;
+}
+.sim-dettagli {
+  margin-top: 0.75rem;
+  border-top: 1px solid var(--bordo);
+  padding-top: 0.6rem;
+}
+.sim-dettagli summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--caffe);
+}
+.sim-checklist {
+  list-style: none;
+  padding-left: 0;
+}
+.sim-checklist li {
+  margin: 0.3rem 0;
+}
+.sim-modello {
+  white-space: pre-line;
+}
+.sim-risposte dt {
+  font-weight: 600;
+  margin-top: 0.6rem;
+}
+.sim-risposte dd {
+  margin-left: 0;
+}
+.sim-scheda h3 {
+  margin-top: 0;
+}
+.sim-fine {
+  margin-top: 2.5rem;
+}
+.sim-fine h2 {
+  margin-top: 0;
+}
+@media (max-width: 480px) {
+  .sim-timer {
+    gap: 0.4rem 0.5rem;
+    padding: 0.45rem 0.7rem;
+  }
+  .sim-timer .btn {
+    min-height: 38px;
+    padding: 0.35rem 0.8rem;
+    font-size: 0.9rem;
+  }
+  .sim-timer-tempo {
+    font-size: 1.25rem;
+  }
+}

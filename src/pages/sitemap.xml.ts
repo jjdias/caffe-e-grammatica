@@ -4,7 +4,7 @@ import { url, LIVELLI, sezioniDellUnita, urlUnita, urlSezione } from '../lib/cor
 import { PROGRAMMA } from '../data/programma';
 
 export const GET: APIRoute = async ({ site }) => {
-  const percorsi = [url(), url('como-estudar'), url('prova-b1'), url('palestra'), url('colabore'), url('sobre')];
+  const percorsi = [url(), url('como-estudar'), url('prova-b1'), url('simulado-b1'), url('palestra'), url('colabore'), url('sobre')];
   for (const l of Object.keys(LIVELLI) as (keyof typeof PROGRAMMA)[])
     if (PROGRAMMA[l].length > 0) percorsi.push(url(l));
   for (const u of await getCollection('unita')) {

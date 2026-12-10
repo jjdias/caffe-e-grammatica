@@ -1,0 +1,223 @@
+---
+import Base from '../layouts/Base.astro';
+import Esercizio from '../components/Esercizio.astro';
+import { esercizioSchema } from '../content.config';
+import { url } from '../lib/corso';
+import { LETTURA, LETTURA_MINUTI, ORALE, SCRITTURA, SCRITTURA_MINUTI } from '../data/simulado-b1';
+
+// Confere os exercícios com o mesmo esquema das unidades (erro no build se algo estiver errado).
+LETTURA.forEach((t) => t.esercizi.forEach((es) => esercizioSchema.parse(es)));
+
+let numero = 0;
+const totaleLettura = LETTURA.reduce((n, t) => n + t.esercizi.reduce((m, es) => m + ('items' in es ? es.items.length : 0), 0), 0);
+const mmss = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+const descrizione =
+  'Simulado gratuito da prova de italiano B1 para a cidadania: leitura com correção automática, escrita com contador de palavras e modelo de resposta, e cartões para treinar a prova oral com cronômetro.';
+---
+
+<Base titolo="Simulado B1: treine para a prova de italiano" descrizione={descrizione}>
+  <article class="prosa simulado">
+    <nav class="briciole" aria-label="Você está em">
+      <a href={url()}>Início</a> › <a href={url('b1')}>B1</a> › Simulado B1
+    </nav>
+    <h1>Simulado B1</h1>
+    <p class="sottotitolo">
+      Uma prova completa de treino, no formato das provas B1 para a cidadania: leitura, escrita e oral, com tempo
+      marcado.
+    </p>
+
+    {/* REVISAR: textos, respostas e modelos do simulado (src/data/simulado-b1.ts); conferir se o formato continua parecido com o das provas reais (CILS, CELI) e as respostas de educação cívica. */}
+
+    <p class="avviso">
+      <strong>Atenção:</strong> este simulado foi escrito para o curso e <strong>não é uma prova oficial</strong>. Cada
+      certificado (CILS, CELI, PLIDA, CERT.IT) tem o seu formato, o seu tempo e as suas regras. Veja as diferenças na
+      página <a href={url('prova-b1')}>Prova B1: como funciona</a> e, antes da prova, faça também os exemplos oficiais
+      publicados no site do seu certificado.
+    </p>
+
+    <h2>Como fazer</h2>
+    <ul>
+      <li>Reserve cerca de <strong>uma hora e meia</strong> num lugar tranquilo e faça as partes na ordem, sem dicionário.</li>
+      <li>Cada parte tem um <strong>cronômetro</strong>. Ele só avisa quando o tempo acaba; você pode terminar o que estava fazendo.</li>
+      <li>A <strong>leitura</strong> é corrigida automaticamente quando você entrega. A <strong>escrita</strong> e o <strong>oral</strong> você mesmo confere, com uma lista de verificação e um modelo de resposta.</li>
+      <li>Os seus textos ficam salvos <strong>só neste navegador</strong>.</li>
+    </ul>
+    <nav class="sim-indice" aria-label="Partes do simulado">
+      <a href="#lettura">📄 Leitura</a>
+      <a href="#scrittura">✍️ Escrita</a>
+      <a href="#orale">🗣️ Oral</a>
+      <a href="#ascolto">🎧 E a escuta?</a>
+    </nav>
+
+    <section id="lettura" class="sim-parte sim-lettura" aria-labelledby="h-lettura">
+      <h2 id="h-lettura">1. Comprensione della lettura</h2>
+      <p>
+        Três provas, {totaleLettura} perguntas, <strong>{LETTURA_MINUTI} minutos</strong>. Responda a tudo e, no fim,
+        clique em <strong>Entregar a leitura</strong>.
+      </p>
+      <div class="sim-timer" data-timer data-secondi={LETTURA_MINUTI * 60}>
+        <span class="sim-timer-tempo" aria-live="off">{mmss(LETTURA_MINUTI * 60)}</span>
+        <button type="button" class="btn btn-primario" data-timer-azione="avvia">Iniciar o cronômetro</button>
+        <button type="button" class="btn btn-leggero" data-timer-azione="azzera">Zerar</button>
+        <span class="sim-timer-msg" role="status"></span>
+      </div>
+
+      {
+        LETTURA.map((t) => (
+          <div class="sim-blocco" id={`lettura-${t.id}`}>
+            <h3>{t.titolo}</h3>
+            <p class="istruzione" lang="it">{t.istruzione}</p>
+            <div lang="it" set:html={t.html} />
+            <div class="esercizi" lang="it">
+              {t.esercizi.map((es, k) => (
+                <Esercizio es={es} chiave={`simulado-b1#${t.id}-${k}`} numero={++numero} />
+              ))}
+            </div>
+          </div>
+        ))
+      }
+
+      <div class="card sim-consegna">
+        <button type="button" class="btn btn-primario" id="sim-consegna">Entregar a leitura</button>
+        <p id="sim-risultato" class="sim-risultato" role="status" hidden></p>
+        <p class="sim-nota" id="sim-precedente" hidden></p>
+      </div>
+    </section>
+
+    <section id="scrittura" class="sim-parte" aria-labelledby="h-scrittura">
+      <h2 id="h-scrittura">2. Produzione scritta</h2>
+      <p>
+        Duas tarefas, <strong>{SCRITTURA_MINUTI} minutos</strong> no total. São as duas mensagens pedidas no CELI B1
+        Cittadinanza. No CILS B1 Cittadinanza a tarefa é uma só: uma e-mail de 80 a 120 palavras.
+      </p>
+      <div class="sim-timer" data-timer data-secondi={SCRITTURA_MINUTI * 60}>
+        <span class="sim-timer-tempo" aria-live="off">{mmss(SCRITTURA_MINUTI * 60)}</span>
+        <button type="button" class="btn btn-primario" data-timer-azione="avvia">Iniciar o cronômetro</button>
+        <button type="button" class="btn btn-leggero" data-timer-azione="azzera">Zerar</button>
+        <span class="sim-timer-msg" role="status"></span>
+      </div>
+
+      {
+        SCRITTURA.map((c) => (
+          <div class="sim-blocco sim-compito" data-compito={c.id} data-min={c.min} data-max={c.max}>
+            <h3>{c.titolo}</h3>
+            <p class="sim-consegna-testo" lang="it">{c.consegna}</p>
+            <label class="sim-label" for={`testo-${c.id}`}>Seu texto</label>
+            <textarea id={`testo-${c.id}`} class="sim-textarea" rows="9" lang="it" spellcheck="false" autocomplete="off" />
+            <p class="sim-conta" aria-live="polite">
+              <span data-parole>0</span> palavras · objetivo: {c.min} a {c.max}
+            </p>
+            <div class="sim-azioni">
+              <button type="button" class="btn btn-leggero" data-cancella>Apagar o texto</button>
+            </div>
+            <details class="sim-dettagli">
+              <summary>Terminei: conferir com a lista e ver um modelo</summary>
+              <p>Marque o que o seu texto tem:</p>
+              <ul class="sim-checklist" lang="it">
+                {c.checklist.map((v) => (
+                  <li><label><input type="checkbox" /> {v}</label></li>
+                ))}
+              </ul>
+              <p><strong>Um modelo possível</strong> (não é o único jeito certo):</p>
+              <blockquote class="sim-modello" lang="it">{c.modello}</blockquote>
+            </details>
+          </div>
+        ))
+      }
+    </section>
+
+    <section id="orale" class="sim-parte" aria-labelledby="h-orale">
+      <h2 id="h-orale">3. Produzione orale</h2>
+      <p>
+        Na prova real você fala com um examinador por uns 10 minutos. Aqui, fale <strong>em voz alta</strong>, de
+        preferência com alguém fazendo o papel do examinador. Uma boa ideia: <strong>grave-se com o celular</strong> e
+        depois escute, procurando os seus erros típicos. Quando o tempo de <strong>preparar</strong> acaba, o de
+        <strong>falar</strong> começa sozinho.
+      </p>
+
+      {
+        ORALE.map((s) => (
+          <div class="sim-blocco sim-scheda card" id={`orale-${s.id}`}>
+            <h3>{s.titolo}</h3>
+            <p class="sim-consegna-testo" lang="it">{s.consegna}</p>
+            {s.domande && (
+              <ul lang="it">
+                {s.domande.map((d) => <li>{d}</li>)}
+              </ul>
+            )}
+            <div class="sim-orologi">
+              {s.prep > 0 && (
+                <div class="sim-timer sim-timer-piccolo" data-timer data-secondi={s.prep} data-poi={`parla-${s.id}`}>
+                  <span class="sim-timer-etichetta">Preparar</span>
+                  <span class="sim-timer-tempo" aria-live="off">{mmss(s.prep)}</span>
+                  <button type="button" class="btn" data-timer-azione="avvia">Iniciar</button>
+                  <span class="sim-timer-msg" role="status"></span>
+                </div>
+              )}
+              <div class="sim-timer sim-timer-piccolo" data-timer data-secondi={s.parla} id={`parla-${s.id}`}>
+                <span class="sim-timer-etichetta">Falar</span>
+                <span class="sim-timer-tempo" aria-live="off">{mmss(s.parla)}</span>
+                <button type="button" class="btn" data-timer-azione="avvia">Iniciar</button>
+                <span class="sim-timer-msg" role="status"></span>
+              </div>
+            </div>
+            {s.esaminatore && (
+              <details class="sim-dettagli">
+                <summary>Falas do examinador (para quem faz o papel dele)</summary>
+                <ol lang="it">
+                  {s.esaminatore.map((e) => <li>{e}</li>)}
+                </ol>
+              </details>
+            )}
+            {s.risposte && (
+              <details class="sim-dettagli">
+                <summary>Ver as perguntas e as respostas</summary>
+                <dl class="sim-risposte" lang="it">
+                  {s.risposte.map(([d, r]) => (
+                    <>
+                      <dt>{d}</dt>
+                      <dd>{r}</dd>
+                    </>
+                  ))}
+                </dl>
+              </details>
+            )}
+            <details class="sim-dettagli">
+              <summary>Frases úteis</summary>
+              <ul lang="it">
+                {s.frasi.map((f) => <li>{f}</li>)}
+              </ul>
+            </details>
+          </div>
+        ))
+      }
+    </section>
+
+    <section id="ascolto" class="sim-parte" aria-labelledby="h-ascolto">
+      <h2 id="h-ascolto">🎧 E a escuta?</h2>
+      <p>
+        A prova de escuta (<em lang="it">ascolto</em>) vale tanto quanto as outras, mas este simulado ainda não a tem,
+        porque o curso ainda não tem áudios. Enquanto isso:
+      </p>
+      <ul>
+        <li>faça as provas de escuta dos <strong>exemplos oficiais</strong> do seu certificado (os links estão na página <a href={url('prova-b1')}>Prova B1</a>);</li>
+        <li>ouça todos os dias algo curto em italiano: o telejornal, a rádio, um podcast lento, avisos de estação;</li>
+        <li>treine como na prova: leia as perguntas antes, ouça uma vez para entender o sentido geral e a segunda para conferir.</li>
+      </ul>
+    </section>
+
+    <section class="card sim-fine">
+      <h2>E agora?</h2>
+      <ul>
+        <li>Errou perguntas de gramática? Treine as unidades do B1 na <a href={url('palestra')}>Palestra</a>.</li>
+        <li>Releia as dicas e os erros mais comuns na página <a href={url('prova-b1')}>Prova B1</a>.</li>
+        <li>Refaça o simulado daqui a algumas semanas e compare o resultado.</li>
+      </ul>
+    </section>
+  </article>
+</Base>
+
+<script>
+  import '../scripts/esercizi';
+  import '../scripts/simulado';
+</script>
