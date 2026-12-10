@@ -22,7 +22,7 @@ parole:
   - { it: "Vorrei…", pt: Eu gostaria de… / Queria… }
   - { it: "Quanto costa? / Quanto costano?", pt: Quanto custa? / Quanto custam? }
   - { it: "Altro?", pt: Mais alguma coisa? }
-  - { it: "Basta così, grazie.", pt: Só isso, obrigado. }
+  - { it: "Basta così, grazie.", pt: "Só isso, obrigado." }
   - { it: "Mi piace / Mi piacciono", pt: Eu gosto de (singular / plural) }
   - { it: la spesa, pt: as compras (de comida) }
   - { it: il sacchetto, pt: a sacolinha }

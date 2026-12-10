@@ -19,8 +19,8 @@ parole:
   - { it: la settimana scorsa, pt: a semana passada }
   - { it: due giorni fa, pt: há dois dias }
   - { it: il lago, pt: o lago }
-  - { it: il battello, pt: o barco (de linha, no lago) }
-  - { it: la gita, pt: o passeio, a excursão }
+  - { it: il battello, pt: "o barco (de linha, no lago)" }
+  - { it: la gita, pt: "o passeio, a excursão" }
   - { it: la vista, pt: a vista }
   - { it: l'albergo, pt: o hotel }
   - { it: "Com'è andata?", pt: Como foi? }

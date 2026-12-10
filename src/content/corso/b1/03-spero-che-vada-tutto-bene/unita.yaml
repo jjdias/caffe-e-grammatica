@@ -21,8 +21,8 @@ parole:
   - { it: la prova, pt: a prova }
   - { it: il fidanzamento, pt: o noivado }
   - { it: sposarsi, pt: casar-se }
-  - { it: il testimone, pt: a testemunha, o padrinho de casamento }
+  - { it: il testimone, pt: "a testemunha, o padrinho de casamento" }
   - { it: la cerimonia, pt: a cerimônia }
-  - { it: augurarsi, pt: desejar, esperar }
+  - { it: augurarsi, pt: "desejar, esperar" }
   - { it: temere, pt: temer }
   - { it: è ora che…, pt: já é hora de… }

@@ -20,7 +20,7 @@ parole:
   - { it: arrivederci, pt: até logo / tchau }
   - { it: piacere!, pt: muito prazer! }
   - { it: grazie, pt: obrigado / obrigada }
-  - { it: prego, pt: de nada / por favor, entre }
+  - { it: prego, pt: "de nada / por favor, entre" }
   - { it: sì / no, pt: sim / não }
   - { it: la stazione, pt: a estação }
   - { it: il treno, pt: o trem }

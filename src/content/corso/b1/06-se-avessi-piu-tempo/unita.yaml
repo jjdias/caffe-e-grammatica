@@ -1,0 +1,27 @@
+livello: b1
+numero: 6
+titolo: Se avessi più tempo…
+sottotitolo: Fevereiro. Júlio está exausto, e no bar do Davide todos sonham com o que fariam se ganhassem na loteria.
+stato: bozza
+grammatica:
+  - Período hipotético da realidade (se + presente → presente/futuro)
+  - Período hipotético da possibilidade (se + congiuntivo imperfetto → condizionale)
+  - Se + imperativo; nel caso in cui, qualora (reconhecimento)
+obiettivi:
+  - Falar de condições reais e de hipóteses
+  - Contar sonhos e desejos ("se eu ganhasse…")
+  - Dar conselhos com "se fossi in te…"
+  - Conhecer as loterias italianas e a smorfia napoletana
+parole:
+  - { it: stanco morto, pt: morto de cansaço }
+  - { it: le occhiaie, pt: as olheiras }
+  - { it: staccare la spina, pt: "desligar, descansar (lit. tirar da tomada)" }
+  - { it: le ferie, pt: as férias (do trabalho) }
+  - { it: vincere, pt: "ganhar (um prêmio, um jogo)" }
+  - { it: guadagnare, pt: ganhar (dinheiro trabalhando) }
+  - { it: la schedina, pt: o volante da loteria }
+  - { it: il biglietto, pt: o bilhete }
+  - { it: il sogno nel cassetto, pt: o sonho guardado na gaveta }
+  - { it: la smorfia, pt: o livro que liga sonhos a números }
+  - { it: tentare la fortuna, pt: tentar a sorte }
+  - { it: il piano aziendale, pt: o plano de negócios }

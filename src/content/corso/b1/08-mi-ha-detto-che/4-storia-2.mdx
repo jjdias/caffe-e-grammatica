@@ -1,0 +1,90 @@
+---
+tipo: storia
+titolo: L'assemblea di condominio
+sottotitolo: Primeira assembleia de condomínio do Júlio. A fachada, as mesas do bar do Davide e uma proposta inesperada. Depois, a ata, para a Heloise que não pôde ir.
+esercizi:
+  - tipo: vero-falso
+    titolo: Hai capito?
+    istruzione: Vero o falso?
+    items:
+      - frase: L'amministratore ha detto che la facciata andava rifatta.
+        risposta: true
+      - frase: Il signor Galbiati voleva che il bar togliesse i tavolini.
+        risposta: true
+      - frase: Júlio ha proposto di fare una festa nel cortile.
+        risposta: false
+        spiegazione: Ha proposto che il bar chiudesse i tavolini alle undici e che Davide pulisse il marciapiede.
+      - frase: L'assemblea ha approvato i lavori della facciata.
+        risposta: true
+      - frase: Heloise era presente all'assemblea.
+        risposta: false
+        spiegazione: Era a una riunione di lavoro; Júlio le legge il verbale.
+
+  - tipo: lacuna
+    titolo: Il verbale
+    istruzione: Completa il verbale con il discorso indiretto.
+    items:
+      - testo: «La facciata è in cattivo stato.» → L'amministratore ha detto che la facciata {era} in cattivo stato.
+        spiegazione: presente → imperfetto.
+      - testo: «I lavori costeranno ottantamila euro.» → Ha detto che i lavori {sarebbero costati} ottantamila euro.
+        spiegazione: futuro → condizionale passato.
+      - testo: «Togliete i tavolini!» → Galbiati ha chiesto a Davide di {togliere} i tavolini.
+        spiegazione: imperativo → di + infinito.
+      - testo: «Quanto devo pagare io?» → La signora Pina ha chiesto quanto {doveva|dovesse} pagare lei.
+        spiegazione: domanda → quanto + imperfetto o congiuntivo; io → lei.
+      - testo: «Ho parlato con Davide ieri.» → Júlio ha detto che {aveva parlato} con Davide il giorno prima.
+        spiegazione: passato prossimo → trapassato; ieri → il giorno prima.
+
+  - tipo: multipla
+    titolo: Al condominio
+    istruzione: Scegli la risposta giusta.
+    items:
+      - domanda: Chi gestisce i conti e i lavori del condominio?
+        opzioni: [L'amministratore, La portinaia, Il sindaco]
+        risposta: L'amministratore
+      - domanda: Che cos'è il verbale?
+        opzioni: [Il documento scritto con le decisioni della riunione, Una multa della polizia, Il regolamento del palazzo]
+        risposta: Il documento scritto con le decisioni della riunione
+---
+
+{/* REVISAR: funcionamento da assembleia (convocação, quóruns, maioria para obras extraordinárias, votação por milésimos), valores das obras, regras sobre mesas de bar na calçada (licença do Comune, não do condomínio). */}
+
+Giovedì sera, ore 21. Nella sala comune al piano terra ci sono venti sedie, un tavolo e un uomo con una borsa piena di carte: il **ragionier Colli**, l'amministratore del condominio. È la prima assemblea di Júlio. Heloise ha una riunione di lavoro e non può venire.
+
+<Battuta chi="Colli">Buonasera a tutti. Primo punto all'ordine del giorno: la facciata. Purtroppo è in cattivo stato e va rifatta entro l'anno. Ho chiesto tre preventivi. Il più economico è di ottantamila euro.</Battuta>
+<Battuta chi="Galbiati">Ottantamila! E chi li paga?</Battuta>
+<Battuta chi="Colli">Tutti, signor Galbiati, secondo i millesimi. Come sempre.</Battuta>
+<Battuta chi="Pina">E io quanto devo pagare?</Battuta>
+<Battuta chi="Colli">Signora Pina, Lei è la portinaia, Lei non paga. Però vota, se ha la delega del signor Rossi.</Battuta>
+<Battuta chi="Pina">Ce l'ho. Ce l'ho sempre.</Battuta>
+
+Si vota. La facciata passa con quasi tutti i voti. Poi arriva il secondo punto: il bar di Davide.
+
+<Battuta chi="Galbiati">Io lo dico chiaramente: i tavolini del bar fanno rumore fino a mezzanotte. Il bar deve togliere i tavolini!</Battuta>
+<Battuta chi="Colli">Signor Galbiati, i tavolini sono sul marciapiede, e il permesso lo dà il Comune, non il condominio. Ma possiamo chiedere al signor Davide di collaborare.</Battuta>
+
+Júlio alza la mano. Tutti si girano: il brasiliano parla in assemblea!
+
+<Battuta chi="Júlio">Scusate. Ho parlato con Davide ieri. Mi ha detto che è disposto a ritirare i tavolini alle undici, e che pulirà il marciapiede ogni sera. E propone di offrire un caffè a tutti dopo le assemblee.</Battuta>
+<Battuta chi="Galbiati">Hm. Alle undici… e il caffè è compreso?</Battuta>
+<Battuta chi="Júlio">Compreso. Garantisco io.</Battuta>
+
+L'assemblea finisce alle undici e mezza: velocissima, dice la signora Pina. A casa, Heloise aspetta il racconto. Júlio legge il verbale, che il ragioniere ha mandato via mail.
+
+<Battuta chi="Júlio">«L'amministratore ha comunicato che la facciata era in cattivo stato e che i lavori sarebbero costati ottantamila euro. L'assemblea ha approvato. Il signor Galbiati ha chiesto che il bar togliesse i tavolini. Il signor Pereira ha riferito che il titolare del bar si era impegnato a ritirarli alle ore 23 e a pulire il marciapiede ogni sera…»</Battuta>
+<Battuta chi="Heloise">«Il signor Pereira ha riferito»! Sei diventato un vero milanese.</Battuta>
+<Battuta chi="Júlio">E non c'è scritto la cosa più importante: Galbiati mi ha chiesto se il caffè della torrefazione si potesse comprare anche per l'ufficio. Un nuovo cliente!</Battuta>
+
+<Box tipo="osserva">
+
+- *Ho parlato con Davide ieri* → no verbale: *il signor Pereira ha riferito che il titolare **si era impegnato***: passato prossimo → **trapassato**.
+- *Pulirà il marciapiede* → *si era impegnato **a pulire***: depois de *impegnarsi* vem **a + infinitivo**.
+- *Ha chiesto se il caffè **si potesse** comprare*: a pergunta indireta com o **congiuntivo**, típica da língua escrita e formal.
+
+</Box>
+
+<Box tipo="nota" titolo="I millesimi">
+
+Num condomínio italiano, cada apartamento tem um valor em **millesimi** (milésimos), calculado pelo tamanho e pela posição. As despesas e o peso do voto seguem esses números: quem tem o apartamento maior paga mais e "vale" mais na votação.
+
+</Box>

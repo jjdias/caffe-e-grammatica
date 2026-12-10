@@ -18,10 +18,10 @@ parole:
   - { it: il socio, pt: o sócio }
   - { it: andare in pensione, pt: aposentar-se }
   - { it: l'erede, pt: o herdeiro }
-  - { it: l'attività, pt: o negócio, o estabelecimento }
+  - { it: l'attività, pt: "o negócio, o estabelecimento" }
   - { it: gestire, pt: administrar }
   - { it: fidarsi di, pt: confiar em }
-  - { it: la bottega, pt: a loja, a oficina artesanal }
+  - { it: la bottega, pt: "a loja, a oficina artesanal" }
   - { it: "ci devo pensare", pt: preciso pensar }
   - { it: all'improvviso, pt: de repente }
   - { it: commosso, pt: emocionado }

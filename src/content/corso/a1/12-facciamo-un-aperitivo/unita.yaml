@@ -20,7 +20,7 @@ parole:
   - { it: sapere, pt: saber }
   - { it: "Ti va di…?", pt: Está a fim de…? }
   - { it: "Volentieri!", pt: Com prazer! }
-  - { it: "Mi dispiace, non posso.", pt: Sinto muito, não posso. }
+  - { it: "Mi dispiace, non posso.", pt: "Sinto muito, não posso." }
   - { it: "Purtroppo…", pt: Infelizmente… }
   - { it: l'aperitivo, pt: o aperitivo (happy hour) }
   - { it: "Cin cin!", pt: Saúde! (brinde) }

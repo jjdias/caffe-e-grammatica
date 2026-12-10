@@ -19,10 +19,10 @@ parole:
   - { it: il concorso, pt: o concurso }
   - { it: la giuria, pt: o júri }
   - { it: il premio, pt: o prêmio }
-  - { it: vincere (vinto), pt: vencer, ganhar }
+  - { it: vincere (vinto), pt: "vencer, ganhar" }
   - { it: perdere (perso), pt: perder }
   - { it: amaro, pt: amargo }
   - { it: acido, pt: ácido }
   - { it: il sapore, pt: o sabor }
   - { it: la squadra, pt: o time }
-  - { it: la partita, pt: a partida, o jogo }
+  - { it: la partita, pt: "a partida, o jogo" }

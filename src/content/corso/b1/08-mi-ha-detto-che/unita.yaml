@@ -1,0 +1,29 @@
+livello: b1
+numero: 8
+titolo: Mi ha detto che…
+sottotitolo: Abril. Uma fofoca da signora Pina corre o prédio inteiro, e o Júlio vai pela primeira vez a uma reunião de condomínio.
+stato: bozza
+grammatica:
+  - Discurso indireto com o verbo introdutório no presente (dice che…)
+  - Discurso indireto no passado (ha detto che…), mudança de tempos
+  - Mudança de pronomes, possessivos e advérbios (domani → il giorno dopo)
+  - Imperativo no discurso indireto (mi ha detto di…)
+  - Perguntas indiretas (mi ha chiesto se…, mi ha chiesto dove…)
+obiettivi:
+  - Contar o que outra pessoa disse
+  - Transmitir um recado
+  - Entender e resumir uma ata de reunião
+  - Participar de uma assembleia de condomínio
+parole:
+  - { it: il pettegolezzo, pt: a fofoca }
+  - { it: spettegolare, pt: fofocar }
+  - { it: la voce (che gira), pt: o boato }
+  - { it: riferire, pt: "relatar, transmitir" }
+  - { it: il messaggio, pt: "a mensagem, o recado" }
+  - { it: il condominio, pt: "o condomínio, o prédio" }
+  - { it: l'amministratore, pt: o síndico (profissional) }
+  - { it: l'assemblea condominiale, pt: a assembleia de condomínio }
+  - { it: il verbale, pt: a ata }
+  - { it: le spese condominiali, pt: as despesas do condomínio }
+  - { it: la facciata, pt: a fachada }
+  - { it: votare, pt: votar }

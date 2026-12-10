@@ -26,4 +26,4 @@ parole:
   - { it: la fermata, pt: o ponto / a parada }
   - { it: il binario, pt: a plataforma }
   - { it: a piedi, pt: a pé }
-  - { it: "Scusi, dov'è…?", pt: Com licença, onde fica…? }
+  - { it: "Scusi, dov'è…?", pt: "Com licença, onde fica…?" }

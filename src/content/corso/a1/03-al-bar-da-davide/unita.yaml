@@ -27,4 +27,4 @@ parole:
   - { it: il cornetto / la brioche, pt: o croissant }
   - { it: "Quant'è?", pt: Quanto é? }
   - { it: "per favore", pt: por favor }
-  - { it: buono / buona, pt: bom / boa, gostoso / gostosa }
+  - { it: buono / buona, pt: "bom / boa, gostoso / gostosa" }

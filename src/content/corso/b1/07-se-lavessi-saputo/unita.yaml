@@ -1,0 +1,28 @@
+livello: b1
+numero: 7
+titolo: Se l'avessi saputo…
+sottotitolo: Março. Um pedido de hotel dá errado na torrefação, e o casamento da Chiara e do Luca no lago de Como tem chuva, atrasos e muita sorte.
+stato: bozza
+grammatica:
+  - Condizionale passato (avrei fatto, sarei andato)
+  - Desejos e conselhos não realizados (avrei voluto, avresti dovuto)
+  - Período hipotético da irrealidade (se + congiuntivo trapassato → condizionale passato)
+  - Período hipotético misto (se avessi studiato, adesso parlerei…)
+obiettivi:
+  - Falar de algo que não aconteceu e de arrependimentos
+  - Criticar ou lamentar com "avresti dovuto…"
+  - Pedir desculpas a um cliente e explicar um erro
+  - Conhecer as superstições italianas
+parole:
+  - { it: l'ordine / l'ordinazione, pt: o pedido (de mercadoria) }
+  - { it: lo sbaglio / l'errore, pt: o erro }
+  - { it: scusarsi, pt: pedir desculpas }
+  - { it: rimediare, pt: "remediar, consertar a situação" }
+  - { it: le nozze / il matrimonio, pt: o casamento }
+  - { it: la sposa / lo sposo, pt: a noiva / o noivo }
+  - { it: il testimone, pt: "a testemunha, o padrinho de casamento" }
+  - { it: le fedi, pt: as alianças }
+  - { it: le bomboniere, pt: as lembrancinhas de casamento }
+  - { it: il rinfresco, pt: "o coquetel, a recepção" }
+  - { it: pentirsi, pt: arrepender-se }
+  - { it: la scaramanzia, pt: a superstição (para afastar o azar) }

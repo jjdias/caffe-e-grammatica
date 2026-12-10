@@ -18,10 +18,10 @@ parole:
   - { it: ricoverare, pt: internar }
   - { it: dimettere, pt: dar alta }
   - { it: il commercialista, pt: o contador }
-  - { it: la società, pt: a sociedade, a empresa }
-  - { it: la quota, pt: a cota, a participação }
+  - { it: la società, pt: "a sociedade, a empresa" }
+  - { it: la quota, pt: "a cota, a participação" }
   - { it: la partita IVA, pt: o registro fiscal de autônomo ou empresa (≈ CNPJ) }
   - { it: firmare, pt: assinar }
   - { it: il contratto, pt: o contrato }
   - { it: nonostante, pt: apesar de }
-  - { it: sistemare, pt: arrumar, resolver }
+  - { it: sistemare, pt: "arrumar, resolver" }

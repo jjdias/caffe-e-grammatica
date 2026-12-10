@@ -19,7 +19,7 @@ parole:
   - { it: ci vuole / ci vogliono, pt: é preciso / leva (tempo) }
   - { it: il trasloco, pt: a mudança }
   - { it: spostare, pt: mudar de lugar }
-  - { it: lo scaffale, pt: a estante, a prateleira }
+  - { it: lo scaffale, pt: "a estante, a prateleira" }
   - { it: la scatola, pt: a caixa }
   - { it: pesante, pt: pesado }
   - { it: la bancarella, pt: a barraca de feira }

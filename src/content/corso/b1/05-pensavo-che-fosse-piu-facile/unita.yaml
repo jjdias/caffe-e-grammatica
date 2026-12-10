@@ -1,0 +1,27 @@
+livello: b1
+numero: 5
+titolo: Pensavo che fosse più facile
+sottotitolo: No banco com o signor Ferraris, e em Treviso, à procura da vila do bisavô da Heloise.
+stato: bozza
+grammatica:
+  - Congiuntivo imperfetto (fosse, avessi, facesse…)
+  - Congiuntivo trapassato (avessi fatto, fosse partito)
+  - Concordância dos tempos (penso che sia × pensavo che fosse)
+obiettivi:
+  - Falar de opiniões, desejos e expectativas no passado
+  - Dizer o que eu imaginava e o que descobri
+  - Explicar um pedido de financiamento num banco
+  - Conhecer a emigração vêneta para o Brasil
+parole:
+  - { it: la banca / lo sportello, pt: o banco / o guichê }
+  - { it: il direttore di filiale, pt: o gerente da agência }
+  - { it: la garanzia, pt: a garantia }
+  - { it: il tasso d'interesse, pt: a taxa de juros }
+  - { it: la rata, pt: a parcela }
+  - { it: il bilancio, pt: o balanço }
+  - { it: aspettarsi, pt: "esperar (uma coisa), imaginar" }
+  - { it: il bisnonno, pt: o bisavô }
+  - { it: l'archivio parrocchiale, pt: o arquivo da paróquia }
+  - { it: le radici, pt: as raízes }
+  - { it: il paese, pt: "a vila, a cidadezinha (e o país)" }
+  - { it: commuoversi, pt: emocionar-se }

@@ -1,0 +1,28 @@
+livello: b1
+numero: 9
+titolo: Il caffè viene tostato a mano
+sottotitolo: Fim de abril. Júlio e Rinaldi vão a Trieste, a capital do café, visitar um importador. No caminho, uma boa notícia do banco.
+stato: bozza
+grammatica:
+  - Voz passiva com essere (em todos os tempos)
+  - Voz passiva com venire (só nos tempos simples)
+  - "andare + particípio (obrigação: va fatto)"
+  - O si passivante (qui si vendono…)
+obiettivi:
+  - Descrever um processo de produção
+  - Falar de regras e obrigações de forma impessoal
+  - Entender textos informativos e avisos
+  - Pedir café "à triestina"
+parole:
+  - { it: il porto, pt: o porto }
+  - { it: l'importatore, pt: o importador }
+  - { it: il magazzino, pt: "o armazém, o depósito" }
+  - { it: il caffè crudo / verde, pt: o café cru / verde }
+  - { it: il sacco di iuta, pt: a saca de juta }
+  - { it: scaricare, pt: descarregar }
+  - { it: assaggiare, pt: "provar, degustar" }
+  - { it: la degustazione, pt: a degustação }
+  - { it: la lavorazione, pt: o processamento }
+  - { it: approvare, pt: aprovar }
+  - { it: il nero (a Trieste), pt: o espresso }
+  - { it: il capo in b (a Trieste), pt: o macchiato no copo }
