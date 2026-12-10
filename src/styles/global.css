@@ -996,3 +996,158 @@ select:disabled {
   opacity: 1;
   color: var(--espresso);
 }
+
+/* ---------- Palestra (treino livre) ---------- */
+.pal-scelta {
+  display: grid;
+  gap: 1rem;
+}
+.pal-gruppo {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.pal-gruppo[hidden] {
+  display: none;
+}
+.pal-gruppo legend {
+  font: 700 1.1rem var(--font-titoli);
+  color: var(--espresso);
+  margin-bottom: 0.5rem;
+  padding: 0;
+}
+.pal-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.pal-chip input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.pal-chip span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.45rem 1.1rem;
+  border: 1.5px solid var(--bordo);
+  border-radius: 999px;
+  background: var(--carta);
+  font-weight: 600;
+  cursor: pointer;
+}
+.pal-chip input:checked + span {
+  background: var(--caffe);
+  border-color: var(--caffe);
+  color: #fff;
+}
+.pal-chip input:focus-visible + span {
+  outline: 3px solid var(--caffe-chiaro);
+  outline-offset: 2px;
+}
+.pal-rapidi {
+  margin: 0 0 0.3rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+.pal-rapidi .btn {
+  min-height: 36px;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.92rem;
+}
+.pal-lista-unita {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  gap: 0.15rem 1rem;
+}
+.pal-lista-unita label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 40px;
+  cursor: pointer;
+}
+.pal-lista-unita input {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--caffe);
+  flex: none;
+}
+.pal-num {
+  flex: none;
+  min-width: 1.6rem;
+  font-weight: 700;
+  color: var(--caffe);
+}
+.pal-azioni {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+.pal-nota {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--testo-tenue);
+}
+.pal-errore-scelta {
+  margin: 0;
+  color: var(--rosso);
+  font-weight: 600;
+}
+.pal-errore-scelta[hidden],
+.pal-gioco[hidden],
+.pal-fine[hidden],
+.pal-scelta[hidden],
+.pal-ripasso[hidden] {
+  display: none;
+}
+.pal-testata {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.pal-contatore {
+  margin: 0;
+  font-weight: 700;
+  color: var(--espresso);
+}
+.pal-barra[hidden] {
+  display: none;
+}
+.pal-origine {
+  margin: 0 0 0.4rem;
+  font-size: 0.88rem;
+  color: var(--testo-tenue);
+}
+.pal-di-nuovo {
+  margin-left: 0.3rem;
+}
+.pal-es .es-titolo {
+  font-size: 1.25rem;
+}
+.pal-es .es-items {
+  list-style: none;
+  padding-left: 0;
+}
+.pal-es .item {
+  margin-left: 0;
+}
+.pal-ripasso {
+  margin: 0.6rem 0 0;
+  font-size: 0.95rem;
+}
+.pal-fine h2 {
+  margin-top: 0;
+}
+.pal-da-rivedere ul {
+  margin-top: 0.3rem;
+}

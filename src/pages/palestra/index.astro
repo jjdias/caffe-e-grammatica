@@ -1,0 +1,111 @@
+---
+import Base from '../../layouts/Base.astro';
+import { url, LIVELLI, unitaDelLivello } from '../../lib/corso';
+
+const livelli = await Promise.all(
+  (Object.keys(LIVELLI) as (keyof typeof LIVELLI)[]).map(async (l) => ({
+    sigla: l,
+    nome: LIVELLI[l].nome,
+    unita: (await unitaDelLivello(l)).map((u) => ({ numero: u.data.numero, titolo: u.data.titolo })),
+    banco: url(`palestra/${l}.json`).replace(/\/$/, ''),
+  })),
+);
+const descrizione =
+  'Treino livre de italiano: escolha o nível e as unidades e responda a perguntas sorteadas, com correção na hora. As que você errar voltam depois.';
+---
+
+<Base titolo="Palestra: treino livre" descrizione={descrizione}>
+  <nav class="briciole" aria-label="Você está em"><a href={url()}>Início</a> › Palestra</nav>
+  <h1>Palestra</h1>
+  <p class="sottotitolo">
+    <em>Palestra</em> é "academia" em italiano. Aqui você treina com perguntas sorteadas das unidades, uma de cada vez.
+  </p>
+
+  <noscript>
+    <p class="avviso">A Palestra precisa de JavaScript. Sem ele, faça os exercícios direto nas páginas das unidades.</p>
+  </noscript>
+
+  <form id="pal-scelta" class="card pal-scelta" data-livelli={JSON.stringify(livelli.map((l) => ({ sigla: l.sigla, banco: l.banco })))}>
+    <fieldset class="pal-gruppo">
+      <legend>1. Nível</legend>
+      <div class="pal-chips">
+        {
+          livelli.map((l, i) => (
+            <label class="pal-chip">
+              <input type="radio" name="livello" value={l.sigla} checked={i === 0} />
+              <span>{l.nome}</span>
+            </label>
+          ))
+        }
+      </div>
+    </fieldset>
+
+    {
+      livelli.map((l, i) => (
+        <fieldset class="pal-gruppo pal-unita" data-livello={l.sigla} hidden={i !== 0}>
+          <legend>2. Unidades do {l.nome}</legend>
+          <p class="pal-rapidi">
+            <button type="button" class="btn btn-leggero" data-seleziona="tutte">Marcar todas</button>
+            <button type="button" class="btn btn-leggero" data-seleziona="nessuna">Desmarcar todas</button>
+          </p>
+          <ul class="pal-lista-unita">
+            {l.unita.map((u) => (
+              <li>
+                <label>
+                  <input type="checkbox" name={`unita-${l.sigla}`} value={u.numero} checked />
+                  <span class="pal-num">{u.numero}</span> {u.titolo}
+                </label>
+              </li>
+            ))}
+          </ul>
+        </fieldset>
+      ))
+    }
+
+    <fieldset class="pal-gruppo">
+      <legend>3. Quantas perguntas?</legend>
+      <div class="pal-chips">
+        <label class="pal-chip"><input type="radio" name="quantita" value="10" checked /><span>10</span></label>
+        <label class="pal-chip"><input type="radio" name="quantita" value="20" /><span>20</span></label>
+        <label class="pal-chip"><input type="radio" name="quantita" value="0" /><span>Sem fim</span></label>
+      </div>
+    </fieldset>
+
+    <p class="pal-errore-scelta" role="alert" hidden>Marque pelo menos uma unidade.</p>
+    <div class="pal-azioni">
+      <button type="submit" class="btn btn-primario btn-grande">Começar</button>
+      <button type="button" class="btn" id="pal-ripassa-errori" hidden>Revisar meus erros</button>
+    </div>
+    <p class="pal-nota">
+      As perguntas vêm dos exercícios, das autoavaliações e das revisões. As que você errar voltam algumas perguntas
+      depois e ficam guardadas neste navegador. Uma pergunta sai da lista de erros quando você acerta duas vezes
+      seguidas.
+    </p>
+  </form>
+
+  <section id="pal-gioco" class="pal-gioco" hidden aria-live="polite">
+    <div class="pal-testata">
+      <p class="pal-contatore"></p>
+      <button type="button" class="btn btn-leggero" id="pal-termina">Encerrar</button>
+    </div>
+    <div class="barra pal-barra" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso da rodada">
+      <span class="barra-testo"></span>
+    </div>
+    <div id="pal-domanda"></div>
+  </section>
+
+  <section id="pal-fine" class="card pal-fine" hidden>
+    <h2>Fim da rodada</h2>
+    <p class="pal-risultato"></p>
+    <div class="pal-da-rivedere"></div>
+    <div class="pal-azioni">
+      <button type="button" class="btn btn-primario" id="pal-ancora">Treinar de novo</button>
+      <button type="button" class="btn" id="pal-errori-fine" hidden>Revisar meus erros</button>
+      <button type="button" class="btn btn-leggero" id="pal-cambia">Mudar a escolha</button>
+    </div>
+  </section>
+</Base>
+
+<script>
+  import '../../scripts/palestra';
+</script>

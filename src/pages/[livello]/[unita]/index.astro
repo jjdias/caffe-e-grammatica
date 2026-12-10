@@ -69,4 +69,8 @@ const chiavi = sezioni.map((s) => chiaveSezione(u, s));
   </ol>
 
   {sezioni[0] && <p class="centro"><a class="btn btn-primario btn-grande" href={urlSezione(u, sezioni[0])}>Começar →</a></p>}
+  <p class="centro">
+    Já estudou esta unidade?{' '}
+    <a href={`${url('palestra')}?livello=${d.livello}&unita=${d.numero}`}>Treine com perguntas sorteadas na Palestra</a>.
+  </p>
 </Base>

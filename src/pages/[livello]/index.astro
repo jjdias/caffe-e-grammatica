@@ -43,6 +43,12 @@ const jsonld =
   <nav class="briciole" aria-label="Você está em"><a href={url()}>Início</a> › {info.nome}</nav>
   <h1>Nível {info.nome}</h1>
   <p class="sottotitolo">{info.descrizione}</p>
+  {PROGRAMMA[livello].length > 0 && (
+    <p class="card">
+      🏋️ Quer treinar? Na <a href={`${url('palestra')}?livello=${livello}`}>Palestra</a> você escolhe as unidades e
+      responde a perguntas sorteadas, com correção na hora.
+    </p>
+  )}
   {livello === 'b1' && (
     <p class="card">
       🎯 Vai fazer a prova de italiano para a cidadania? Leia o guia{' '}

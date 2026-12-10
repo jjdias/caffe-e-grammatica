@@ -162,6 +162,16 @@ Marque as palavras certas com colchetes.
 - Apóstrofos `'` e `’` contam como iguais.
 - Quando a única diferença é o acento (`e` × `è`), o aluno vê "Quase! Atenção aos acentos.", mas conta como erro.
 
+### A Palestra (treino livre)
+
+Os exercícios das etapas **Esercizi**, **Autovalutazione** e **Facciamo il punto** também entram na [Palestra](https://jjdias.github.io/caffe-e-grammatica/palestra/), onde cada item aparece **sozinho**, sorteado, fora da unidade. Por isso:
+
+- cada item precisa fazer sentido sem o resto do exercício (a `istruzione`, o `titolo` e o `esempio` aparecem junto);
+- exercícios de compreensão de um texto ficam de fora automaticamente se o `titolo` tiver "capito" (*Hai capito?*), e também todo `vero-falso` das revisões;
+- os exercícios das etapas **Storia** e **L'Italia e gli italiani** não entram, porque dependem do texto lido;
+- `abbina` entra em grupos de até 4 pares;
+- se você mudar a ordem dos exercícios ou dos itens, a lista de erros salva no navegador dos alunos pode perder alguns itens. Não é grave, mas evite reordenar sem motivo.
+
 ## Revisões ("Facciamo il punto")
 
 As revisões ficam como a última etapa da unidade que fecha o bloco (unidades 4, 9 e 14), com `tipo: ripasso`. Por exemplo: `04-una-giornata-a-milano/7-ripasso.mdx`.
