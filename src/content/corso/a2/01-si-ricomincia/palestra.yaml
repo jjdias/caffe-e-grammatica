@@ -1,0 +1,67 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: Presente o passato prossimo?
+    istruzione: Escreva o verbo entre parênteses no tempo certo.
+    items:
+      - Ogni mattina Júlio {prende} il tram alle otto. (prendere)
+      - Ieri Heloise {ha lavorato} fino a tardi. (lavorare)
+      - Sabato scorso noi {siamo andati} al cinema. (andare)
+      - Di solito i ragazzi {fanno} colazione al bar. (fare)
+      - testo: L'anno scorso Sofia {è tornata} a Palermo. (tornare)
+        spiegazione: tornare usa essere, e o particípio concorda com Sofia.
+      - Che cosa {hai mangiato} a pranzo? (mangiare)
+
+  - tipo: multipla
+    titolo: Già, appena, ancora
+    istruzione: Escolha a palavra certa.
+    items:
+      - domanda: Hai ___ scritto il curriculum? — Sì, ho finito ieri.
+        opzioni: [già, ancora, appena]
+        risposta: già
+      - domanda: Non ho ___ trovato lavoro.
+        opzioni: [ancora, già, appena]
+        risposta: ancora
+        spiegazione: non… ancora = ainda não.
+      - domanda: Il corso è ___ cominciato, cinque minuti fa.
+        opzioni: [appena, ancora, mai]
+        risposta: appena
+        spiegazione: appena = acabou de.
+      - domanda: Sei ___ stato a Napoli? — No, mai.
+        opzioni: [già, ancora, appena]
+        risposta: già
+
+  - tipo: multipla
+    titolo: Da, fa o per?
+    istruzione: Escolha a preposição certa.
+    items:
+      - domanda: Studio italiano ___ due anni (e continuo a studiare).
+        opzioni: [da, fa, per]
+        risposta: da
+        spiegazione: Ação que continua até hoje → presente + da.
+      - domanda: Sono arrivato a Milano due anni ___.
+        opzioni: [fa, da, per]
+        risposta: fa
+      - domanda: Ho lavorato in banca ___ cinque anni, poi ho cambiato lavoro.
+        opzioni: [per, da, fa]
+        risposta: per
+        spiegazione: Duração fechada no passado → per.
+      - domanda: ___ quanto tempo abiti a Milano?
+        opzioni: [Da, Fa, Per]
+        risposta: Da
+      - domanda: Ho finito il curriculum un'ora ___.
+        opzioni: [fa, da, per]
+        risposta: fa
+
+  - tipo: ordina
+    titolo: Il curriculum
+    istruzione: Monte as frases.
+    items:
+      - frase: Ho appena finito il curriculum.
+        traduzione: Acabei de terminar o currículo.
+      - frase: Da quanto tempo studi italiano?
+        traduzione: Há quanto tempo você estuda italiano?
+      - frase: Non ho ancora fatto il colloquio.
+        traduzione: Ainda não fiz a entrevista.
+      - frase: Sono tornato a scuola una settimana fa.
+        traduzione: Voltei às aulas uma semana atrás.

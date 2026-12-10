@@ -1,0 +1,59 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: trasforma
+    titolo: La forma passiva
+    istruzione: Trasforma la frase alla forma passiva con essere.
+    esempio: Rinaldi tosta il caffè. → Il caffè è tostato da Rinaldi.
+    items:
+      - da: L'importatore scarica i sacchi.
+        risposta: [I sacchi sono scaricati dall'importatore.]
+      - da: Gli operai hanno pulito il magazzino.
+        risposta: [Il magazzino è stato pulito dagli operai.]
+      - da: La giuria approverà la miscela.
+        risposta: [La miscela sarà approvata dalla giuria.]
+      - da: Molti turisti visitano Trieste.
+        risposta: [Trieste è visitata da molti turisti.]
+
+  - tipo: multipla
+    titolo: Essere, venire o andare?
+    istruzione: Scegli la forma giusta.
+    items:
+      - domanda: Il caffè ___ tostato a mano ogni mattina.
+        opzioni: [viene, va, ha]
+        risposta: viene
+        spiegazione: venire = passiva de ação (é tostado).
+      - domanda: Il caffè crudo ___ conservato in un luogo asciutto.
+        opzioni: [va, ha, viene stato]
+        risposta: va
+        spiegazione: andare + particípio = deve ser.
+      - domanda: La nave ___ stata scaricata ieri.
+        opzioni: [è, viene, va]
+        risposta: è
+        spiegazione: Nos tempos compostos só funciona essere.
+      - domanda: Queste regole ___ rispettate da tutti.
+        opzioni: [vanno, hanno, stanno]
+        risposta: vanno
+
+  - tipo: lacuna
+    titolo: Il si passivante
+    istruzione: Completa con la forma giusta del verbo (si + verbo).
+    items:
+      - testo: A Trieste il caffè si {beve} al banco. (bere)
+      - testo: In questo porto si {scaricano} migliaia di sacchi. (scaricare)
+        spiegazione: Sujeito plural (migliaia di sacchi) → verbo no plural.
+      - Qui si {vende} caffè crudo. (vendere)
+      - A Trieste si {chiedono} un nero e un capo. (chiedere)
+      - Come si {dice} «cappuccino» a Trieste? (dire)
+
+  - tipo: ordina
+    titolo: Al porto
+    istruzione: Riordina le parole.
+    items:
+      - frase: Il caffè viene assaggiato prima dell'acquisto.
+        traduzione: O café é provado antes da compra.
+      - frase: Questi sacchi vanno controllati uno per uno.
+        traduzione: Estes sacos devem ser conferidos um por um.
+      - frase: Il magazzino è stato costruito cento anni fa.
+        traduzione: O armazém foi construído cem anos atrás.
+      - frase: Qui si parlano molte lingue.
+        traduzione: Aqui se falam muitas línguas.

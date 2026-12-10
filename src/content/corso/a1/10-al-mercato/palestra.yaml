@@ -1,0 +1,60 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: multipla
+    titolo: Mi piace o mi piacciono?
+    istruzione: Escolha a forma certa.
+    items:
+      - domanda: Mi ___ le fragole.
+        opzioni: [piacciono, piace]
+        risposta: piacciono
+        spiegazione: le fragole é plural → piacciono.
+      - domanda: Ti ___ il mercato?
+        opzioni: [piace, piacciono]
+        risposta: piace
+      - domanda: A Heloise non ___ i pomodori spagnoli.
+        opzioni: [piacciono, piace]
+        risposta: piacciono
+      - domanda: Mi ___ cucinare.
+        opzioni: [piace, piacciono]
+        risposta: piace
+        spiegazione: Com verbo no infinitivo → piace.
+
+  - tipo: lacuna
+    titolo: Il partitivo
+    istruzione: Complete com del, della, dello, dell', dei, degli ou delle.
+    items:
+      - testo: Vorrei {del} pane.
+      - testo: Compro {delle} arance.
+      - testo: Ci sono {dei} pomodori freschi?
+      - testo: Prendo {dello} zucchero.
+        spiegazione: lo zucchero → dello.
+      - testo: Vorrei {dell'}acqua.
+      - testo: Prendo {degli} spinaci.
+        spiegazione: gli spinaci → degli.
+
+  - tipo: trasforma
+    titolo: Più gentile
+    istruzione: Peça com vorrei e per favore, como no exemplo.
+    esempio: un chilo di mele → Vorrei un chilo di mele, per favore.
+    items:
+      - da: mezzo chilo di pomodori
+        risposta: ["Vorrei mezzo chilo di pomodori, per favore."]
+      - da: un etto di prosciutto
+        risposta: ["Vorrei un etto di prosciutto, per favore."]
+      - da: delle arance
+        risposta: ["Vorrei delle arance, per favore."]
+
+  - tipo: ordina
+    titolo: Al mercato
+    istruzione: Monte as frases.
+    items:
+      - frase: Quanto costano le fragole?
+        traduzione: Quanto custam os morangos?
+      - frase: Vorrei un chilo di mele, per favore.
+        traduzione: Eu queria um quilo de maçãs, por favor.
+      - frase: No, grazie, basta così.
+        traduzione: Não, obrigado, é só isso.
+      - frase: Mi piace fare la spesa al mercato.
+        traduzione: Eu gosto de fazer compras na feira.
+      - frase: Un sacchetto, per favore.
+        traduzione: Uma sacolinha, por favor.

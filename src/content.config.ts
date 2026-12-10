@@ -122,4 +122,12 @@ const sezioni = defineCollection({
   }),
 });
 
-export const collections = { unita, sezioni };
+/** Exercícios extras, só para a Palestra (um palestra.yaml por unidade). */
+const extra = defineCollection({
+  loader: glob({ pattern: '**/palestra.yaml', base: './src/content/corso' }),
+  schema: z.object({
+    esercizi: z.array(esercizioSchema).min(1),
+  }),
+});
+
+export const collections = { unita, sezioni, extra };

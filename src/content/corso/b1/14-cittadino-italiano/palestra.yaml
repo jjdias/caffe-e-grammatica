@@ -1,0 +1,55 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: multipla
+    titolo: Ripasso del B1
+    istruzione: Scegli la forma giusta.
+    items:
+      - domanda: Spero che il decreto ___ presto.
+        opzioni: [arrivi, arriva, arrivasse]
+        risposta: arrivi
+      - domanda: Se avessi saputo la data, ___ prima.
+        opzioni: [sarei venuto, verrei, venivo]
+        risposta: sarei venuto
+      - domanda: Il giuramento ___ davanti al sindaco.
+        opzioni: [viene fatto, va fatto stato, fa]
+        risposta: viene fatto
+      - domanda: Pensavo che la cerimonia ___ più lunga.
+        opzioni: [fosse, sia, è]
+        risposta: fosse
+      - domanda: Il sindaco ha detto che ___ i diritti e i doveri.
+        opzioni: [avremmo avuto, avremo, abbiamo avuto]
+        risposta: avremmo avuto
+      - domanda: ___ il giuramento, siamo andati a festeggiare.
+        opzioni: [Fatto, Facendo, Fare]
+        risposta: Fatto
+      - domanda: Nel 1895 Angelo Bortolin ___ per il Brasile.
+        opzioni: [partì, partirebbe, parta]
+        risposta: partì
+      - domanda: Benché ___ stanca, Heloise sorride.
+        opzioni: [sia, è, sarebbe]
+        risposta: sia
+
+  - tipo: lacuna
+    titolo: Il modo giusto
+    istruzione: Completa con il verbo al modo e al tempo giusti.
+    items:
+      - Se {superi} l'esame, festeggiamo. (superare)
+      - Se {potessi} votare, voterei. (potere)
+      - testo: È importante che tutti {conoscano} la Costituzione. (conoscere)
+      - testo: Credevo che il decreto {fosse arrivato} a gennaio. (arrivare)
+        spiegazione: Principal no passado + ação anterior → congiuntivo trapassato.
+      - Sono sicuro che {è} la scelta giusta. (essere)
+      - Al posto tuo {porterei} anche il passaporto. (portare)
+
+  - tipo: ordina
+    titolo: Cittadino italiano
+    istruzione: Riordina le parole.
+    items:
+      - frase: Giuro di essere fedele alla Repubblica.
+        traduzione: Juro ser fiel à República.
+      - frase: Non avrei mai pensato di arrivare fin qui.
+        traduzione: Eu nunca teria imaginado chegar até aqui.
+      - frase: Se non mi avessi aiutato, non ce l'avrei fatta.
+        traduzione: Se você não tivesse me ajudado, eu não teria conseguido.
+      - frase: Finalmente abbiamo raggiunto il traguardo.
+        traduzione: Finalmente alcançamos a meta.

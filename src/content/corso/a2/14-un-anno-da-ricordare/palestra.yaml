@@ -1,0 +1,57 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: multipla
+    titolo: Un anno di grammatica
+    istruzione: Escolha a forma certa.
+    items:
+      - domanda: Quando ero piccolo ___ sempre al mare.
+        opzioni: [andavo, sono andato, andrò]
+        risposta: andavo
+      - domanda: Domani ___ i risultati dell'esame.
+        opzioni: [sapremo, sapevamo, sappiamo saputo]
+        risposta: sapremo
+      - domanda: Al posto tuo ___ subito il contratto.
+        opzioni: [firmerei, firmavo, firmo stato]
+        risposta: firmerei
+      - domanda: Ho comprato le pesche. ___ ho comprate due chili.
+        opzioni: [Ne, Ci, Le]
+        risposta: Ne
+      - domanda: Il regalo per Ana? ___ porto io in Brasile.
+        opzioni: [Glielo, Gliele, Te lo]
+        risposta: Glielo
+      - domanda: Questa è l'estate più bella ___ mia vita.
+        opzioni: [della, che, di]
+        risposta: della
+
+  - tipo: lacuna
+    titolo: I tempi del passato
+    istruzione: Escreva o verbo no imperfetto ou no passato prossimo.
+    items:
+      - Quando {ho saputo} il voto, {ero} felicissimo. (sapere, essere)
+      - Mentre {aspettavamo} i risultati, Rinaldi {è arrivato} con un caffè. (aspettare, arrivare)
+      - L'anno scorso {ho superato} l'esame A1. (superare)
+      - testo: Il lido {era} pieno perché {era} Ferragosto. (essere, essere)
+
+  - tipo: multipla
+    titolo: Il trapassato prossimo
+    istruzione: Reconheça o tempo. Que frase usa o trapassato prossimo?
+    items:
+      - domanda: Qual é o trapassato prossimo?
+        opzioni: ["Quando sono arrivato, il treno era già partito.", "Quando sono arrivato, il treno partiva.", "Quando arriverò, il treno partirà."]
+        risposta: "Quando sono arrivato, il treno era già partito."
+      - domanda: Non avevo mai visto il mare così bello. O que quer dizer?
+        opzioni: [Eu nunca tinha visto o mar tão bonito., Eu nunca vejo o mar tão bonito., Eu nunca verei o mar tão bonito.]
+        risposta: Eu nunca tinha visto o mar tão bonito.
+
+  - tipo: ordina
+    titolo: Buone vacanze!
+    istruzione: Monte as frases.
+    items:
+      - frase: Ho superato l'esame con un bel voto.
+        traduzione: Passei na prova com uma boa nota.
+      - frase: La torrefazione è chiusa per ferie.
+        traduzione: A torrefação está fechada para férias.
+      - frase: Mi mancherete tanto!
+        traduzione: Vou sentir muita falta de vocês!
+      - frase: Ne parliamo a settembre.
+        traduzione: Falamos disso em setembro.

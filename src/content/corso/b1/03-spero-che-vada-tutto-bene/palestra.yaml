@@ -1,0 +1,58 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: I congiuntivi irregolari
+    istruzione: Completa con il congiuntivo presente.
+    items:
+      - Spero che {vada} tutto bene. (andare)
+      - testo: Voglio che tu {faccia} l'esame a dicembre. (fare)
+        spiegazione: fare → faccia.
+      - È importante che Chiara {sappia} la data. (sapere)
+      - Spero che Luca {venga} alla festa. (venire)
+      - testo: Ho paura che non {possiamo} venire. (potere)
+      - Bisogna che voi {diate} i documenti entro venerdì. (dare)
+      - Speriamo che {stiano} bene. (stare)
+      - testo: È ora che tu ti {iscriva} all'esame! (iscriversi)
+
+  - tipo: multipla
+    titolo: Desideri, paure, necessità
+    istruzione: Scegli la forma giusta.
+    items:
+      - domanda: Mi auguro che la cerimonia ___ bella.
+        opzioni: [sia, è, sarà stata]
+        risposta: sia
+      - domanda: Spero di ___ l'esame a dicembre.
+        opzioni: [fare, faccia, faccio]
+        risposta: fare
+        spiegazione: Mesmo sujeito (io spero / io faccio) → di + infinitivo.
+      - domanda: Temo che la scadenza ___ già passata.
+        opzioni: [sia, è stata, fosse]
+        risposta: sia
+      - domanda: Chiara vuole che Heloise ___ la testimone.
+        opzioni: [faccia, fa, fare]
+        risposta: faccia
+
+  - tipo: trasforma
+    titolo: Lo stesso soggetto?
+    istruzione: Correggi la frase. Con lo stesso soggetto non si usa «che» + congiuntivo, ma «di» + infinito.
+    esempio: Spero che io passi l'esame. → Spero di passare l'esame.
+    items:
+      - da: Temo che io sbagli la data.
+        risposta: [Temo di sbagliare la data.]
+      - da: Chiara spera che lei si sposi in Sardegna.
+        risposta: [Chiara spera di sposarsi in Sardegna.]
+      - da: Credo che io abbia capito.
+        risposta: [Credo di aver capito., Credo di avere capito.]
+
+  - tipo: ordina
+    titolo: Auguri!
+    istruzione: Riordina le parole.
+    items:
+      - frase: Spero che vada tutto bene.
+        traduzione: Espero que dê tudo certo.
+      - frase: È ora che ti iscriva.
+        traduzione: Já está na hora de você se inscrever.
+      - frase: Ci auguriamo che siate felici.
+        traduzione: Desejamos que vocês sejam felizes.
+      - frase: Bisogna che compili il modulo entro domani.
+        traduzione: É preciso que você preencha o formulário até amanhã.

@@ -1,0 +1,58 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: L'imperfetto
+    istruzione: Escreva o verbo no imperfetto.
+    items:
+      - Da bambino {abitavo} in campagna. (abitare)
+      - Ogni estate noi {andavamo} dal nonno. (andare)
+      - Il nonno {aveva} una fazenda grande. (avere)
+      - testo: Mia nonna {faceva} il pane in casa. (fare)
+        spiegazione: fare → facevo, facevi, faceva…
+      - Tu {eri} timido da piccolo? (essere)
+      - A Milano d'inverno c'{era} sempre la nebbia. (essere)
+      - I bambini {giocavano} in cortile. (giocare)
+      - Voi {bevevate} il caffè da piccoli? (bere)
+
+  - tipo: multipla
+    titolo: Forme irregolari
+    istruzione: Escolha a forma certa.
+    items:
+      - domanda: Da piccolo io ___ sempre la verità.
+        opzioni: [dicevo, dico, dicevi]
+        risposta: dicevo
+      - domanda: Quando eravamo piccoli ___ tante favole.
+        opzioni: [leggevamo, leggiamo, leggevano]
+        risposta: leggevamo
+      - domanda: Rinaldi ___ tanto quando era giovane.
+        opzioni: [beveva, bevava, bevi]
+        risposta: beveva
+        spiegazione: bere → bev- + -eva.
+      - domanda: I miei genitori ___ molto.
+        opzioni: [lavoravano, lavoravamo, lavorano]
+        risposta: lavoravano
+
+  - tipo: trasforma
+    titolo: Una volta
+    istruzione: Conte como era antes, no imperfetto, como no exemplo.
+    esempio: Adesso vivo in città. → Una volta vivevo in campagna.
+    items:
+      - da: Adesso bevo il caffè. (latte)
+        risposta: [Una volta bevevo il latte.]
+      - da: Adesso lavoro a Milano. (a Belo Horizonte)
+        risposta: [Una volta lavoravo a Belo Horizonte.]
+      - da: Adesso ho i capelli corti. (lunghi)
+        risposta: [Una volta avevo i capelli lunghi.]
+
+  - tipo: ordina
+    titolo: I ricordi
+    istruzione: Monte as frases.
+    items:
+      - frase: Quando ero piccolo vivevo in campagna.
+        traduzione: Quando eu era pequeno, morava no campo.
+      - frase: Di solito giocavamo in cortile.
+        traduzione: Normalmente brincávamos no pátio.
+      - frase: Il nonno si alzava sempre alle cinque.
+        traduzione: O avô sempre acordava às cinco.
+      - frase: Ti ricordi com'era Milano?
+        traduzione: Você se lembra de como era Milão?

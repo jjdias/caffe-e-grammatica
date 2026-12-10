@@ -172,6 +172,27 @@ Os exercícios das etapas **Esercizi**, **Autovalutazione** e **Facciamo il punt
 - `abbina` entra em grupos de até 4 pares;
 - se você mudar a ordem dos exercícios ou dos itens, a lista de erros salva no navegador dos alunos pode perder alguns itens. Não é grave, mas evite reordenar sem motivo.
 
+#### Exercícios extras (`palestra.yaml`)
+
+Cada unidade tem também um arquivo `palestra.yaml`, ao lado de `unita.yaml`, com cerca de 20 itens que **só aparecem na Palestra**. Eles servem para o aluno que treina muito não decorar as perguntas. O formato é o mesmo dos exercícios no frontmatter (os 7 tipos, mesmos campos), dentro de uma lista `esercizi:`:
+
+```yaml
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: multipla
+    titolo: Già, appena, ancora
+    istruzione: Escolha a palavra certa.
+    items:
+      - domanda: Non ho ___ trovato lavoro.
+        opzioni: [ancora, già, appena]
+        risposta: ancora
+```
+
+- **Estado: rascunho.** Foram escritos pelo Claude e ainda precisam de revisão humana, como o resto do curso. Ao revisar uma unidade, revise também o `palestra.yaml` dela e apague a palavra "(rascunho)" do comentário do topo.
+- Instruções em português no A1 e no A2, em italiano no B1 (como nas unidades).
+- Respeite a progressão: só a gramática e o vocabulário da unidade e das anteriores.
+- **Cuidado com o YAML:** valores com `: ` ou que começam com `{` vão entre aspas; numa lista `[...]`, cada resposta que tem vírgula vai entre aspas (`risposta: ["Sì, l'ho chiamato."]`), senão vira duas respostas.
+
 ## Revisões ("Facciamo il punto")
 
 As revisões ficam como a última etapa da unidade que fecha o bloco (unidades 4, 9 e 14), com `tipo: ripasso`. Por exemplo: `04-una-giornata-a-milano/7-ripasso.mdx`.

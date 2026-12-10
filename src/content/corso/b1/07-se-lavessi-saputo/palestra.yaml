@@ -1,0 +1,53 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: Il condizionale passato
+    istruzione: Completa con il condizionale passato.
+    items:
+      - Al posto tuo {avrei ordinato} prima le bomboniere. (ordinare)
+      - testo: Chiara {sarebbe venuta}, ma era malata. (venire)
+        spiegazione: venire usa essere → sarebbe venuta.
+      - Noi {avremmo voluto} un rinfresco più semplice. (volere)
+      - Mi {sarebbe piaciuto} fare il testimone. (piacere)
+      - Rinaldi ha detto che {avrebbe pensato} lui al caffè. (pensare)
+
+  - tipo: lacuna
+    titolo: Il periodo ipotetico dell'irrealtà
+    istruzione: Completa con il congiuntivo trapassato e il condizionale passato.
+    items:
+      - Se l'{avessi saputo}, ti {avrei chiamato}. (sapere, chiamare)
+      - testo: Se Júlio {fosse arrivato} prima, non {avrebbe perso} il treno. (arrivare, perdere)
+        spiegazione: perdere → perso.
+      - Se {avessimo ordinato} in tempo, le fedi {sarebbero arrivate}. (ordinare, arrivare)
+      - Se non {avesse piovuto}, {avremmo fatto} la festa in giardino. (piovere, fare)
+
+  - tipo: multipla
+    titolo: Quale ipotesi?
+    istruzione: Scegli la forma giusta.
+    items:
+      - domanda: Se me l'avessi detto, ___.
+        opzioni: [ti avrei aiutato, ti aiuterei, ti aiuto]
+        risposta: ti avrei aiutato
+      - domanda: Se ___ più attento, non avrei sbagliato l'ordine.
+        opzioni: [fossi stato, sarei stato, ero]
+        risposta: fossi stato
+      - domanda: Se avessi tempo, ___ con te.
+        opzioni: [verrei, sarei venuto, venivo]
+        risposta: verrei
+      - domanda: Ha detto che ___ il giorno dopo. (o futuro no passado)
+        opzioni: [sarebbe tornato, tornerebbe, tornerà]
+        risposta: sarebbe tornato
+        spiegazione: Futuro visto do passado → condizionale passato.
+
+  - tipo: ordina
+    titolo: Pentimenti
+    istruzione: Riordina le parole.
+    items:
+      - frase: Se l'avessi saputo, sarei venuto.
+        traduzione: Se eu soubesse, teria vindo.
+      - frase: Avrei dovuto controllare l'ordine.
+        traduzione: Eu deveria ter conferido o pedido.
+      - frase: Non avrei mai pensato di sposarmi.
+        traduzione: Eu nunca teria imaginado que me casaria.
+      - frase: Mi avresti potuto avvisare!
+        traduzione: Você poderia ter me avisado!

@@ -1,0 +1,65 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: multipla
+    titolo: Con o senza articolo?
+    istruzione: Escolha a forma certa.
+    items:
+      - domanda: ___ madre è di Bologna.
+        opzioni: [Mia, La mia]
+        risposta: Mia
+        spiegazione: Parente no singular → sem artigo.
+      - domanda: ___ genitori abitano a Varginha.
+        opzioni: [I miei, Miei]
+        risposta: I miei
+        spiegazione: No plural, o artigo volta → i miei genitori.
+      - domanda: ___ fratellino è simpatico.
+        opzioni: [Il mio, Mio]
+        risposta: Il mio
+        spiegazione: Com diminutivo (fratellino), o artigo volta.
+      - domanda: ___ casa è grande.
+        opzioni: [La mia, Mia]
+        risposta: La mia
+        spiegazione: casa não é parente → la mia casa.
+      - domanda: Giorgio e Laura sono felici. ___ figlia si chiama Chiara.
+        opzioni: [La loro, Loro, Sua]
+        risposta: La loro
+        spiegazione: Com loro, o artigo fica sempre → la loro figlia.
+
+  - tipo: lacuna
+    titolo: I possessivi
+    istruzione: Complete com o possessivo (com ou sem artigo).
+    items:
+      - testo: Io e {mia} moglie abitiamo a Milano.
+      - testo: Chiara, come si chiama {tuo} fratello?
+        spiegazione: Parente no singular → tuo fratello (sem artigo).
+      - testo: Giorgio e Laura sono i {suoi} genitori. (di Chiara)
+      - testo: Ragazzi, dove sono i {vostri} libri?
+      - testo: Noi abbiamo una casa. La {nostra} casa è piccola.
+      - testo: I {miei} nonni sono brasiliani.
+
+  - tipo: trasforma
+    titolo: Al plurale
+    istruzione: Passe para o plural.
+    esempio: mio fratello → i miei fratelli
+    items:
+      - da: mia sorella
+        risposta: [le mie sorelle]
+      - da: tuo cugino
+        risposta: [i tuoi cugini]
+      - da: sua zia
+        risposta: [le sue zie]
+      - da: nostro figlio
+        risposta: [i nostri figli]
+
+  - tipo: ordina
+    titolo: In famiglia
+    istruzione: Monte as frases.
+    items:
+      - frase: Questa è mia sorella Ana.
+        traduzione: Esta é a minha irmã Ana.
+      - frase: I miei genitori sono in Brasile.
+        traduzione: Meus pais estão no Brasil.
+      - frase: Come si chiama tua madre?
+        traduzione: Como se chama a sua mãe?
+      - frase: Complimenti per il dolce!
+        traduzione: Parabéns pela sobremesa!

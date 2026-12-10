@@ -1,0 +1,60 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: I participi irregolari
+    istruzione: Escreva o verbo no passato prossimo.
+    items:
+      - Ho {fatto} il bagno al mare. (fare)
+      - Hai {preso} il sole? (prendere)
+      - Abbiamo {visto} un film italiano. (vedere)
+      - Heloise ha {scritto} una cartolina. (scrivere)
+      - Non ho {letto} il giornale. (leggere)
+      - testo: Chiara è {venuta} con noi. (venire)
+        spiegazione: venire usa essere → venuta.
+      - Avete {aperto} la valigia? (aprire)
+      - Che cosa hai {detto}? (dire)
+
+  - tipo: multipla
+    titolo: Quale participio?
+    istruzione: Escolha o particípio certo.
+    items:
+      - domanda: Ho ___ troppo caffè.
+        opzioni: [bevuto, bevato, bevito]
+        risposta: bevuto
+      - domanda: Siamo ___ a casa alle otto.
+        opzioni: [rimasti, rimanuti, restati]
+        risposta: rimasti
+        spiegazione: rimanere → rimasto. (restare → restati também existe, mas aqui o verbo é rimanere.)
+      - domanda: Chi ha ___ la finestra?
+        opzioni: [chiuso, chiudato, chiudito]
+        risposta: chiuso
+      - domanda: Júlio ha ___ una notizia bellissima.
+        opzioni: [ricevuto, ricevito, riceputo]
+        risposta: ricevuto
+
+  - tipo: trasforma
+    titolo: Ieri…
+    istruzione: Passe para o passato prossimo, começando com Ieri.
+    esempio: Oggi faccio la valigia. → Ieri ho fatto la valigia.
+    items:
+      - da: Oggi prendo il treno.
+        risposta: [Ieri ho preso il treno.]
+      - da: Oggi scrivo a mia madre.
+        risposta: [Ieri ho scritto a mia madre.]
+      - da: Oggi Heloise legge un libro.
+        risposta: [Ieri Heloise ha letto un libro.]
+      - da: Oggi facciamo il bagno.
+        risposta: [Ieri abbiamo fatto il bagno.]
+
+  - tipo: ordina
+    titolo: In vacanza
+    istruzione: Monte as frases.
+    items:
+      - frase: Abbiamo preso il sole in spiaggia.
+        traduzione: Tomamos sol na praia.
+      - frase: Hai già fatto la valigia?
+        traduzione: Você já fez a mala?
+      - frase: Buone vacanze a tutti!
+        traduzione: Boas férias a todos!
+      - frase: Il bar è chiuso per ferie.
+        traduzione: O bar está fechado para férias.

@@ -1,0 +1,59 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: L'imperativo con tu
+    istruzione: Escreva o verbo no imperativo com tu.
+    items:
+      - testo: "{Bevi} tanta acqua! (bere)"
+      - testo: "{Prendi} la medicina dopo i pasti! (prendere)"
+      - testo: "{Dormi} un po' di più! (dormire)"
+      - testo: "{Mangia} qualcosa di leggero! (mangiare)"
+        spiegazione: Verbos em -are → -a com tu.
+      - testo: "Non {uscire} con questo freddo! (uscire)"
+        spiegazione: Negativo com tu → non + infinitivo.
+      - testo: "Non {lavorare} oggi! (lavorare)"
+
+  - tipo: multipla
+    titolo: Irregolari
+    istruzione: Escolha o imperativo certo com tu.
+    items:
+      - domanda: "___ attenzione, il pavimento è bagnato! (fare)"
+        opzioni: [Fa', Fai, Faccia]
+        risposta: Fa'
+        spiegazione: fare → fa' (ou fai) com tu.
+      - domanda: "___ a letto presto! (andare)"
+        opzioni: [Va', Vada, Andi]
+        risposta: Va'
+      - domanda: "___ calmo, non è niente! (stare)"
+        opzioni: [Sta', Stia, Stare]
+        risposta: Sta'
+      - domanda: "___ paziente! (essere)"
+        opzioni: [Sii, Sia, Sei]
+        risposta: Sii
+
+  - tipo: trasforma
+    titolo: Dal tu al Lei
+    istruzione: Passe o conselho para o formal (Lei), como no exemplo.
+    esempio: Prendi lo sciroppo! → Prenda lo sciroppo!
+    items:
+      - da: Apri la bocca!
+        risposta: [Apra la bocca!]
+      - da: Respira forte!
+        risposta: [Respiri forte!]
+      - da: Torna fra una settimana!
+        risposta: [Torni fra una settimana!]
+      - da: Non fumare!
+        risposta: [Non fumi!]
+
+  - tipo: ordina
+    titolo: Dal medico
+    istruzione: Monte as frases.
+    items:
+      - frase: Mi fa male la gola.
+        traduzione: Minha garganta dói.
+      - frase: Prenda questa medicina due volte al giorno.
+        traduzione: Tome este remédio duas vezes por dia.
+      - frase: Non andare al lavoro domani!
+        traduzione: Não vá ao trabalho amanhã!
+      - frase: Ho la febbre da tre giorni.
+        traduzione: Estou com febre há três dias.

@@ -1,0 +1,65 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: Il passato remoto regolare
+    istruzione: Completa con il passato remoto.
+    items:
+      - Il bisnonno {partì} per il Brasile nel 1895. (partire)
+      - testo: I pescatori {trovarono} la colonna in fondo al mare. (trovare)
+      - testo: Il re {credette} alla leggenda. (credere)
+        spiegazione: credere → credetti/credei, credesti, credette/credé…
+      - Noi {arrivammo} in Brasile dopo un mese di nave. (arrivare)
+      - Tu {parlasti} con il re? (parlare)
+      - Gli emigranti {portarono} solo una valigia di cartone. (portare)
+
+  - tipo: multipla
+    titolo: I verbi irregolari
+    istruzione: Scegli la forma giusta del passato remoto.
+    items:
+      - domanda: Il pescatore ___ il re sulla spiaggia. (vedere)
+        opzioni: [vide, vedò, vedde]
+        risposta: vide
+      - domanda: Il re ___ una domanda al pescatore. (fare)
+        opzioni: [fece, facé, facette]
+        risposta: fece
+      - domanda: Quel giorno la regina ___ triste. (essere)
+        opzioni: [fu, fece, ebbe]
+        risposta: fu
+      - domanda: Il bisnonno ___ nostalgia per tutta la vita. (avere)
+        opzioni: [ebbe, avé, fu]
+        risposta: ebbe
+      - domanda: Il pescatore ___ di sì. (dire)
+        opzioni: [disse, dicette, diceva]
+        risposta: disse
+      - domanda: I due fratelli ___ a São Paulo nel 1902. (venire)
+        opzioni: [vennero, venirono, vennaro]
+        risposta: vennero
+
+  - tipo: multipla
+    titolo: Remoto, prossimo o imperfetto?
+    istruzione: Scegli la forma giusta.
+    items:
+      - domanda: "C'___ una volta un pescatore che si chiamava Cola."
+        opzioni: [era, fu, è stato]
+        risposta: era
+        spiegazione: A descrição (o cenário) da fábula usa o imperfetto.
+      - domanda: Stamattina ___ una lettera dal Brasile.
+        opzioni: [è arrivata, arrivò]
+        risposta: è arrivata
+        spiegazione: Fato recente, ligado ao presente → passato prossimo.
+      - domanda: Nel 1895 il bisnonno ___ dall'Italia.
+        opzioni: [emigrò, emigrava]
+        risposta: emigrò
+
+  - tipo: ordina
+    titolo: C'era una volta
+    istruzione: Riordina le parole.
+    items:
+      - frase: C'era una volta un re che amava il mare.
+        traduzione: Era uma vez um rei que amava o mar.
+      - frase: Il pescatore si tuffò e non tornò più.
+        traduzione: O pescador mergulhou e não voltou mais.
+      - frase: Partirono con una valigia di cartone.
+        traduzione: Partiram com uma mala de papelão.
+      - frase: Non rividero mai più il loro paese.
+        traduzione: Nunca mais reviram sua terra.

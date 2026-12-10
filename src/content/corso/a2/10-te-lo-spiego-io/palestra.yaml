@@ -1,0 +1,60 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: Due pronomi insieme
+    istruzione: Complete com o pronome combinado certo.
+    items:
+      - testo: Mi presti la moka? — Sì, {te la} presto.
+        spiegazione: a te + la → te la.
+      - testo: Hai dato il regalo a Chiara? — Sì, {gliel'}ho dato ieri.
+        spiegazione: a lei + lo → glielo; antes de ho, gliel'.
+      - Ci spieghi la ricetta? — Sì, {ve la} spiego subito.
+      - testo: Mi porti i pacchetti? — Sì, {te li} porto.
+      - Chi ti ha regalato quel filtro? — {Me l'}ha regalato Rinaldi.
+      - Signora, Le incarto il pacchetto? — Sì, {me lo} incarti, grazie.
+
+  - tipo: multipla
+    titolo: Glielo, gliela, glieli…
+    istruzione: Escolha a forma certa.
+    items:
+      - domanda: Luca vuole le foto. ___ mando stasera.
+        opzioni: [Gliele, Glieli, Gliela]
+        risposta: Gliele
+        spiegazione: a lui + le (foto, feminino plural) → gliele.
+      - domanda: Sofia ha bisogno della moka. ___ presto io.
+        opzioni: [Gliela, Glielo, Le la]
+        risposta: Gliela
+      - domanda: Ai clienti piacciono i biscotti. ___ regaliamo a Natale.
+        opzioni: [Glieli, Gliele, Li gli]
+        risposta: Glieli
+      - domanda: Il libro? ___ restituisco domani, Professoressa.
+        opzioni: [Glielo, Le lo, Gliela]
+        risposta: Glielo
+        spiegazione: Le + lo → glielo (também no formal).
+
+  - tipo: trasforma
+    titolo: Senza ripetere
+    istruzione: Responda com os dois pronomes, como no exemplo.
+    esempio: Mi presti la macchina? → Sì, te la presto.
+    items:
+      - da: Mi spieghi la regola?
+        risposta: ["Sì, te la spiego."]
+      - da: Ci porti il caffè?
+        risposta: ["Sì, ve lo porto."]
+      - da: Regali il libro a Heloise?
+        risposta: ["Sì, glielo regalo."]
+      - da: Mi restituisci i soldi?
+        risposta: ["Sì, te li restituisco."]
+
+  - tipo: ordina
+    titolo: Te lo spiego io
+    istruzione: Monte as frases.
+    items:
+      - frase: Te lo spiego io.
+        traduzione: Eu te explico (isso).
+      - frase: Me l'ha regalata mia sorella.
+        traduzione: Foi minha irmã que me deu (ela) de presente.
+      - frase: Gliel'ho già detto.
+        traduzione: Eu já disse isso a ele.
+      - frase: Puoi prestarmela domani?
+        traduzione: Você pode me emprestá-la amanhã?

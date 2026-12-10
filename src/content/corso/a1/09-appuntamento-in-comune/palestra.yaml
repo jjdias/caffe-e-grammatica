@@ -1,0 +1,61 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: multipla
+    titolo: Che ore sono?
+    istruzione: Escolha a hora certa.
+    items:
+      - domanda: "8:30"
+        opzioni: [Sono le otto e mezza., Sono le otto e un quarto., È le otto e mezza.]
+        risposta: Sono le otto e mezza.
+      - domanda: "1:00"
+        opzioni: [È l'una., Sono le una., È una.]
+        risposta: È l'una.
+      - domanda: "12:00"
+        opzioni: [È mezzogiorno., Sono mezzogiorno., È le dodici.]
+        risposta: È mezzogiorno.
+      - domanda: "9:15"
+        opzioni: [Sono le nove e un quarto., Sono le nove e mezza., Sono le nove meno un quarto.]
+        risposta: Sono le nove e un quarto.
+      - domanda: "6:45"
+        opzioni: [Sono le sette meno un quarto., Sono le sei meno un quarto., Sono le sette e un quarto.]
+        risposta: Sono le sette meno un quarto.
+
+  - tipo: lacuna
+    titolo: I numeri
+    istruzione: Escreva o número por extenso.
+    items:
+      - Ho {trentasei} anni. (36)
+      - Il mio codice è il {diciotto}. (18)
+      - testo: Lo sportello {ventuno}. (21)
+        spiegazione: venti + uno → ventuno (perde o i).
+      - testo: Sono le {quattordici}. (14)
+      - testo: Abito al numero {ottantotto}. (88)
+        spiegazione: ottanta + otto → ottantotto (perde o a).
+      - testo: Il caffè costa un euro e {quaranta}. (1,40)
+
+  - tipo: trasforma
+    titolo: Le date
+    istruzione: Escreva a data por extenso, com o artigo.
+    esempio: 3/5 → il tre maggio
+    items:
+      - da: 10/12
+        risposta: [il dieci dicembre]
+      - da: 1/1
+        risposta: [il primo gennaio]
+      - da: 23/3
+        risposta: [il ventitré marzo]
+      - da: 8/9
+        risposta: [l'otto settembre]
+
+  - tipo: ordina
+    titolo: Appuntamenti
+    istruzione: Monte as frases.
+    items:
+      - frase: A che ora apre lo sportello?
+        traduzione: A que horas abre o guichê?
+      - frase: Il mio compleanno è il ventitré marzo.
+        traduzione: Meu aniversário é dia vinte e três de março.
+      - frase: Oggi è lunedì, domani è martedì.
+        traduzione: Hoje é segunda, amanhã é terça.
+      - frase: L'appuntamento è alle dieci e mezza.
+        traduzione: O compromisso é às dez e meia.

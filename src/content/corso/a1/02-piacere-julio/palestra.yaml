@@ -1,0 +1,65 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: multipla
+    titolo: Essere o avere?
+    istruzione: Escolha o verbo certo.
+    items:
+      - domanda: Io ___ fame.
+        opzioni: [ho, sono, è]
+        risposta: ho
+        spiegazione: Em italiano, fome é com avere → ho fame.
+      - domanda: Mei ___ ventotto anni.
+        opzioni: [ha, è, hai]
+        risposta: ha
+        spiegazione: A idade é com avere → ha ventotto anni.
+      - domanda: Tu ___ simpatico!
+        opzioni: [sei, hai, ha]
+        risposta: sei
+      - domanda: Noi ___ sete.
+        opzioni: [abbiamo, siamo, avete]
+        risposta: abbiamo
+      - domanda: Olga ___ ucraina.
+        opzioni: [è, ha, sono]
+        risposta: è
+      - domanda: Voi ___ freddo?
+        opzioni: [avete, siete, abbiamo]
+        risposta: avete
+
+  - tipo: lacuna
+    titolo: Il verbo avere
+    istruzione: Escreva a forma certa de avere.
+    items:
+      - Io {ho} sonno.
+      - Tu {hai} un passaporto italiano?
+      - Carlos {ha} venticinque anni.
+      - Noi {abbiamo} caldo.
+      - Voi {avete} ragione.
+      - Loro {hanno} fame.
+
+  - tipo: trasforma
+    titolo: Al femminile
+    istruzione: Passe a frase para o feminino.
+    esempio: Lui è brasiliano. → Lei è brasiliana.
+    items:
+      - da: Lui è italiano.
+        risposta: [Lei è italiana.]
+      - da: Lui è simpatico.
+        risposta: [Lei è simpatica.]
+      - da: Lui è inglese.
+        risposta: [Lei è inglese.]
+        spiegazione: Os adjetivos em -e são iguais no masculino e no feminino.
+      - da: Lui è un compagno di classe.
+        risposta: [Lei è una compagna di classe.]
+
+  - tipo: ordina
+    titolo: Presentarsi
+    istruzione: Monte as frases.
+    items:
+      - frase: Come ti chiami?
+        traduzione: Como você se chama?
+      - frase: Mi chiamo Heloise e sono brasiliana.
+        traduzione: Eu me chamo Heloise e sou brasileira.
+      - frase: Quanti anni hai?
+        traduzione: Quantos anos você tem?
+      - frase: Ho trentacinque anni.
+        traduzione: Tenho trinta e cinco anos.

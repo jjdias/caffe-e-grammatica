@@ -1,0 +1,67 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: multipla
+    titolo: Di o che?
+    istruzione: Escolha di ou che.
+    items:
+      - domanda: Milano è più grande ___ Palermo.
+        opzioni: [di, che]
+        risposta: di
+      - domanda: Mi piace più il caffè ___ il tè.
+        opzioni: [che, di]
+        risposta: che
+        spiegazione: Comparando duas coisas com o mesmo verbo → che.
+      - domanda: È più facile parlare ___ scrivere.
+        opzioni: [che, di]
+        risposta: che
+        spiegazione: Entre dois verbos → che.
+      - domanda: Sofia è più simpatica ___ suo fratello.
+        opzioni: [di, che]
+        risposta: di
+      - domanda: In estate fa più caldo a Napoli ___ a Milano.
+        opzioni: [che, di]
+        risposta: che
+        spiegazione: Entre duas expressões com preposição → che.
+
+  - tipo: multipla
+    titolo: Migliore o meglio?
+    istruzione: Escolha a forma certa.
+    items:
+      - domanda: Questa miscela è ___ di quella.
+        opzioni: [migliore, meglio]
+        risposta: migliore
+        spiegazione: Adjetivo (descreve a miscela) → migliore.
+      - domanda: Júlio tosta ___ di tutti.
+        opzioni: [meglio, migliore]
+        risposta: meglio
+        spiegazione: Advérbio (descreve o verbo) → meglio.
+      - domanda: Oggi mi sento ___ di ieri.
+        opzioni: [meglio, migliore]
+        risposta: meglio
+      - domanda: Il caffè bruciato è il ___ di tutti.
+        opzioni: [peggiore, peggio]
+        risposta: peggiore
+
+  - tipo: lacuna
+    titolo: Il superlativo
+    istruzione: Complete com o superlativo.
+    items:
+      - testo: Questo caffè è buonissimo, è {il più} buono del mondo!
+      - testo: La finale era {importantissima}. (importante + -issima)
+        spiegazione: importante → importantissimo/a.
+      - testo: Rinaldi è {il} torrefattore più bravo {di} Milano.
+      - testo: I cornetti di Tommaso sono {buonissimi}. (buono + -issimi)
+      - testo: È {la} squadra più forte {del} campionato.
+
+  - tipo: ordina
+    titolo: Il concorso
+    istruzione: Monte as frases.
+    items:
+      - frase: Il nostro caffè è il migliore della città.
+        traduzione: Nosso café é o melhor da cidade.
+      - frase: Questa miscela è meno amara di quella.
+        traduzione: Esta mistura é menos amarga que aquela.
+      - frase: La giuria era severissima.
+        traduzione: O júri era severíssimo.
+      - frase: Abbiamo giocato meglio di loro.
+        traduzione: Jogamos melhor que eles.

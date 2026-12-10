@@ -1,0 +1,61 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: multipla
+    titolo: La lettera formale
+    istruzione: Scegli l'espressione più adatta a una lettera formale.
+    items:
+      - domanda: "Come si comincia?"
+        opzioni: ["Gentile Direttore,", "Ciao Direttore!", "Caro mio,"]
+        risposta: "Gentile Direttore,"
+      - domanda: "Come si chiude?"
+        opzioni: [Distinti saluti, Baci e abbracci, Ci vediamo!]
+        risposta: Distinti saluti
+      - domanda: "Come si chiede una risposta?"
+        opzioni: ["In attesa di un Suo riscontro…", "Rispondimi presto!", "Fammi sapere, eh!"]
+        risposta: In attesa di un Suo riscontro…
+      - domanda: "Come si dice che c'è un documento con la mail?"
+        opzioni: [In allegato Le invio la ricevuta., Ti mando la ricevuta qui sotto., Ecco la ricevuta!]
+        risposta: In allegato Le invio la ricevuta.
+
+  - tipo: multipla
+    titolo: I connettivi
+    istruzione: Scegli il connettivo giusto.
+    items:
+      - domanda: La merce è arrivata danneggiata, ___ chiedo un rimborso.
+        opzioni: [pertanto, tuttavia, inoltre]
+        risposta: pertanto
+        spiegazione: pertanto = portanto (consequência).
+      - domanda: Ho chiamato tre volte, ___ nessuno mi ha risposto.
+        opzioni: [tuttavia, quindi, infatti]
+        risposta: tuttavia
+        spiegazione: tuttavia = no entanto (oposição).
+      - domanda: Il pacco è arrivato in ritardo. ___, due sacchi erano rotti.
+        opzioni: [Inoltre, Pertanto, Invece]
+        risposta: Inoltre
+      - domanda: Le scrivo ___ segnalare un problema.
+        opzioni: [per, perché, affinché]
+        risposta: per
+
+  - tipo: lacuna
+    titolo: Fare e lasciare + infinito
+    istruzione: Completa con fare o lasciare alla forma giusta.
+    items:
+      - testo: Rinaldi {fa} riparare la tostatrice da un tecnico.
+        spiegazione: fare + infinito = mandar fazer.
+      - Domani {faccio} tagliare i capelli.
+      - testo: "{Lasci} parlare anche me, per favore!"
+      - Il fornitore ci {ha fatto} aspettare due settimane.
+      - I genitori non mi {lasciavano} uscire la sera.
+
+  - tipo: ordina
+    titolo: Il reclamo
+    istruzione: Riordina le parole.
+    items:
+      - frase: Le scrivo per segnalare un problema.
+        traduzione: Escrevo-lhe para relatar um problema.
+      - frase: In allegato Le invio la fattura.
+        traduzione: Em anexo envio a fatura.
+      - frase: Resto in attesa di un Suo riscontro.
+        traduzione: Fico no aguardo de seu retorno.
+      - frase: Ho fatto controllare la merce.
+        traduzione: Mandei conferir a mercadoria.

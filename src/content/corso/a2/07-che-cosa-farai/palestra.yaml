@@ -1,0 +1,61 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: Il futuro
+    istruzione: Escreva o verbo no futuro.
+    items:
+      - L'anno prossimo {studierò} di più. (studiare)
+      - Domani {pioverà} tutto il giorno. (piovere)
+      - Fra una settimana noi {partiremo} per il Brasile. (partire)
+      - testo: Tu {pagherai} il cenone? (pagare)
+        spiegazione: pagare → pagherò (com h, para manter o som).
+      - testo: A che ora {comincerà} la festa? (cominciare)
+        spiegazione: cominciare → comincerò (sem o i).
+      - Voi {leggerete} i fondi del caffè? (leggere)
+
+  - tipo: multipla
+    titolo: Irregolari
+    istruzione: Escolha a forma certa do futuro.
+    items:
+      - domanda: Domani ___ dai miei suoceri. (andare)
+        opzioni: [andrò, anderò, andarò]
+        risposta: andrò
+      - domanda: Quest'anno Rinaldi ___ cinquant'anni di bottega. (fare)
+        opzioni: [farà, facerà, fà]
+        risposta: farà
+      - domanda: Luca ___ alla festa? (venire)
+        opzioni: [verrà, venirà, vierà]
+        risposta: verrà
+      - domanda: Io ___ un anno di esperienza a giugno. (avere)
+        opzioni: [avrò, averò, avrei]
+        risposta: avrò
+      - domanda: Ragazzi, ___ stanchi dopo il viaggio! (essere)
+        opzioni: [sarete, sarate, essete]
+        risposta: sarete
+
+  - tipo: multipla
+    titolo: Futuro di probabilità
+    istruzione: O que a frase quer dizer?
+    items:
+      - domanda: Suonano alla porta. Sarà Sofia.
+        opzioni: [Deve ser a Sofia., A Sofia vai chegar amanhã., A Sofia foi embora.]
+        risposta: Deve ser a Sofia.
+      - domanda: Che ore sono? — Saranno le dieci.
+        opzioni: [Devem ser umas dez horas., Às dez horas vou sair., Eram dez horas.]
+        risposta: Devem ser umas dez horas.
+      - domanda: Luca avrà trent'anni.
+        opzioni: [O Luca deve ter uns trinta anos., O Luca fez trinta anos., O Luca tinha trinta anos.]
+        risposta: O Luca deve ter uns trinta anos.
+
+  - tipo: ordina
+    titolo: I buoni propositi
+    istruzione: Monte as frases.
+    items:
+      - frase: Quando avrò tempo andrò in palestra.
+        traduzione: Quando eu tiver tempo, vou à academia.
+      - frase: Se farà bel tempo andremo al lago.
+        traduzione: Se fizer tempo bom, iremos ao lago.
+      - frase: L'anno prossimo farò l'esame.
+        traduzione: No ano que vem farei a prova.
+      - frase: Chi sarà quel ragazzo?
+        traduzione: Quem será aquele rapaz?

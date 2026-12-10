@@ -1,0 +1,80 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: multipla
+    titolo: Le doppie
+    istruzione: Scegli la parola scritta correttamente.
+    items:
+      - domanda: "Lo scrivo: «Ho ___ la mail.»"
+        opzioni: [letto, leto, lletto]
+        risposta: letto
+      - domanda: "«Domani c'è l'___.»"
+        opzioni: [esame, essame, esamme]
+        risposta: esame
+      - domanda: "«Abito al terzo ___.»"
+        opzioni: [piano, pianno, ppiano]
+        risposta: piano
+      - domanda: "«Ho bisogno di un ___.»"
+        opzioni: [cappuccino, capuccino, cappucino]
+        risposta: cappuccino
+      - domanda: "«Il mio ___ è Júlio.»"
+        opzioni: [nome, nomme, nnome]
+        risposta: nome
+
+  - tipo: multipla
+    titolo: Gli accenti
+    istruzione: Scegli la forma giusta.
+    items:
+      - domanda: Júlio ___ brasiliano.
+        opzioni: [è, e]
+        risposta: è
+      - domanda: Rinaldi ___ la bottega da cinquant'anni.
+        opzioni: [ha, à, a]
+        risposta: ha
+      - domanda: Non so ___ venire.
+        opzioni: [se, sé]
+        risposta: se
+      - domanda: Il caffè ___ buono.
+        opzioni: [è, é, e]
+        risposta: è
+
+  - tipo: lacuna
+    titolo: Preposizioni con i luoghi
+    istruzione: Completa con a, in, da, dal o dall'.
+    items:
+      - testo: Abito {a} Milano, ma sono nato {in} Brasile.
+      - Vengo {dal} Brasile.
+      - Domani vado {in} banca e poi {in} farmacia.
+      - Stasera ceno {da} Chiara.
+      - testo: La signora Teresa non è mai uscita {dall'}Italia.
+        spiegazione: da + l' → dall'.
+
+  - tipo: multipla
+    titolo: Articoli e possessivi
+    istruzione: Scegli la forma giusta.
+    items:
+      - domanda: ___ moglie si chiama Heloise.
+        opzioni: [Mia, La mia, Il mio]
+        risposta: Mia
+        spiegazione: Parentes no singular → sem artigo.
+      - domanda: ___ amici sono venuti all'esame.
+        opzioni: [I miei, Miei, Le mie]
+        risposta: I miei
+      - domanda: ___ sorelle abitano in Brasile.
+        opzioni: [Le mie, Mie, I miei]
+        risposta: Le mie
+        spiegazione: Parentes no plural → com artigo.
+      - domanda: ___ mamma mi ha telefonato.
+        opzioni: [La mia, Mia]
+        risposta: La mia
+        spiegazione: mamma e papà (formas afetivas) geralmente levam artigo.
+
+  - tipo: ordina
+    titolo: Frasi che salvano
+    istruzione: Riordina le parole.
+    items:
+      - frase: Può ripetere la domanda, per favore?
+        traduzione: O senhor pode repetir a pergunta, por favor?
+      - frase: Non ho capito bene l'ultima parola.
+        traduzione: Não entendi bem a última palavra.
+      - frase: Mi faccia pensare un attimo.
+        traduzione: Deixe-me pensar um instante.

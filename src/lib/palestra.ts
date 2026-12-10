@@ -2,7 +2,8 @@
 // Cada pergunta é um item solto, que faz sentido fora da unidade.
 import type { z } from 'astro/zod';
 import type { esercizioSchema } from '../content.config';
-import { unitaDelLivello, sezioniDellUnita, chiaveSezione, urlSezione, urlUnita } from './corso';
+import { getCollection } from 'astro:content';
+import { unitaDelLivello, sezioniDellUnita, chiaveSezione, slugUnita, urlSezione, urlUnita } from './corso';
 
 type Es = z.infer<typeof esercizioSchema>;
 
@@ -22,6 +23,8 @@ export interface DomandaPalestra {
   esempio?: string;
   /** Dados do item, no mesmo formato do conteúdo (ver content.config.ts). */
   d: Record<string, unknown>;
+  /** Exercício extra, escrito só para a Palestra (palestra.yaml). */
+  extra?: true;
 }
 
 export interface UnitaPalestra {
@@ -56,6 +59,7 @@ function aPezzi<T>(xs: T[], n: number): T[][] {
 export async function bancoDelLivello(livello: string): Promise<BancoPalestra> {
   const unita: UnitaPalestra[] = [];
   const domande: DomandaPalestra[] = [];
+  const extra = await getCollection('extra');
 
   for (const u of await unitaDelLivello(livello)) {
     const sezioni = await sezioniDellUnita(u);
@@ -72,38 +76,50 @@ export async function bancoDelLivello(livello: string): Promise<BancoPalestra> {
       const chiave = chiaveSezione(u, s);
       s.data.esercizi.forEach((es, e) => {
         if (dipendeDalTesto(s.data.tipo, es)) return;
-        const base = {
-          u: u.data.numero,
-          tipo: es.tipo,
-          titolo: es.titolo,
-          istruzione: es.istruzione,
-          esempio: es.esempio,
-        };
-        const aggiungi = (n: number | string, d: Record<string, unknown>) =>
-          domande.push({ id: `${chiave}/${e}/${n}`, ...base, d });
-
-        switch (es.tipo) {
-          case 'multipla':
-          case 'vero-falso':
-          case 'trasforma':
-          case 'ordina':
-            es.items.forEach((it, i) => aggiungi(i, { ...it }));
-            break;
-          case 'lacuna':
-            es.items.forEach((raw, i) => {
-              const it = typeof raw === 'string' ? { testo: raw } : raw;
-              aggiungi(i, { ...it, opzioni: es.opzioni });
-            });
-            break;
-          case 'abbina':
-            aPezzi(es.coppie, COPPIE_PER_DOMANDA).forEach((coppie, i) => aggiungi(`c${i}`, { coppie }));
-            break;
-          case 'trova':
-            aggiungi(0, { testo: es.testo });
-            break;
-        }
+        espandi(es, `${chiave}/${e}`, u.data.numero, false, domande);
       });
     }
+
+    const prefisso = u.id.split('/').slice(0, -1).join('/') + '/';
+    const ex = extra.find((x) => x.id.startsWith(prefisso));
+    ex?.data.esercizi.forEach((es, e) =>
+      espandi(es, `${u.data.livello}/${slugUnita(u)}/palestra/${e}`, u.data.numero, true, domande),
+    );
   }
   return { livello, unita, domande };
+}
+
+/** Transforma um exercício em perguntas soltas. */
+function espandi(es: Es, prefisso: string, u: number, isExtra: boolean, domande: DomandaPalestra[]): void {
+  const base = {
+    u,
+    tipo: es.tipo,
+    titolo: es.titolo,
+    istruzione: es.istruzione,
+    esempio: es.esempio,
+    ...(isExtra ? { extra: true as const } : {}),
+  };
+  const aggiungi = (n: number | string, d: Record<string, unknown>) =>
+    domande.push({ id: `${prefisso}/${n}`, ...base, d });
+
+  switch (es.tipo) {
+    case 'multipla':
+    case 'vero-falso':
+    case 'trasforma':
+    case 'ordina':
+      es.items.forEach((it, i) => aggiungi(i, { ...it }));
+      break;
+    case 'lacuna':
+      es.items.forEach((raw, i) => {
+        const it = typeof raw === 'string' ? { testo: raw } : raw;
+        aggiungi(i, { ...it, opzioni: es.opzioni });
+      });
+      break;
+    case 'abbina':
+      aPezzi(es.coppie, COPPIE_PER_DOMANDA).forEach((coppie, i) => aggiungi(`c${i}`, { coppie }));
+      break;
+    case 'trova':
+      aggiungi(0, { testo: es.testo });
+      break;
+  }
 }

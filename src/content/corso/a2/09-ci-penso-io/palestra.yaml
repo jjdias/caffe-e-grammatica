@@ -1,0 +1,55 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: Ci o ne?
+    istruzione: Complete com ci ou ne.
+    items:
+      - testo: Vai spesso al mercato? — Sì, {ci} vado ogni sabato.
+        spiegazione: ci = lá (al mercato).
+      - testo: Quante uova compri? — {Ne} compro una dozzina.
+        spiegazione: ne = delas (quantidade).
+      - Sei mai stato in Puglia? — No, non {ci} sono mai stato.
+      - Quanti scatoloni ci sono? — Ce {ne} sono dieci.
+      - Vuoi del formaggio? — Sì, {ne} vorrei un etto.
+      - Il trasloco? Non ti preoccupare, {ci} penso io!
+
+  - tipo: multipla
+    titolo: Ci vuole o ci vogliono?
+    istruzione: Escolha a forma certa.
+    items:
+      - domanda: Per spostare lo scaffale ___ due persone.
+        opzioni: [ci vogliono, ci vuole]
+        risposta: ci vogliono
+        spiegazione: due persone é plural → ci vogliono.
+      - domanda: Per arrivare al lavoro ___ mezz'ora.
+        opzioni: [ci vuole, ci vogliono]
+        risposta: ci vuole
+      - domanda: Per la torta ___ tre uova.
+        opzioni: [ci vogliono, ci vuole]
+        risposta: ci vogliono
+      - domanda: ___ pazienza con i traslochi!
+        opzioni: [Ci vuole, Ci vogliono]
+        risposta: Ci vuole
+
+  - tipo: lacuna
+    titolo: Ne nel passato prossimo
+    istruzione: Complete com a terminação do particípio (concorda com a quantidade).
+    items:
+      - testo: Quante mele hai comprato? — Ne ho {comprate} sei.
+        spiegazione: ne = delle mele (feminino plural) → comprate.
+      - Quanti caffè hai bevuto oggi? — Ne ho {bevuti} tre.
+      - Quanta pasta hai mangiato? — Ne ho {mangiata} poca.
+      - Quanti libri hai letto quest'anno? — Ne ho {letti} dieci.
+
+  - tipo: ordina
+    titolo: Al mercato
+    istruzione: Monte as frases.
+    items:
+      - frase: Ne prendo mezzo chilo.
+        traduzione: Vou levar meio quilo (disso).
+      - frase: Ci vado domani mattina.
+        traduzione: Vou lá amanhã de manhã.
+      - frase: Ci vogliono tre ore per il trasloco.
+        traduzione: A mudança leva três horas.
+      - frase: Non ne ho più.
+        traduzione: Não tenho mais (disso).

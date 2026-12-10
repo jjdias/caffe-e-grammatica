@@ -1,0 +1,59 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: Potere, volere, dovere
+    istruzione: Escreva a forma certa do verbo entre parênteses.
+    items:
+      - Stasera non {posso} uscire. (potere)
+      - "{Vuoi} un aperitivo? (volere)"
+      - Heloise {deve} lavorare fino alle sette. (dovere)
+      - Noi {possiamo} venire alle otto. (potere)
+      - Voi {volete} un analcolico? (volere)
+      - I ragazzi {devono} studiare. (dovere)
+      - testo: Tu {sai} cucinare? (sapere)
+        spiegazione: sapere + infinitivo = saber fazer algo.
+      - testo: Io non {so} dov'è il bar. (sapere)
+
+  - tipo: multipla
+    titolo: Potere o sapere?
+    istruzione: Escolha o verbo certo.
+    items:
+      - domanda: Carlos ___ fare la pizza. È il suo lavoro!
+        opzioni: [sa, può, deve]
+        risposta: sa
+        spiegazione: Uma habilidade → sapere.
+      - domanda: Oggi non ___ venire, ho la febbre.
+        opzioni: [posso, so, voglio]
+        risposta: posso
+        spiegazione: Uma possibilidade → potere.
+      - domanda: Scusi, ___ dov'è la fermata?
+        opzioni: [sa, può, deve]
+        risposta: sa
+      - domanda: "Ti va di prendere un aperitivo? — ___!"
+        opzioni: [Volentieri, Mi dispiace volentieri, Cin cin]
+        risposta: Volentieri
+
+  - tipo: trasforma
+    titolo: Più gentile
+    istruzione: Transforme a ordem em pergunta com potere, como no exemplo.
+    esempio: Chiudi la finestra! → Puoi chiudere la finestra?
+    items:
+      - da: Apri la porta!
+        risposta: [Puoi aprire la porta?]
+      - da: Parla più piano!
+        risposta: [Puoi parlare più piano?]
+      - da: Ripeti la domanda!
+        risposta: [Puoi ripetere la domanda?]
+
+  - tipo: ordina
+    titolo: L'invito
+    istruzione: Monte as frases.
+    items:
+      - frase: Ti va di prendere un aperitivo?
+        traduzione: Você está a fim de tomar um aperitivo?
+      - frase: Mi dispiace, stasera non posso.
+        traduzione: Sinto muito, hoje à noite não posso.
+      - frase: Purtroppo devo lavorare.
+        traduzione: Infelizmente tenho que trabalhar.
+      - frase: Sai dove possiamo andare?
+        traduzione: Você sabe aonde podemos ir?

@@ -1,0 +1,63 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: I verbi irregolari
+    istruzione: Escreva a forma certa do verbo entre parênteses.
+    items:
+      - Io {vado} a scuola in tram. (andare)
+      - Tu {vieni} con noi? (venire)
+      - Che cosa {fai} stasera? (fare)
+      - Come {stai}? (stare)
+      - Noi {usciamo} alle otto. (uscire)
+      - Loro {vanno} a piedi. (andare)
+      - Voi {fate} la spesa? (fare)
+      - Chiara {esce} con Heloise. (uscire)
+
+  - tipo: multipla
+    titolo: Le preposizioni
+    istruzione: Escolha a preposição certa.
+    items:
+      - domanda: Vado ___ Roma.
+        opzioni: [a, in, da]
+        risposta: a
+        spiegazione: Cidade → a.
+      - domanda: Andiamo ___ Italia.
+        opzioni: [in, a, di]
+        risposta: in
+        spiegazione: País → in.
+      - domanda: Il treno viene ___ Torino.
+        opzioni: [da, in, a]
+        risposta: da
+        spiegazione: Origem → da.
+      - domanda: Vado al lavoro ___ metro.
+        opzioni: [in, a, con il]
+        risposta: in
+        spiegazione: Meio de transporte → in (in metro, in tram, in treno). Mas a piedi.
+      - domanda: Andiamo ___ piedi.
+        opzioni: [a, in, con]
+        risposta: a
+
+  - tipo: trasforma
+    titolo: Dalla domanda alla risposta
+    istruzione: Responda em primeira pessoa (io), como no exemplo.
+    esempio: Vai a casa? → Sì, vado a casa.
+    items:
+      - da: Vieni stasera?
+        risposta: ["Sì, vengo stasera."]
+      - da: Esci con Chiara?
+        risposta: ["Sì, esco con Chiara."]
+      - da: Fai la spesa?
+        risposta: ["Sì, faccio la spesa."]
+
+  - tipo: ordina
+    titolo: In città
+    istruzione: Monte as frases.
+    items:
+      - frase: Scusi, dov'è la fermata?
+        traduzione: Com licença, onde fica o ponto?
+      - frase: Prendo la metro e vado in centro.
+        traduzione: Pego o metrô e vou ao centro.
+      - frase: Vieni a piedi o in tram?
+        traduzione: Você vem a pé ou de bonde?
+      - frase: Vado in stazione e prendo il treno.
+        traduzione: Vou à estação e pego o trem.

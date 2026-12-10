@@ -1,0 +1,69 @@
+# Exercícios extras, só para a Palestra (rascunho; ver docs/03-guia-de-conteudo.md).
+esercizi:
+  - tipo: multipla
+    titolo: Il verbo essere
+    istruzione: Escolha a forma certa de essere.
+    items:
+      - domanda: Io ___ brasiliano.
+        opzioni: [sono, sei, è]
+        risposta: sono
+      - domanda: Tu ___ stanco?
+        opzioni: [sei, è, siete]
+        risposta: sei
+      - domanda: Heloise ___ a Milano.
+        opzioni: [è, sono, sei]
+        risposta: è
+      - domanda: Noi ___ amici.
+        opzioni: [siamo, siete, sono]
+        risposta: siamo
+      - domanda: Voi ___ di Roma?
+        opzioni: [siete, siamo, sei]
+        risposta: siete
+      - domanda: Júlio e Heloise ___ in stazione.
+        opzioni: [sono, siamo, è]
+        risposta: sono
+
+  - tipo: lacuna
+    titolo: Chi è?
+    istruzione: Complete com o pronome certo.
+    opzioni: [io, tu, lui, lei, noi, voi, loro]
+    items:
+      - testo: "{Io} sono Júlio."
+        spiegazione: sono → io.
+      - testo: "{Noi} siamo stanchi."
+        spiegazione: siamo → noi.
+      - testo: "{Voi} siete di Milano?"
+        spiegazione: siete → voi.
+      - testo: Chiara? {Lei} è un'amica.
+        spiegazione: Chiara é mulher → lei.
+      - testo: Davide? {Lui} è di Napoli.
+        spiegazione: Davide é homem → lui.
+      - testo: "{Tu} sei Heloise?"
+        spiegazione: sei → tu.
+
+  - tipo: trasforma
+    titolo: Al plurale
+    istruzione: Passe a frase para o plural.
+    esempio: Io sono stanco. → Noi siamo stanchi.
+    items:
+      - da: Tu sei stanco.
+        risposta: [Voi siete stanchi., Siete stanchi.]
+      - da: Lei è stanca.
+        risposta: [Loro sono stanche., Sono stanche.]
+      - da: Io sono un amico.
+        risposta: [Noi siamo amici., Siamo amici., Noi siamo degli amici.]
+      - da: Lui è in stazione.
+        risposta: [Loro sono in stazione., Sono in stazione.]
+
+  - tipo: ordina
+    titolo: Le frasi
+    istruzione: Monte as frases.
+    items:
+      - frase: Buongiorno, io sono Júlio.
+        traduzione: Bom dia, eu sou o Júlio.
+      - frase: Di dove sei?
+        traduzione: De onde você é?
+      - frase: Siamo a Milano!
+        traduzione: Estamos em Milão!
+      - frase: Grazie, sei molto gentile.
+        traduzione: Obrigado, você é muito gentil.

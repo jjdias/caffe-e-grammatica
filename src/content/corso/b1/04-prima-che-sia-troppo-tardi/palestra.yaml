@@ -1,0 +1,60 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: multipla
+    titolo: Le congiunzioni
+    istruzione: Scegli la congiunzione giusta.
+    items:
+      - domanda: Firmiamo il contratto ___ sia troppo tardi.
+        opzioni: [prima che, perché, quando]
+        risposta: prima che
+      - domanda: ___ sia stanco, Rinaldi lavora ogni giorno.
+        opzioni: [Benché, Perché, Siccome]
+        risposta: Benché
+      - domanda: Ti presto i soldi ___ tu me li restituisca entro giugno.
+        opzioni: [a patto che, nonostante, finché]
+        risposta: a patto che
+      - domanda: Ti spiego tutto ___ tu capisca.
+        opzioni: [affinché, benché, senza]
+        risposta: affinché
+      - domanda: Rinaldi vuole uscire dall'ospedale ___ nessuno lo sappia.
+        opzioni: [senza che, perché, dopo]
+        risposta: senza che
+
+  - tipo: lacuna
+    titolo: Il congiuntivo passato
+    istruzione: Completa con il congiuntivo passato.
+    items:
+      - Credo che Rinaldi {abbia avuto} uno spavento. (avere)
+      - Spero che il commercialista {abbia preparato} i documenti. (preparare)
+      - testo: Penso che Olga {sia tornata} a casa tardi. (tornare)
+        spiegazione: tornare usa essere → sia tornata.
+      - Nonostante {abbiano lavorato} tanto, sono contenti. (loro, lavorare)
+      - Mi sembra che voi {siate arrivati} in ritardo. (arrivare)
+
+  - tipo: multipla
+    titolo: Presente o passato?
+    istruzione: Scegli la forma giusta.
+    items:
+      - domanda: Penso che ieri Rinaldi ___ dal medico.
+        opzioni: [sia andato, vada]
+        risposta: sia andato
+        spiegazione: Ação anterior (ieri) → congiuntivo passato.
+      - domanda: Spero che domani i medici lo ___.
+        opzioni: [dimettano, abbiano dimesso]
+        risposta: dimettano
+      - domanda: Sono contento che tu ___ la partita IVA la settimana scorsa.
+        opzioni: [abbia aperto, apra]
+        risposta: abbia aperto
+
+  - tipo: ordina
+    titolo: In ospedale
+    istruzione: Riordina le parole.
+    items:
+      - frase: Benché sia stanco, sta meglio.
+        traduzione: Embora esteja cansado, está melhor.
+      - frase: Spero che non sia stato niente di grave.
+        traduzione: Espero que não tenha sido nada grave.
+      - frase: Facciamolo prima che sia troppo tardi.
+        traduzione: Vamos fazer isso antes que seja tarde demais.
+      - frase: Ti aiuto purché tu ti riposi.
+        traduzione: Eu te ajudo, contanto que você descanse.

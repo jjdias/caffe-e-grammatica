@@ -1,0 +1,56 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: multipla
+    titolo: Che o cui?
+    istruzione: Escolha o pronome relativo certo.
+    items:
+      - domanda: Il certificato ___ mi serve è in Brasile.
+        opzioni: [che, cui, di cui]
+        risposta: che
+      - domanda: L'ufficio in ___ lavora Olga è in centro.
+        opzioni: [cui, che, quale]
+        risposta: cui
+        spiegazione: Depois de preposição → cui.
+      - domanda: È la pratica di ___ ti ho parlato.
+        opzioni: [cui, che, chi]
+        risposta: cui
+      - domanda: La signora ___ ci ha aiutato lavora al patronato.
+        opzioni: [che, cui, a cui]
+        risposta: che
+      - domanda: Il traduttore a ___ ho mandato i documenti è bravissimo.
+        opzioni: [cui, che, quale]
+        risposta: cui
+
+  - tipo: lacuna
+    titolo: Preposizione + cui
+    istruzione: Complete com a preposição certa antes de cui.
+    items:
+      - testo: È la ragione {per} cui sono venuto.
+        spiegazione: per cui = pela qual.
+      - La città {da} cui vengo si chiama Belo Horizonte.
+      - Il ragazzo {con} cui esce Chiara si chiama Luca.
+      - testo: La persona {a} cui ho chiesto aiuto è gentilissima.
+      - Il quartiere {in} cui abitiamo è tranquillo.
+
+  - tipo: lacuna
+    titolo: Quello che
+    istruzione: Complete com che, cui ou quello che.
+    items:
+      - testo: Non ho capito {quello che} hai detto.
+        spiegazione: quello che = o que (aquilo que).
+      - Ecco i documenti {che} abbiamo preparato.
+      - Fai {quello che} vuoi!
+      - testo: È il patronato di {cui} ti ho parlato.
+
+  - tipo: ordina
+    titolo: Le carte
+    istruzione: Monte as frases.
+    items:
+      - frase: Questo è il modulo che devi compilare.
+        traduzione: Este é o formulário que você precisa preencher.
+      - frase: È l'ufficio in cui ho fatto la domanda.
+        traduzione: É o escritório em que fiz o pedido.
+      - frase: Manca solo quello che ci hanno chiesto ieri.
+        traduzione: Só falta o que nos pediram ontem.
+      - frase: La persona con cui ho parlato era gentile.
+        traduzione: A pessoa com quem falei era gentil.

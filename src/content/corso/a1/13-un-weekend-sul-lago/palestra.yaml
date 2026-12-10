@@ -1,0 +1,63 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: multipla
+    titolo: Essere o avere?
+    istruzione: Escolha o auxiliar certo.
+    items:
+      - domanda: Sabato ___ andati al lago.
+        opzioni: [siamo, abbiamo]
+        risposta: siamo
+        spiegazione: Verbos de movimento como andare → essere.
+      - domanda: Ieri ___ mangiato il pesce.
+        opzioni: [ho, sono]
+        risposta: ho
+      - domanda: Heloise ___ arrivata tardi.
+        opzioni: [è, ha]
+        risposta: è
+      - domanda: Voi ___ visitato Como?
+        opzioni: [avete, siete]
+        risposta: avete
+      - domanda: Mi ___ svegliato alle sei.
+        opzioni: [sono, ho]
+        risposta: sono
+        spiegazione: Verbos reflexivos → essere.
+
+  - tipo: lacuna
+    titolo: Il passato prossimo
+    istruzione: Escreva o verbo no passato prossimo.
+    items:
+      - Ieri io {ho lavorato} fino a tardi. (lavorare)
+      - testo: Chiara {è tornata} domenica. (tornare)
+        spiegazione: Com essere, o particípio concorda → tornata.
+      - Noi {abbiamo comprato} i biglietti. (comprare)
+      - testo: I ragazzi {sono partiti} sabato. (partire)
+      - Tu {hai dormito} bene? (dormire)
+      - testo: Heloise e Chiara {sono andate} in centro. (andare)
+        spiegazione: Duas mulheres → andate.
+
+  - tipo: trasforma
+    titolo: Ieri…
+    istruzione: Passe para o passato prossimo, começando com Ieri.
+    esempio: Oggi lavoro. → Ieri ho lavorato.
+    items:
+      - da: Oggi mangio al ristorante.
+        risposta: [Ieri ho mangiato al ristorante.]
+      - da: Oggi vado al lago.
+        risposta: [Ieri sono andato al lago., Ieri sono andata al lago.]
+      - da: Oggi Chiara parte.
+        risposta: [Ieri Chiara è partita.]
+      - da: Oggi ci riposiamo.
+        risposta: [Ieri ci siamo riposati., Ieri ci siamo riposate.]
+
+  - tipo: ordina
+    titolo: Il weekend
+    istruzione: Monte as frases.
+    items:
+      - frase: Com'è andata la gita?
+        traduzione: Como foi o passeio?
+      - frase: Sabato scorso siamo andati sul lago.
+        traduzione: No sábado passado fomos ao lago.
+      - frase: Abbiamo visitato Bellagio in battello.
+        traduzione: Visitamos Bellagio de barco.
+      - frase: Due giorni fa ho visitato Como.
+        traduzione: Dois dias atrás visitei Como.

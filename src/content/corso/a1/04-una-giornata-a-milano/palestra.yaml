@@ -1,0 +1,61 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: I verbi in -are
+    istruzione: Escreva a forma certa do verbo entre parênteses.
+    items:
+      - Io {lavoro} in un ufficio. (lavorare)
+      - Tu {abiti} a Milano? (abitare)
+      - Heloise {studia} italiano la sera. (studiare)
+      - Noi {aspettiamo} il tram. (aspettare)
+      - Voi {cucinate} la pasta? (cucinare)
+      - Júlio e Chiara {parlano} portoghese. (parlare)
+      - testo: Tu {mangi} la pizza. (mangiare)
+        spiegazione: mangiare → tu mangi (só um i).
+      - testo: Noi {paghiamo} il caffè. (pagare)
+        spiegazione: pagare → paghiamo, com h para manter o som de "g".
+
+  - tipo: multipla
+    titolo: Quale forma?
+    istruzione: Escolha a forma certa.
+    items:
+      - domanda: Tu ___ lavoro?
+        opzioni: [cerchi, cerci, cerca]
+        risposta: cerchi
+        spiegazione: cercare → tu cerchi, com h.
+      - domanda: La sera Júlio ___ a casa alle sette.
+        opzioni: [torna, torni, tornano]
+        risposta: torna
+      - domanda: Voi ___ italiano?
+        opzioni: [parlate, parlano, parliamo]
+        risposta: parlate
+      - domanda: Loro ___ il treno.
+        opzioni: [aspettano, aspetta, aspettate]
+        risposta: aspettano
+
+  - tipo: trasforma
+    titolo: Non!
+    istruzione: Passe a frase para a negativa.
+    esempio: Io lavoro la sera. → Io non lavoro la sera.
+    items:
+      - da: Davide cucina.
+        risposta: [Davide non cucina.]
+      - da: Noi abitiamo a Roma.
+        risposta: [Noi non abitiamo a Roma., Non abitiamo a Roma.]
+      - da: Tu studi la mattina.
+        risposta: [Tu non studi la mattina., Non studi la mattina.]
+      - da: Loro pagano il caffè.
+        risposta: [Loro non pagano il caffè., Non pagano il caffè.]
+
+  - tipo: ordina
+    titolo: La giornata
+    istruzione: Monte as frases.
+    items:
+      - frase: La mattina Heloise lavora in ufficio.
+        traduzione: De manhã a Heloise trabalha no escritório.
+      - frase: Dove abiti?
+        traduzione: Onde você mora?
+      - frase: Noi non mangiamo la carne.
+        traduzione: Nós não comemos carne.
+      - frase: Che cosa cucini stasera?
+        traduzione: O que você vai cozinhar hoje à noite?

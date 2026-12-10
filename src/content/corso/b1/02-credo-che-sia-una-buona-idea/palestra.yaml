@@ -1,0 +1,61 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: Il congiuntivo presente
+    istruzione: Completa con il congiuntivo presente.
+    items:
+      - Credo che Júlio {lavori} troppo. (lavorare)
+      - Penso che la proposta {sia} un'occasione. (essere)
+      - testo: Mi sembra che voi {abbiate} ragione. (avere)
+      - Non credo che Heloise {accetti} subito. (accettare)
+      - testo: Ritengo che la bottega {guadagni} bene. (guadagnare)
+      - Penso che i rischi {siano} pochi. (essere)
+      - Dubito che loro {capiscano} il problema. (capire)
+      - testo: Credo che tu {debba} pensarci. (dovere)
+        spiegazione: dovere → debba (irregular).
+
+  - tipo: multipla
+    titolo: Indicativo o congiuntivo?
+    istruzione: Scegli la forma giusta.
+    items:
+      - domanda: Secondo me è una buona idea. / Penso che ___ una buona idea.
+        opzioni: [sia, è]
+        risposta: sia
+      - domanda: Sono sicuro che Rinaldi ___ ragione.
+        opzioni: [ha, abbia]
+        risposta: ha
+        spiegazione: Certeza (sono sicuro) → indicativo.
+      - domanda: Dubito che il mutuo ___ una buona scelta.
+        opzioni: [sia, è]
+        risposta: sia
+        spiegazione: Dúvida (dubito) → congiuntivo.
+      - domanda: So che Heloise ___ preoccupata.
+        opzioni: [è, sia]
+        risposta: è
+
+  - tipo: trasforma
+    titolo: Esprimere un parere
+    istruzione: Trasforma il fatto in un'opinione, cominciando con «Penso che».
+    esempio: Il rischio è alto. → Penso che il rischio sia alto.
+    items:
+      - da: La bottega ha un futuro.
+        risposta: [Penso che la bottega abbia un futuro.]
+      - da: Júlio è pronto.
+        risposta: [Penso che Júlio sia pronto.]
+      - da: I clienti apprezzano il caffè.
+        risposta: [Penso che i clienti apprezzino il caffè.]
+      - da: Voi siete d'accordo.
+        risposta: [Penso che voi siate d'accordo., Penso che siate d'accordo.]
+
+  - tipo: ordina
+    titolo: Al bar, tra amici
+    istruzione: Riordina le parole.
+    items:
+      - frase: Credo che sia una buona idea.
+        traduzione: Acho que é uma boa ideia.
+      - frase: Non penso che tu debba rischiare.
+        traduzione: Não acho que você deva arriscar.
+      - frase: Secondo me hai ragione.
+        traduzione: Na minha opinião você tem razão.
+      - frase: Mi sembra che ci siano più vantaggi che svantaggi.
+        traduzione: Me parece que há mais vantagens que desvantagens.

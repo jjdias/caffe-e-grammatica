@@ -1,0 +1,55 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: Stare + gerundio
+    istruzione: Escreva stare + gerúndio no presente.
+    items:
+      - Non posso parlare, {sto lavorando}. (lavorare)
+      - Gli operai {stanno ristrutturando} la torrefazione. (ristrutturare)
+      - testo: Che cosa {stai facendo}? (fare)
+        spiegazione: fare → facendo.
+      - Heloise {sta scrivendo} una mail. (scrivere)
+      - Zitti! Noi {stiamo dormendo}. (dormire)
+      - testo: Ragazzi, che cosa {state bevendo}? (bere)
+        spiegazione: bere → bevendo.
+
+  - tipo: multipla
+    titolo: Stare per
+    istruzione: O que a frase quer dizer?
+    items:
+      - domanda: Sto per uscire.
+        opzioni: [Estou quase saindo., Estou saindo agora., Saí há pouco.]
+        risposta: Estou quase saindo.
+      - domanda: Il film sta per cominciare.
+        opzioni: [O filme está prestes a começar., O filme já começou., O filme vai começar amanhã.]
+        risposta: O filme está prestes a começar.
+      - domanda: "Non chiamarmi alle due: stavo per pranzare."
+        opzioni: [Eu ia almoçar., Eu já tinha almoçado., Eu estava almoçando.]
+        risposta: Eu ia almoçar.
+
+  - tipo: trasforma
+    titolo: Il si impersonale
+    istruzione: Reescreva com o si impessoal, como no exemplo.
+    esempio: In ufficio la gente lavora molto. → In ufficio si lavora molto.
+    items:
+      - da: In Italia la gente mangia tardi.
+        risposta: [In Italia si mangia tardi.]
+      - da: A Milano la gente prende il tram.
+        risposta: [A Milano si prende il tram.]
+      - da: In questo bar la gente parla solo italiano.
+        risposta: [In questo bar si parla solo italiano.]
+      - da: Da casa la gente lavora meglio?
+        risposta: [Da casa si lavora meglio?]
+
+  - tipo: ordina
+    titolo: I lavori
+    istruzione: Monte as frases.
+    items:
+      - frase: Stiamo lavorando da casa.
+        traduzione: Estamos trabalhando de casa.
+      - frase: La riunione sta per finire.
+        traduzione: A reunião está quase acabando.
+      - frase: Qui non si può fumare.
+        traduzione: Aqui não se pode fumar.
+      - frase: Che rumore! Che cosa stanno facendo?
+        traduzione: Que barulho! O que eles estão fazendo?

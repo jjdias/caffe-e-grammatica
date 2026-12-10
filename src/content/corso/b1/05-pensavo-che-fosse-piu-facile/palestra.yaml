@@ -1,0 +1,64 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: Il congiuntivo imperfetto
+    istruzione: Completa con il congiuntivo imperfetto.
+    items:
+      - Pensavo che il mutuo {fosse} più facile. (essere)
+      - Credevo che la banca {avesse} più fiducia in noi. (avere)
+      - testo: Volevo che tu {venissi} con me in banca. (venire)
+      - Speravo che il tasso {scendesse}. (scendere)
+      - testo: Non sapevo che voi {foste} parenti. (essere)
+        spiegazione: essere → fossi, fossi, fosse, fossimo, foste, fossero.
+      - Il direttore voleva che noi {portassimo} altre garanzie. (portare)
+      - testo: Era importante che Júlio {facesse} un bilancio chiaro. (fare)
+        spiegazione: fare → facessi, facesse…
+      - Non immaginavo che i miei bisnonni {venissero} da un paese così piccolo. (venire)
+
+  - tipo: multipla
+    titolo: La concordanza dei tempi
+    istruzione: Scegli la forma giusta.
+    items:
+      - domanda: Penso che la rata ___ troppo alta.
+        opzioni: [sia, fosse]
+        risposta: sia
+        spiegazione: Principal no presente + ação simultânea → congiuntivo presente.
+      - domanda: Pensavo che la rata ___ troppo alta.
+        opzioni: [fosse, sia]
+        risposta: fosse
+        spiegazione: Principal no passado + ação simultânea → congiuntivo imperfetto.
+      - domanda: Pensavo che Rinaldi ___ già con la banca.
+        opzioni: [avesse parlato, abbia parlato, parlasse]
+        risposta: avesse parlato
+        spiegazione: Principal no passado + ação anterior → congiuntivo trapassato.
+      - domanda: Volevo che tu ___ con me dal direttore.
+        opzioni: [venissi, venga]
+        risposta: venissi
+        spiegazione: Principal no passado (volevo) → congiuntivo imperfetto.
+
+  - tipo: trasforma
+    titolo: Dal presente al passato
+    istruzione: Metti la frase al passato, cominciando con «Pensavo che».
+    esempio: Penso che sia facile. → Pensavo che fosse facile.
+    items:
+      - da: Penso che la banca accetti.
+        risposta: [Pensavo che la banca accettasse.]
+      - da: Penso che tu abbia ragione.
+        risposta: [Pensavo che tu avessi ragione.]
+      - da: Penso che i documenti siano pronti.
+        risposta: [Pensavo che i documenti fossero pronti.]
+      - da: Penso che Heloise abbia già firmato.
+        risposta: [Pensavo che Heloise avesse già firmato.]
+
+  - tipo: ordina
+    titolo: In banca
+    istruzione: Riordina le parole.
+    items:
+      - frase: Pensavo che fosse più facile.
+        traduzione: Eu achava que fosse mais fácil.
+      - frase: Non mi aspettavo che ci chiedessero tante garanzie.
+        traduzione: Não esperava que nos pedissem tantas garantias.
+      - frase: Credevo che non avessero ancora deciso.
+        traduzione: Eu achava que ainda não tinham decidido.
+      - frase: Volevo che tu vedessi il paese dei miei bisnonni.
+        traduzione: Eu queria que você visse a cidadezinha dos meus bisavós.

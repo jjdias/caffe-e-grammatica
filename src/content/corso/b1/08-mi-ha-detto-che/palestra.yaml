@@ -1,0 +1,66 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: trasforma
+    titolo: Il discorso indiretto (presente)
+    istruzione: Trasforma al discorso indiretto, cominciando con «Dice che».
+    esempio: "«Sono stanca.» (Olga) → Dice che è stanca."
+    items:
+      - da: "«L'assemblea è giovedì.» (l'amministratore)"
+        risposta: [Dice che l'assemblea è giovedì.]
+      - da: "«Abbiamo già votato.» (i vicini)"
+        risposta: [Dicono che hanno già votato.]
+      - da: "«Domani pioverà.» (Heloise)"
+        risposta: [Dice che domani pioverà.]
+
+  - tipo: multipla
+    titolo: I tempi «recuano»
+    istruzione: Scegli la forma giusta del discorso indiretto.
+    items:
+      - domanda: "«Rifaccio la facciata.» → L'amministratore ha detto che ___ la facciata."
+        opzioni: [rifaceva, rifà, ha rifatto]
+        risposta: rifaceva
+        spiegazione: presente → imperfetto.
+      - domanda: "«Ho già parlato con tutti.» → Ha detto che ___ già con tutti."
+        opzioni: [aveva parlato, ha parlato, parlerà]
+        risposta: aveva parlato
+        spiegazione: passato prossimo → trapassato prossimo.
+      - domanda: "«Voterò contro.» → La signora ha detto che ___ contro."
+        opzioni: [avrebbe votato, voterà, votasse]
+        risposta: avrebbe votato
+        spiegazione: futuro → condizionale passato.
+      - domanda: "«Vieni domani!» → Mi ha detto ___ il giorno dopo."
+        opzioni: [di venire, che vengo, venire]
+        risposta: di venire
+        spiegazione: Imperativo → di + infinito.
+
+  - tipo: lacuna
+    titolo: Pronomi e avverbi
+    istruzione: Completa con la parola giusta del discorso indiretto.
+    items:
+      - testo: "«Ti chiamo domani.» → Ha detto che {mi} avrebbe chiamato il giorno {dopo}."
+      - testo: "«Qui non si può parcheggiare.» → Ha detto che {lì} non si poteva parcheggiare."
+      - testo: "«Questa settimana sono occupato.» → Ha detto che {quella} settimana era occupato."
+      - testo: "«Ieri ho visto Rinaldi.» → Ha detto che il giorno {prima} aveva visto Rinaldi."
+
+  - tipo: trasforma
+    titolo: Le domande indirette
+    istruzione: Trasforma la domanda in domanda indiretta, cominciando con «Mi ha chiesto».
+    esempio: "«Dove abiti?» → Mi ha chiesto dove abitavo."
+    items:
+      - da: "«Quanto costa la facciata?»"
+        risposta: [Mi ha chiesto quanto costava la facciata.]
+      - da: "«Vieni all'assemblea?»"
+        risposta: [Mi ha chiesto se andavo all'assemblea., Mi ha chiesto se venivo all'assemblea.]
+      - da: "«Chi ha scritto il verbale?»"
+        risposta: [Mi ha chiesto chi aveva scritto il verbale.]
+
+  - tipo: ordina
+    titolo: Pettegolezzi
+    istruzione: Riordina le parole.
+    items:
+      - frase: Mi ha detto che si sarebbe trasferita.
+        traduzione: Ela me disse que se mudaria.
+      - frase: Gira voce che l'amministratore se ne vada.
+        traduzione: Corre o boato de que o síndico vai embora.
+      - frase: Mi ha chiesto se avevo pagato le spese.
+        traduzione: Me perguntou se eu tinha pagado as despesas.

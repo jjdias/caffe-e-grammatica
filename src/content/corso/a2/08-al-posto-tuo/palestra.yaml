@@ -1,0 +1,60 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: Il condizionale
+    istruzione: Escreva o verbo no condicional.
+    items:
+      - Al posto tuo {parlerei} con lui. (parlare)
+      - "{Prenderesti} un caffè con me? (prendere)"
+      - Mi {piacerebbe} visitare la Sicilia. (piacere)
+      - testo: Noi {partiremmo} subito, ma non abbiamo i soldi. (partire)
+        spiegazione: "Atenção: futuro partiremo, condicional partiremmo (mm)."
+      - Voi {dormireste} da noi stasera? (dormire)
+      - Sofia e Tommaso {starebbero} bene insieme. (stare)
+
+  - tipo: multipla
+    titolo: Irregolari
+    istruzione: Escolha a forma certa do condicional.
+    items:
+      - domanda: ___ un tè, per favore. (volere)
+        opzioni: [Vorrei, Volerei, Vorrò]
+        risposta: Vorrei
+      - domanda: Mi ___ passare il sale? (potere)
+        opzioni: [potresti, poteresti, potrai]
+        risposta: potresti
+      - domanda: Al posto tuo non ___ niente. (dire)
+        opzioni: [direi, dirò, dicerei]
+        risposta: direi
+      - domanda: Luca ___ bere un caffè, almeno uno! (dovere)
+        opzioni: [dovrebbe, doverebbe, dovrà]
+        risposta: dovrebbe
+      - domanda: Senza di te, io non ___ felice. (essere)
+        opzioni: [sarei, sarò, esserei]
+        risposta: sarei
+
+  - tipo: trasforma
+    titolo: Più gentile
+    istruzione: Deixe o pedido mais educado com o condicional, como no exemplo.
+    esempio: Puoi aiutarmi? → Potresti aiutarmi?
+    items:
+      - da: Voglio un consiglio.
+        risposta: [Vorrei un consiglio.]
+      - da: Può ripetere?
+        risposta: [Potrebbe ripetere?]
+      - da: Ti va di uscire?
+        risposta: [Ti andrebbe di uscire?]
+      - da: Mi dai una mano?
+        risposta: [Mi daresti una mano?]
+
+  - tipo: ordina
+    titolo: Consigli
+    istruzione: Monte as frases.
+    items:
+      - frase: Al posto tuo gli telefonerei subito.
+        traduzione: No seu lugar, eu ligaria para ele na hora.
+      - frase: Dovresti avere più coraggio.
+        traduzione: Você deveria ter mais coragem.
+      - frase: Ti andrebbe di venire con noi?
+        traduzione: Você estaria a fim de vir com a gente?
+      - frase: Mi piacerebbe conoscere i tuoi amici.
+        traduzione: Eu gostaria de conhecer seus amigos.

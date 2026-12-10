@@ -1,0 +1,59 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: I verbi riflessivi
+    istruzione: Escreva o verbo reflexivo no presente.
+    items:
+      - Io {mi sveglio} alle sette. (svegliarsi)
+      - Tu {ti alzi} presto? (alzarsi)
+      - Heloise {si fa} la doccia la sera. (farsi)
+      - Noi {ci vestiamo} in fretta. (vestirsi)
+      - Voi {vi riposate} la domenica? (riposarsi)
+      - I bambini {si addormentano} alle nove. (addormentarsi)
+      - Júlio {si lava} i denti dopo il caffè. (lavarsi)
+      - Ragazzi, {vi preparate}? È tardi! (prepararsi)
+
+  - tipo: multipla
+    titolo: Quante volte?
+    istruzione: Escolha a palavra certa.
+    items:
+      - domanda: Júlio beve il caffè ogni mattina. Lo beve ___.
+        opzioni: [sempre, mai, qualche volta]
+        risposta: sempre
+      - domanda: Non vado ___ in palestra. Odio lo sport!
+        opzioni: [mai, sempre, spesso]
+        risposta: mai
+        spiegazione: "Em italiano: non + verbo + mai."
+      - domanda: Vado al cinema due o tre volte all'anno. Ci vado ___.
+        opzioni: [qualche volta, sempre, spesso]
+        risposta: qualche volta
+      - domanda: Il pronome di "vestirsi" con noi è…
+        opzioni: [ci, vi, si]
+        risposta: ci
+
+  - tipo: trasforma
+    titolo: Da io a noi
+    istruzione: Passe a frase para noi.
+    esempio: Mi alzo presto. → Ci alziamo presto.
+    items:
+      - da: Mi sveglio alle sei.
+        risposta: [Ci svegliamo alle sei., Noi ci svegliamo alle sei.]
+      - da: Mi riposo il sabato.
+        risposta: [Ci riposiamo il sabato., Noi ci riposiamo il sabato.]
+      - da: Mi vesto in camera.
+        risposta: [Ci vestiamo in camera., Noi ci vestiamo in camera.]
+      - da: Non mi addormento mai prima di mezzanotte.
+        risposta: [Non ci addormentiamo mai prima di mezzanotte., Noi non ci addormentiamo mai prima di mezzanotte.]
+
+  - tipo: ordina
+    titolo: La mia routine
+    istruzione: Monte as frases.
+    items:
+      - frase: La mattina mi alzo alle sette.
+        traduzione: De manhã eu me levanto às sete.
+      - frase: Prima mi faccio la doccia, poi faccio colazione.
+        traduzione: Primeiro eu tomo banho, depois tomo café da manhã.
+      - frase: Ti svegli sempre così presto?
+        traduzione: Você sempre acorda tão cedo?
+      - frase: La sera ci riposiamo sul divano.
+        traduzione: À noite a gente descansa no sofá.

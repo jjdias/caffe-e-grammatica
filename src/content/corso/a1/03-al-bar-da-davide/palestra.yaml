@@ -1,0 +1,67 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: multipla
+    titolo: L'articolo giusto
+    istruzione: Escolha o artigo definido.
+    items:
+      - domanda: ___ caffè
+        opzioni: [il, lo, la]
+        risposta: il
+      - domanda: ___ zucchero
+        opzioni: [lo, il, l']
+        risposta: lo
+        spiegazione: Antes de z → lo.
+      - domanda: ___ tazzina
+        opzioni: [la, il, l']
+        risposta: la
+      - domanda: ___ scontrino
+        opzioni: [lo, il, la]
+        risposta: lo
+        spiegazione: Antes de s + consoante → lo.
+      - domanda: ___ acqua
+        opzioni: [l', la, lo]
+        risposta: l'
+        spiegazione: Antes de vogal → l'.
+      - domanda: ___ cornetti
+        opzioni: [i, gli, le]
+        risposta: i
+
+  - tipo: lacuna
+    titolo: Il plurale
+    istruzione: Escreva o plural da palavra entre parênteses.
+    items:
+      - testo: Due {caffè}, per favore! (caffè)
+        spiegazione: Palavras com acento na última sílaba não mudam no plural.
+      - Tre {cornetti}, per favore. (cornetto)
+      - Due {tazzine} pulite. (tazzina)
+      - Quattro {bicchieri} d'acqua. (bicchiere)
+      - Due {scontrini}. (scontrino)
+      - testo: Due {bar} in via Paolo Sarpi. (bar)
+        spiegazione: Palavras estrangeiras não mudam no plural.
+
+  - tipo: trasforma
+    titolo: Uno, due!
+    istruzione: Passe para o plural, com o artigo.
+    esempio: il cornetto → i cornetti
+    items:
+      - da: la brioche
+        risposta: [le brioche]
+      - da: lo scontrino
+        risposta: [gli scontrini]
+      - da: l'amico
+        risposta: [gli amici]
+      - da: il bicchiere
+        risposta: [i bicchieri]
+
+  - tipo: ordina
+    titolo: Al bar
+    istruzione: Monte as frases.
+    items:
+      - frase: Un caffè, per favore.
+        traduzione: Um café, por favor.
+      - frase: Quant'è?
+        traduzione: Quanto é?
+      - frase: Il cornetto è buono.
+        traduzione: O croissant é gostoso.
+      - frase: Dov'è lo scontrino?
+        traduzione: Onde está o tíquete?

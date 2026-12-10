@@ -1,0 +1,57 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: trasforma
+    titolo: Il gerundio
+    istruzione: Trasforma la frase usando il gerundio, come nell'esempio.
+    esempio: Mentre leggevo, ho capito tutto. → Leggendo, ho capito tutto.
+    items:
+      - da: Mentre camminavo, ho incontrato il vigile.
+        risposta: ["Camminando, ho incontrato il vigile."]
+      - da: Se studi ogni giorno, superi l'esame.
+        risposta: ["Studiando ogni giorno, superi l'esame."]
+      - da: Poiché ero stanco, sono andato a letto presto.
+        risposta: ["Essendo stanco, sono andato a letto presto."]
+      - da: Dopo che ho finito la simulazione, ho controllato il punteggio.
+        risposta: ["Avendo finito la simulazione, ho controllato il punteggio.", "Finita la simulazione, ho controllato il punteggio."]
+
+  - tipo: lacuna
+    titolo: L'infinito passato
+    istruzione: Completa con l'infinito passato.
+    items:
+      - Dopo {aver finito} il lavoro, Júlio studia. (finire)
+      - testo: Dopo {essere arrivati}, ci siamo seduti. (arrivare)
+        spiegazione: arrivare usa essere → essere arrivati.
+      - Sono contento di {aver superato} la prova. (superare)
+      - Mi dispiace di non {aver capito} la domanda. (capire)
+      - Dopo {essersi riposata}, Heloise è uscita. (riposarsi)
+
+  - tipo: multipla
+    titolo: Il participio passato assoluto
+    istruzione: Scegli la forma giusta.
+    items:
+      - domanda: ___ il nastro, tutti hanno applaudito.
+        opzioni: [Tagliato, Tagliando, Tagliare]
+        risposta: Tagliato
+      - domanda: ___ la prova, siamo andati a festeggiare.
+        opzioni: [Finita, Finito, Finendo]
+        risposta: Finita
+        spiegazione: O particípio concorda com o objeto (la prova).
+      - domanda: ___ a casa, ho chiamato mia sorella.
+        opzioni: [Arrivato, Arrivando a, Arrivare]
+        risposta: Arrivato
+      - domanda: Una volta ___ l'insegna, la bottega era pronta.
+        opzioni: [montata, montato, montando]
+        risposta: montata
+
+  - tipo: ordina
+    titolo: La simulazione
+    istruzione: Riordina le parole.
+    items:
+      - frase: Una volta finito il lavoro, studio un'ora.
+        traduzione: Depois de terminar o trabalho, estudo uma hora.
+      - frase: Avendo poco tempo, ho fatto solo la prova scritta.
+        traduzione: Tendo pouco tempo, fiz só a prova escrita.
+      - frase: Dopo aver letto il testo, rispondi alle domande.
+        traduzione: Depois de ler o texto, responda às perguntas.
+      - frase: Facendola tutti i giorni, migliorerai.
+        traduzione: Fazendo isso todos os dias, você vai melhorar.

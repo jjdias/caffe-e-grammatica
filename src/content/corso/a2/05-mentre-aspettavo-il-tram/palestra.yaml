@@ -1,0 +1,61 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: multipla
+    titolo: Imperfetto o passato prossimo?
+    istruzione: Escolha o tempo certo.
+    items:
+      - domanda: Mentre ___ il tram, ho visto un ladro.
+        opzioni: [aspettavo, ho aspettato]
+        risposta: aspettavo
+        spiegazione: O cenário (ação em andamento) → imperfetto.
+      - domanda: Mentre Olga parlava al telefono, un ragazzo le ___ la borsa.
+        opzioni: [ha rubato, rubava]
+        risposta: ha rubato
+        spiegazione: O fato que interrompe → passato prossimo.
+      - domanda: Ieri ___ freddo e c'era la nebbia.
+        opzioni: [faceva, ha fatto]
+        risposta: faceva
+      - domanda: All'improvviso ___ la sveglia.
+        opzioni: [è suonata, suonava]
+        risposta: è suonata
+      - domanda: Quando sono arrivato, Heloise ___ già.
+        opzioni: [dormiva, ha dormito]
+        risposta: dormiva
+
+  - tipo: lacuna
+    titolo: Lo scenario e il fatto
+    istruzione: Escreva os verbos no imperfetto ou no passato prossimo.
+    items:
+      - Mentre {camminavo} in centro, {ho incontrato} Sofia. (camminare, incontrare)
+      - testo: Olga {era} alla fermata quando il ladro {è scappato}. (essere, scappare)
+        spiegazione: Cenário → imperfetto; o fato → passato prossimo.
+      - Mentre io {cucinavo}, Heloise {leggeva} il giornale. (cucinare, leggere)
+      - Ieri sera {stavo guardando} la TV quando {ha telefonato} mia sorella. (guardare, com stare + gerúndio; telefonare)
+
+  - tipo: multipla
+    titolo: Sapere e conoscere
+    istruzione: Escolha a forma certa.
+    items:
+      - domanda: Ieri ___ la notizia del furto. (= fiquei sabendo)
+        opzioni: [ho saputo, sapevo]
+        risposta: ho saputo
+        spiegazione: sapere no passato prossimo = ficar sabendo.
+      - domanda: ___ Luca alla festa di Chiara. (= conheci pela primeira vez)
+        opzioni: [Ho conosciuto, Conoscevo]
+        risposta: Ho conosciuto
+      - domanda: Non ___ che Olga lavorava in ospedale.
+        opzioni: [sapevo, ho saputo]
+        risposta: sapevo
+
+  - tipo: ordina
+    titolo: La denuncia
+    istruzione: Monte as frases.
+    items:
+      - frase: Mentre aspettavo il tram è cominciato a piovere.
+        traduzione: Enquanto eu esperava o bonde, começou a chover.
+      - frase: Il ladro mi ha rubato il portafoglio.
+        traduzione: O ladrão roubou minha carteira.
+      - frase: Che cosa stava facendo quando è successo?
+        traduzione: O que a senhora estava fazendo quando aconteceu?
+      - frase: Siamo andati dai carabinieri a fare la denuncia.
+        traduzione: Fomos aos carabinieri fazer a denúncia.

@@ -1,0 +1,53 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: Lo, la, li, le
+    istruzione: Complete com o pronome direto certo.
+    items:
+      - testo: Hai letto l'annuncio? — Sì, {lo} leggo adesso.
+        spiegazione: l'annuncio é masculino singular → lo.
+      - Conosci Sofia? — Sì, {la} conosco bene.
+      - Dove sono i documenti? — Non {li} trovo.
+      - Compri le paste? — Sì, {le} compro io.
+      - Il signor Rinaldi {mi} chiama domani per il colloquio.
+      - Ragazzi, {vi} aspetto al bar alle sei!
+
+  - tipo: lacuna
+    titolo: Il participio concorda
+    istruzione: Complete com a terminação do particípio (-o, -a, -i, -e).
+    items:
+      - testo: La lettera? L'ho {scritta} ieri. (scritto)
+        spiegazione: la → l' + particípio em -a.
+      - I contratti? Li ho {firmati} stamattina. (firmato)
+      - Le colleghe? Le ho {conosciute} al colloquio. (conosciuto)
+      - Il curriculum? L'ho {mandato} lunedì. (mandato)
+      - Le mail? Le ho {lette} tutte. (letto)
+
+  - tipo: trasforma
+    titolo: Senza ripetere
+    istruzione: Responda com sì, trocando o complemento pelo pronome, como no exemplo.
+    esempio: Hai firmato il contratto? → Sì, l'ho firmato.
+    items:
+      - da: Hai chiamato Rinaldi?
+        risposta: ["Sì, l'ho chiamato."]
+      - da: Hai preparato le domande?
+        risposta: ["Sì, le ho preparate."]
+      - da: Hai letto gli annunci?
+        risposta: ["Sì, li ho letti."]
+      - da: Hai trovato la torrefazione?
+        risposta: ["Sì, l'ho trovata."]
+
+  - tipo: ordina
+    titolo: Il colloquio
+    istruzione: Monte as frases.
+    items:
+      - frase: L'ho letto ieri sul giornale.
+        traduzione: Eu o li ontem no jornal.
+      - frase: Il contratto lo firmiamo lunedì.
+        traduzione: O contrato, nós o assinamos na segunda.
+      - frase: Cerco un lavoro a tempo pieno.
+        traduzione: Procuro um trabalho em tempo integral.
+      - frase: Quando posso cominciare?
+        traduzione: Quando posso começar?
+      - frase: La aspetto domani alle nove.
+        traduzione: Espero o senhor amanhã às nove.

@@ -1,0 +1,59 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: multipla
+    titolo: C'è o ci sono?
+    istruzione: Escolha a forma certa.
+    items:
+      - domanda: In cucina ___ un tavolo.
+        opzioni: [c'è, ci sono]
+        risposta: c'è
+      - domanda: Nell'appartamento ___ due bagni.
+        opzioni: [ci sono, c'è]
+        risposta: ci sono
+      - domanda: ___ un balcone?
+        opzioni: [C'è, Ci sono]
+        risposta: C'è
+      - domanda: In soggiorno ___ tre finestre.
+        opzioni: [ci sono, c'è]
+        risposta: ci sono
+
+  - tipo: lacuna
+    titolo: Le preposizioni articolate
+    istruzione: Junte a preposição e o artigo (ex. in + il = nel).
+    items:
+      - testo: Il libro è {nella} camera da letto. (in + la)
+      - testo: Abito {al} terzo piano. (a + il)
+      - testo: Le chiavi sono {sul} tavolo. (su + il)
+      - testo: Vengo {dalla} stazione. (da + la)
+      - testo: Il gatto è {sotto il} letto. (sotto + il)
+        spiegazione: sotto não se junta ao artigo → sotto il.
+      - testo: Il bagno è accanto {alla} cucina. (a + la)
+      - testo: Il numero {dell'}appartamento è dodici. (di + l')
+      - testo: "{Negli} appartamenti nuovi c'è l'ascensore. (in + gli)"
+
+  - tipo: trasforma
+    titolo: Al plurale
+    istruzione: Passe para o plural, como no exemplo.
+    esempio: C'è una camera. → Ci sono due camere.
+    items:
+      - da: C'è un bagno.
+        risposta: [Ci sono due bagni.]
+      - da: C'è un balcone.
+        risposta: [Ci sono due balconi.]
+      - da: C'è una cucina.
+        risposta: [Ci sono due cucine.]
+      - da: C'è un appartamento.
+        risposta: [Ci sono due appartamenti.]
+
+  - tipo: ordina
+    titolo: Cerchiamo casa
+    istruzione: Monte as frases.
+    items:
+      - frase: Quanto costa l'affitto?
+        traduzione: Quanto custa o aluguel?
+      - frase: Il bilocale è al secondo piano.
+        traduzione: O apartamento de dois cômodos fica no segundo andar.
+      - frase: C'è un balcone sopra il giardino.
+        traduzione: Tem uma varanda em cima do jardim.
+      - frase: La cucina è accanto al soggiorno.
+        traduzione: A cozinha fica ao lado da sala.

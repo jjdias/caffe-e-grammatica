@@ -18,7 +18,7 @@ def text(p):
     return s
 for d in sorted(glob.glob(base+'/[01]*')):
     n=int(os.path.basename(d)[:2])
-    for f in sorted(glob.glob(d+'/*.mdx')):
+    for f in sorted(glob.glob(d+'/*.mdx'))+sorted(glob.glob(d+'/palestra.yaml')):
         if 'grammatica' in f and False: pass
         lines=text(f).split('\n')
         for i,l in enumerate(lines,1):

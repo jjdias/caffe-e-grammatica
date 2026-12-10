@@ -1,0 +1,57 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: Il trapassato prossimo
+    istruzione: Completa con il trapassato prossimo del verbo tra parentesi.
+    items:
+      - Quando sono arrivato, Rinaldi {aveva già aperto} la bottega. (già + aprire)
+      - testo: Heloise non {era mai stata} in Sicilia prima di quest'estate. (mai + essere)
+        spiegazione: essere usa o auxiliar essere → era stata.
+      - Ero stanco perché {avevo lavorato} tutta la notte. (lavorare)
+      - I clienti {erano già usciti} quando è arrivato il caffè. (già + uscire)
+      - testo: Ci {eravamo conosciuti} a scuola, tanti anni prima. (conoscersi)
+        spiegazione: Verbo reflexivo → auxiliar essere.
+      - Rinaldi mi ha detto che {aveva ricevuto} un'offerta da Bergamo. (ricevere)
+
+  - tipo: multipla
+    titolo: Quale passato?
+    istruzione: Scegli la forma giusta.
+    items:
+      - domanda: Quando Júlio è tornato da Palermo, Rinaldi ___ già una decisione.
+        opzioni: [aveva preso, prendeva, ha preso]
+        risposta: aveva preso
+        spiegazione: Uma ação anterior a outra ação passada → trapassato prossimo.
+      - domanda: Da giovane Rinaldi ___ ogni giorno con suo padre.
+        opzioni: [lavorava, aveva lavorato, ha lavorato]
+        risposta: lavorava
+      - domanda: Ieri Rinaldi mi ___ una proposta.
+        opzioni: [ha fatto, aveva fatto, faceva]
+        risposta: ha fatto
+      - domanda: Heloise era contenta perché ___ un nuovo lavoro il mese prima.
+        opzioni: [aveva trovato, trovava, ha trovato]
+        risposta: aveva trovato
+
+  - tipo: trasforma
+    titolo: Prima e dopo
+    istruzione: Unisci le due frasi con «quando». La prima azione va al trapassato prossimo.
+    esempio: Ho finito il lavoro. Poi sono uscito. → Quando sono uscito, avevo finito il lavoro.
+    items:
+      - da: Ho letto la lettera. Poi ho chiamato Heloise.
+        risposta: ["Quando ho chiamato Heloise, avevo letto la lettera.", "Quando ho chiamato Heloise, avevo già letto la lettera."]
+      - da: Rinaldi ha rifiutato l'offerta. Poi ha parlato con me.
+        risposta: ["Quando ha parlato con me, Rinaldi aveva rifiutato l'offerta.", "Quando Rinaldi ha parlato con me, aveva rifiutato l'offerta."]
+      - da: Siamo arrivati a casa. Poi è cominciato a piovere.
+        risposta: ["Quando è cominciato a piovere, eravamo arrivati a casa.", "Quando è cominciato a piovere, eravamo già arrivati a casa."]
+
+  - tipo: ordina
+    titolo: La proposta
+    istruzione: Riordina le parole.
+    items:
+      - frase: Non me l'aspettavo proprio.
+        traduzione: Eu não esperava mesmo.
+      - frase: Mi fido di te come di un figlio.
+        traduzione: Confio em você como num filho.
+      - frase: Ci devo pensare un po'.
+        traduzione: Preciso pensar um pouco.
+      - frase: Fra due anni vado in pensione.
+        traduzione: Daqui a dois anos me aposento.

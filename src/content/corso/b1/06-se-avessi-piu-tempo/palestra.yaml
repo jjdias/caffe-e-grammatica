@@ -1,0 +1,61 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: Il periodo ipotetico della possibilità
+    istruzione: Completa con il congiuntivo imperfetto e il condizionale presente.
+    items:
+      - Se {avessi} più tempo, {leggerei} di più. (avere, leggere)
+      - Se {vincessimo} alla lotteria, {apriremmo} un'altra bottega. (vincere, aprire)
+      - testo: Se tu {fossi} meno stanco, {verresti} al cinema? (essere, venire)
+        spiegazione: venire → verrei, verresti… no condicional.
+      - Se Rinaldi {andasse} in pensione, Júlio {gestirebbe} tutto. (andare, gestire)
+      - Se {potessi}, {staccherei} la spina per una settimana. (potere, staccare)
+
+  - tipo: multipla
+    titolo: Realtà o possibilità?
+    istruzione: Scegli la forma giusta.
+    items:
+      - domanda: Se domani ___ bel tempo, andiamo al lago.
+        opzioni: [fa, facesse, farebbe]
+        risposta: fa
+        spiegazione: Hipótese real → indicativo.
+      - domanda: Se ___ ricco, comprerei una casa al mare.
+        opzioni: [fossi, sarei, sono]
+        risposta: fossi
+      - domanda: Se avessi tempo, ___ un corso di cucina.
+        opzioni: [farei, facessi, farò]
+        risposta: farei
+      - domanda: Se Heloise ___ stanca, si riposa.
+        opzioni: [è, fosse, sarebbe]
+        risposta: è
+      - domanda: Cosa faresti se ___ un milione?
+        opzioni: [vincessi, vinceresti, vinci]
+        risposta: vincessi
+        spiegazione: Nunca use o condicional depois de se.
+
+  - tipo: trasforma
+    titolo: Dalla realtà al sogno
+    istruzione: Trasforma la condizione reale in un'ipotesi possibile.
+    esempio: Se ho tempo, vengo. → Se avessi tempo, verrei.
+    items:
+      - da: Se ho soldi, viaggio.
+        risposta: ["Se avessi soldi, viaggerei."]
+      - da: Se sei stanco, ti riposi.
+        risposta: ["Se fossi stanco, ti riposeresti."]
+      - da: Se vinciamo, festeggiamo.
+        risposta: ["Se vincessimo, festeggeremmo."]
+      - da: Se Rinaldi vende, cerco un altro lavoro.
+        risposta: ["Se Rinaldi vendesse, cercherei un altro lavoro."]
+
+  - tipo: ordina
+    titolo: Il sogno nel cassetto
+    istruzione: Riordina le parole.
+    items:
+      - frase: Se avessi più tempo, imparerei a suonare.
+        traduzione: Se eu tivesse mais tempo, aprenderia a tocar.
+      - frase: Che cosa faresti al posto mio?
+        traduzione: O que você faria no meu lugar?
+      - frase: Se fossi in te, tenterei la fortuna.
+        traduzione: Se eu fosse você, tentaria a sorte.
+      - frase: Se piove, restiamo a casa.
+        traduzione: Se chover, ficamos em casa.

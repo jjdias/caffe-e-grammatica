@@ -1,0 +1,62 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: lacuna
+    titolo: -ere e -ire
+    istruzione: Escreva a forma certa do verbo entre parênteses.
+    items:
+      - Io {leggo} un libro. (leggere)
+      - Tu {scrivi} i compiti. (scrivere)
+      - Olga {prende} il tram. (prendere)
+      - Noi {dormiamo} otto ore. (dormire)
+      - Voi {partite} domani? (partire)
+      - Loro {vedono} il professore. (vedere)
+      - testo: Io non {capisco}. (capire)
+        spiegazione: capire é um verbo em -isc → capisco.
+      - testo: Carlos {finisce} alle cinque. (finire)
+        spiegazione: finire → finisce.
+
+  - tipo: multipla
+    titolo: Con -isc o senza?
+    istruzione: Escolha a forma certa.
+    items:
+      - domanda: Tu ___ il tè o il caffè?
+        opzioni: [preferisci, preferi, preferisce]
+        risposta: preferisci
+      - domanda: Mei ___ la finestra.
+        opzioni: [apre, aprisce, apri]
+        risposta: apre
+        spiegazione: aprire não leva -isc.
+      - domanda: Noi ___ la lezione.
+        opzioni: [capiamo, capisciamo, capiscono]
+        risposta: capiamo
+        spiegazione: Com noi e voi o -isc desaparece → capiamo.
+      - domanda: Loro ___ a mezzanotte.
+        opzioni: [dormono, dormiscono, dormite]
+        risposta: dormono
+
+  - tipo: trasforma
+    titolo: Al plurale
+    istruzione: Passe a frase para o plural.
+    esempio: Io leggo. → Noi leggiamo.
+    items:
+      - da: Io scrivo una frase.
+        risposta: [Noi scriviamo una frase., Scriviamo una frase.]
+      - da: Tu capisci l'italiano.
+        risposta: [Voi capite l'italiano., Capite l'italiano.]
+      - da: Lei parte domani.
+        risposta: [Loro partono domani., Partono domani.]
+      - da: Lui preferisce il caffè.
+        risposta: [Loro preferiscono il caffè., Preferiscono il caffè.]
+
+  - tipo: ordina
+    titolo: In classe
+    istruzione: Monte as frases.
+    items:
+      - frase: Scusi, non capisco.
+        traduzione: Desculpe, não entendo.
+      - frase: Può ripetere, per favore?
+        traduzione: Pode repetir, por favor?
+      - frase: Apriamo il libro a pagina dieci.
+        traduzione: Vamos abrir o livro na página dez.
+      - frase: Io scrivo e tu leggi.
+        traduzione: Eu escrevo e você lê.

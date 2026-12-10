@@ -1,0 +1,61 @@
+# Exercícios extras, só para a Palestra (rascunho).
+esercizi:
+  - tipo: multipla
+    titolo: Gli o le?
+    istruzione: Escolha o pronome indireto certo.
+    items:
+      - domanda: Davide vuole la miscela nuova. ___ porto un sacco domani.
+        opzioni: [Gli, Le, Lo]
+        risposta: Gli
+        spiegazione: a Davide → gli.
+      - domanda: Sofia non sa usare la macchina. ___ spiego io come funziona.
+        opzioni: [Le, Gli, La]
+        risposta: Le
+        spiegazione: a Sofia → le.
+      - domanda: Signor Rinaldi, ___ porto un caffè?
+        opzioni: [Le, Gli, La]
+        risposta: Le
+        spiegazione: Com Lei (formal), o indireto é Le.
+      - domanda: I clienti sono contenti. ___ piace la miscela.
+        opzioni: [Gli, Li, Ci]
+        risposta: Gli
+        spiegazione: a loro → gli (no italiano falado).
+
+  - tipo: lacuna
+    titolo: Diretto o indiretto?
+    istruzione: Complete com lo, la, gli ou le.
+    items:
+      - testo: Il caffè bruciato? Non {lo} vendiamo!
+        spiegazione: vendere qualcosa → direto.
+      - testo: Ho telefonato a Heloise e {le} ho detto tutto.
+        spiegazione: dire a qualcuno → indireto.
+      - Rinaldi è il capo. {Gli} chiedo un consiglio.
+      - La collega è simpatica. {La} saluto ogni mattina.
+      - Il cliente aspetta. {Gli} do il resto.
+
+  - tipo: trasforma
+    titolo: Con il pronome
+    istruzione: Reescreva trocando a pessoa (a Sofia, a Davide…) pelo pronome indireto, como no exemplo.
+    esempio: Insegno a Júlio a tostare. → Gli insegno a tostare.
+    items:
+      - da: Spiego a Sofia la ricetta.
+        risposta: [Le spiego la ricetta.]
+      - da: Porto a Davide un sacco di caffè.
+        risposta: [Gli porto un sacco di caffè.]
+      - da: Ho regalato a Heloise un grembiule.
+        risposta: [Le ho regalato un grembiule.]
+      - da: Telefono ai clienti.
+        risposta: [Gli telefono., Telefono loro.]
+
+  - tipo: ordina
+    titolo: Il primo giorno
+    istruzione: Monte as frases.
+    items:
+      - frase: Ti spiego come funziona la macchina.
+        traduzione: Eu te explico como funciona a máquina.
+      - frase: Gli ho detto la verità.
+        traduzione: Eu disse a verdade a ele.
+      - frase: Le piace il caffè amaro?
+        traduzione: O senhor gosta do café amargo?
+      - frase: Mi passi il grembiule, per favore?
+        traduzione: Você me passa o avental, por favor?
