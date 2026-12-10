@@ -1475,3 +1475,15 @@ select:disabled {
     font-size: 1.25rem;
   }
 }
+.sim-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.sim-voce h2 {
+  margin-top: 0;
+}
+.sim-voce .btn {
+  margin-top: 0.75rem;
+}

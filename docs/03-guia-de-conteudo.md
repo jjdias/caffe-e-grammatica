@@ -195,7 +195,7 @@ esercizi:
 
 #### Simulado B1
 
-O conteúdo da página [Simulado B1](https://jjdias.github.io/caffe-e-grammatica/simulado-b1/) fica em `src/data/simulado-b1.ts`: os textos e as perguntas da leitura (mesmo formato dos exercícios), as duas tarefas de escrita (enunciado, limite de palavras, lista de verificação e modelo) e os cartões do oral. Também é rascunho: revise os textos, as respostas, os modelos e, com atenção, as respostas de educação cívica.
+O conteúdo dos [Simulados B1](https://jjdias.github.io/caffe-e-grammatica/simulado-b1/) fica em `src/data/simulado-b1.ts`, um bloco por simulado (`LETTURA_1`, `SCRITTURA_1`, `ORALE_1`…, reunidos na lista `SIMULADI`). Para criar um novo simulado, acrescente um item a `SIMULADI` com um `numero` e uma chave `memoria` novos: a página `/simulado-b1/N/` é criada sozinha. Cada simulado tem os textos e as perguntas da leitura (mesmo formato dos exercícios), as duas tarefas de escrita (enunciado, limite de palavras, lista de verificação e modelo) e os cartões do oral. Também é rascunho: revise os textos, as respostas, os modelos e, com atenção, as respostas de educação cívica.
 
 ## Revisões ("Facciamo il punto")
 

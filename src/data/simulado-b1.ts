@@ -1,4 +1,4 @@
-// Conteúdo do Simulado B1 (página /simulado-b1/). Rascunho: textos e tarefas originais,
+// Conteúdo dos Simulados B1 (páginas /simulado-b1/1/, /simulado-b1/2/…). Rascunho: textos e tarefas originais,
 // inspirados no formato das provas B1 Cittadinanza (CILS, CELI), sem copiar provas reais.
 // REVISAR: textos, respostas, modelos e as perguntas de educação cívica.
 import type { z } from 'astro/zod';
@@ -39,10 +39,20 @@ export interface SchedaOrale {
   risposte?: [string, string][];
 }
 
+export interface Simulado {
+  numero: number;
+  /** Chave do localStorage (o 1 mantém a chave da primeira versão da página). */
+  memoria: string;
+  temi: string;
+  lettura: TestoLettura[];
+  scrittura: CompitoScritto[];
+  orale: SchedaOrale[];
+}
+
 export const LETTURA_MINUTI = 40;
 export const SCRITTURA_MINUTI = 40;
 
-export const LETTURA: TestoLettura[] = [
+const LETTURA_1: TestoLettura[] = [
   {
     id: 'avvisi',
     titolo: 'Prova 1 · Quattro avvisi',
@@ -194,7 +204,7 @@ export const LETTURA: TestoLettura[] = [
   },
 ];
 
-export const SCRITTURA: CompitoScritto[] = [
+const SCRITTURA_1: CompitoScritto[] = [
   {
     id: 'formale',
     titolo: 'Compito 1 · Una mail formale (40–50 parole)',
@@ -244,7 +254,7 @@ Júlio`,
   },
 ];
 
-export const ORALE: SchedaOrale[] = [
+const ORALE_1: SchedaOrale[] = [
   {
     id: 'presentazione',
     titolo: '1 · Presentati',
@@ -307,5 +317,281 @@ export const ORALE: SchedaOrale[] = [
       ['Chi è il capo dello Stato e per quanti anni resta in carica?', 'Il Presidente della Repubblica, per sette anni. Lo elegge il Parlamento in seduta comune, con alcuni delegati delle Regioni.'],
       ['Come si chiamano le due camere del Parlamento?', 'La Camera dei deputati e il Senato della Repubblica.'],
     ],
+  },
+];
+
+// ---------- Simulado 2 ----------
+
+const LETTURA_2: TestoLettura[] = [
+  {
+    id: 'annunci',
+    titolo: 'Prova 1 · Quattro annunci',
+    istruzione: 'Leggi i quattro annunci (A, B, C, D) e rispondi alle domande.',
+    html: `
+<div class="sim-avvisi">
+  <div class="sim-avviso"><span class="sim-lettera">A</span>
+    <p><strong>Affittasi bilocale</strong></p>
+    <p>Zona Città Studi, a cinque minuti dalla metro. Arredato, terzo piano con ascensore. 750 euro al mese più spese condominiali. <strong>Libero da gennaio.</strong> Non si accettano animali. Telefonare dopo le 18.</p>
+  </div>
+  <div class="sim-avviso"><span class="sim-lettera">B</span>
+    <p><strong>Cercasi cameriere/a</strong></p>
+    <p>Bar in centro cerca personale part-time per il <strong>fine settimana</strong>. Richiesta un po' di esperienza e conoscenza dell'inglese. Mandare il curriculum con foto all'indirizzo email del bar.</p>
+  </div>
+  <div class="sim-avviso"><span class="sim-lettera">C</span>
+    <p><strong>Vendo bicicletta da città</strong></p>
+    <p>Usata pochissimo, con cestino e luci. 120 euro <strong>trattabili</strong>. Ritiro in zona Navigli, anche la sera. Scrivetemi un messaggio, rispondo a tutti.</p>
+  </div>
+  <div class="sim-avviso"><span class="sim-lettera">D</span>
+    <p><strong>Lezioni di chitarra</strong></p>
+    <p>Insegnante diplomata al conservatorio, con lunga esperienza, dà lezioni ad adulti e bambini. <strong>La prima lezione è gratuita.</strong> Lezioni in presenza oppure online.</p>
+  </div>
+</div>`,
+    esercizi: [
+      {
+        tipo: 'multipla',
+        titolo: 'Quale annuncio?',
+        istruzione: 'Per ogni frase, scegli l\'annuncio giusto: A, B, C o D.',
+        items: [
+          { domanda: 'Si può cominciare senza pagare.', opzioni: ['A', 'B', 'C', 'D'], risposta: 'D' },
+          { domanda: 'Non si possono tenere cani o gatti.', opzioni: ['A', 'B', 'C', 'D'], risposta: 'A' },
+          { domanda: 'Il prezzo si può discutere.', opzioni: ['A', 'B', 'C', 'D'], risposta: 'C' },
+          { domanda: 'Bisogna mandare un documento con una fotografia.', opzioni: ['A', 'B', 'C', 'D'], risposta: 'B' },
+          { domanda: 'Si può fare anche da casa, al computer.', opzioni: ['A', 'B', 'C', 'D'], risposta: 'D' },
+          { domanda: 'Non è disponibile subito.', opzioni: ['A', 'B', 'C', 'D'], risposta: 'A' },
+          { domanda: 'Si lavora il sabato e la domenica.', opzioni: ['A', 'B', 'C', 'D'], risposta: 'B' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'orti',
+    titolo: 'Prova 2 · Un articolo',
+    istruzione: 'Leggi l\'articolo e rispondi alle domande.',
+    html: `
+<article class="sim-testo">
+  <h4>Un orto in città</h4>
+  <p>Fino a qualche anno fa, chi abitava in città e voleva coltivare pomodori e insalata doveva accontentarsi di qualche vaso sul balcone. Oggi in molte città italiane i Comuni affidano ai cittadini piccoli pezzi di terra pubblica: sono gli orti urbani. Di solito si paga una piccola quota all'anno e si firma un regolamento: niente prodotti chimici, niente vendita della verdura e un po' di lavoro anche negli spazi comuni.</p>
+  <p>«Quando sono andato in pensione mi sentivo inutile», racconta Franco, 71 anni, che coltiva il suo orto in periferia da sei anni. «Adesso vengo qui ogni mattina. In questi anni ho imparato più cose che in tutta la vita, e non parlo solo di zucchine.» Accanto a lui lavora Amina, arrivata dal Marocco dieci anni fa. «All'inizio non conoscevo nessuno nel quartiere. Qui ho trovato degli amici. Franco mi ha insegnato a piantare il basilico, e io gli ho fatto assaggiare le mie spezie.»</p>
+  <p>Gli orti sono utili anche per l'ambiente: portano il verde dove prima c'erano cemento o prati abbandonati, e alcuni ospitano lezioni per le scuole del quartiere. Il problema è che i posti sono pochi: in certe città bisogna aspettare due o tre anni. «Per questo», dice Franco, «chi ha un orto ha anche una responsabilità: non deve lasciarlo andare.»</p>
+</article>`,
+    esercizi: [
+      {
+        tipo: 'multipla',
+        titolo: 'Comprensione',
+        istruzione: 'Scegli la risposta giusta.',
+        items: [
+          {
+            domanda: 'Che cosa sono gli orti urbani?',
+            opzioni: [
+              'Piccoli pezzi di terra pubblica affidati ai cittadini.',
+              'Giardini privati sui balconi delle case.',
+              'Mercati dove si vende la verdura del quartiere.',
+            ],
+            risposta: 'Piccoli pezzi di terra pubblica affidati ai cittadini.',
+          },
+          {
+            domanda: 'Che cosa non si può fare, secondo il regolamento?',
+            opzioni: ['Vendere la verdura.', 'Coltivare pomodori.', 'Lavorare negli spazi comuni.'],
+            risposta: 'Vendere la verdura.',
+          },
+          {
+            domanda: 'Come si sentiva Franco prima di avere l\'orto?',
+            opzioni: ['Inutile.', 'Stanco del lavoro.', 'Solo, perché era appena arrivato.'],
+            risposta: 'Inutile.',
+          },
+          {
+            domanda: 'Che cosa ha trovato Amina nell\'orto?',
+            opzioni: ['Degli amici.', 'Un lavoro.', 'Una casa nel quartiere.'],
+            risposta: 'Degli amici.',
+          },
+          {
+            domanda: 'Qual è il problema degli orti urbani?',
+            opzioni: ['Ci sono pochi posti.', 'Costano troppo.', 'Sono troppo lontani dal centro.'],
+            risposta: 'Ci sono pochi posti.',
+          },
+        ],
+      },
+      {
+        tipo: 'vero-falso',
+        titolo: 'Vero o falso?',
+        istruzione: 'Leggi le frasi e scegli vero o falso secondo l\'articolo.',
+        items: [
+          { frase: 'Negli orti urbani si possono usare prodotti chimici.', risposta: false },
+          { frase: 'Franco coltiva il suo orto da sei anni.', risposta: true },
+          { frase: 'È stata Amina a insegnare a Franco a piantare il basilico.', risposta: false },
+          { frase: 'Alcuni orti sono usati anche per le lezioni delle scuole.', risposta: true },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'blog',
+    titolo: 'Prova 3 · Completa il testo',
+    istruzione: 'Leggi il post del blog e scegli la parola giusta per ogni spazio numerato.',
+    html: `
+<div class="sim-testo sim-mail">
+  <p><strong>Il mio primo anno a Bologna</strong></p>
+  <p>Un anno fa <strong>(1)</strong> arrivato a Bologna con due valigie e tanta paura. Non conoscevo nessuno e <strong>(2)</strong> italiano era ancora molto debole: non capivo le persone al telefono e la sera ero sempre stanco.</p>
+  <p>Poi, a novembre, <strong>(3)</strong> un corso serale, in <strong>(4)</strong> ho conosciuto i miei migliori amici. Oggi parlo molto <strong>(5)</strong> di prima, anche se faccio ancora qualche errore.</p>
+  <p>Benché la mia famiglia <strong>(6)</strong> lontana, qui mi sento a casa. Se qualcuno mi chiedesse un consiglio, gli <strong>(7)</strong> di non avere paura di sbagliare. L'anno prossimo <strong>(8)</strong> l'esame B1: incrociate le dita per me!</p>
+  <p>Rafael</p>
+</div>`,
+    esercizi: [
+      {
+        tipo: 'multipla',
+        titolo: 'Gli spazi',
+        istruzione: 'Scegli la parola giusta per ogni spazio.',
+        items: [
+          { domanda: '(1)', opzioni: ['sono', 'ho', 'sei'], risposta: 'sono', spiegazione: 'arrivare usa o auxiliar essere.' },
+          { domanda: '(2)', opzioni: ['il mio', 'mio', 'la mia'], risposta: 'il mio' },
+          { domanda: '(3)', opzioni: ['ho trovato', 'trovavo', 'troverò'], risposta: 'ho trovato' },
+          { domanda: '(4)', opzioni: ['cui', 'che', 'quale'], risposta: 'cui', spiegazione: 'Depois de preposição: in cui.' },
+          { domanda: '(5)', opzioni: ['meglio', 'migliore', 'più bene'], risposta: 'meglio' },
+          { domanda: '(6)', opzioni: ['sia', 'è', 'fosse'], risposta: 'sia', spiegazione: 'benché + congiuntivo presente.' },
+          {
+            domanda: '(7)',
+            opzioni: ['direi', 'dico', 'dicessi'],
+            risposta: 'direi',
+            spiegazione: 'Se + congiuntivo imperfetto, condizionale presente.',
+          },
+          { domanda: '(8)', opzioni: ['farò', 'facevo', 'abbia fatto'], risposta: 'farò' },
+        ],
+      },
+    ],
+  },
+];
+
+const SCRITTURA_2: CompitoScritto[] = [
+  {
+    id: 'formale',
+    titolo: 'Compito 1 · Una mail formale (40–50 parole)',
+    consegna:
+      'Il riscaldamento del Suo appartamento non funziona da tre giorni. Scriva una mail all\'amministratore del condominio: spieghi il problema, dica da quando c\'è e gli chieda di mandare un tecnico al più presto.',
+    min: 40,
+    max: 50,
+    checklist: [
+      'Comincio con un saluto formale (Gentile amministratore, Egregio…).',
+      'Uso il Lei, non il tu.',
+      'Spiego il problema e dico da quando c\'è.',
+      'Dico chi sono (nome, scala, piano o interno).',
+      'Chiedo con gentilezza un intervento rapido.',
+      'Chiudo con una formula formale (Cordiali saluti, Distinti saluti) e il mio nome.',
+      'Ho contato le parole: tra 40 e 50.',
+    ],
+    modello: `Gentile amministratore,
+
+Le scrivo perché da venerdì scorso il riscaldamento del mio appartamento (scala B, terzo piano) non funziona. In casa fa molto freddo e abbiamo un bambino piccolo. La prego di mandare un tecnico al più presto.
+
+Cordiali saluti,
+Heloise Pereira`,
+  },
+  {
+    id: 'informale',
+    titolo: 'Compito 2 · Un messaggio informale (80–90 parole)',
+    consegna:
+      'La tua amica italiana Laura vuole imparare il portoghese per fare un viaggio in Brasile e ti chiede un consiglio. Rispondile: racconta come hai imparato l\'italiano, dalle almeno due consigli e proponi di aiutarla.',
+    min: 80,
+    max: 90,
+    checklist: [
+      'Comincio con un saluto informale (Cara Laura, Ciao Laura!).',
+      'Uso il tu.',
+      'Racconto come ho imparato l\'italiano (passato prossimo e imperfetto).',
+      'Do almeno due consigli.',
+      'Propongo di aiutarla.',
+      'Uso almeno una struttura del B1 (se fossi in te…, penso che…, un futuro…).',
+      'Chiudo con un saluto (Un abbraccio, A presto!).',
+      'Ho contato le parole: tra 80 e 90.',
+    ],
+    modello: `Cara Laura,
+
+che bella idea! Sono sicura che il portoghese ti piacerà. Io ho imparato l'italiano un po' a scuola e un po' per strada: guardavo film con i sottotitoli e parlavo con tutti, anche al mercato. Se fossi in te, comincerei con un corso online e ascolterei musica brasiliana ogni giorno. E non avere paura di sbagliare: è normale! Se vuoi, possiamo fare uno scambio: un'ora di portoghese e un'ora di italiano ogni settimana. Che ne dici?
+
+Un abbraccio,
+Heloise`,
+  },
+];
+
+const ORALE_2: SchedaOrale[] = [
+  {
+    id: 'presentazione',
+    titolo: '1 · Presentati',
+    consegna: 'Parla di te per circa un minuto. L\'esaminatore ascolta e poi può fare qualche domanda.',
+    domande: [
+      'Come ti chiami e quanti anni hai?',
+      'Dove abiti e con chi?',
+      'Perché studi l\'italiano?',
+      'Che cosa ti piace della città dove vivi?',
+      'Quali città italiane conosci o vorresti visitare?',
+    ],
+    prep: 30,
+    parla: 60,
+    frasi: ['Ho… anni e abito a…', 'Vivo con mio marito / mia moglie / da solo.', 'Studio l\'italiano perché…', 'Della mia città mi piace…', 'Mi piacerebbe visitare…'],
+  },
+  {
+    id: 'racconto',
+    titolo: '2 · Racconta',
+    consegna: 'Racconta un viaggio che ricordi bene: dove sei andato, con chi, che cosa è successo e perché lo ricordi.',
+    prep: 60,
+    parla: 120,
+    frasi: ['Qualche anno fa sono andato a…', 'Ci sono andato con…', 'Mentre eravamo…, all\'improvviso…', 'La cosa più bella è stata…', 'Se potessi, ci tornerei domani.'],
+  },
+  {
+    id: 'opinione',
+    titolo: '3 · Dai la tua opinione',
+    consegna: 'Meglio vivere in città o in campagna? Spiega che cosa pensi e perché, con qualche esempio della tua vita.',
+    prep: 60,
+    parla: 120,
+    frasi: ['Secondo me…', 'Da una parte…, dall\'altra…', 'Penso che in città ci siano più…', 'Non sono d\'accordo con chi dice che…', 'Alla fine preferisco… perché…'],
+  },
+  {
+    id: 'roleplay',
+    titolo: '4 · Role play: in negozio',
+    consegna:
+      'Tre giorni fa hai comprato un ferro da stiro, ma non si accende. Torni al negozio con lo scontrino. L\'esaminatore fa la parte del commesso. Spiega il problema e chiedi di cambiarlo o di avere indietro i soldi.',
+    prep: 60,
+    parla: 120,
+    frasi: ['Buongiorno, ho comprato questo ferro da stiro tre giorni fa.', 'Non si accende: non funziona proprio.', 'Ecco lo scontrino.', 'Preferirei avere indietro i soldi.', 'Va bene, grazie della disponibilità.'],
+    esaminatore: [
+      'Buongiorno, posso aiutarLa?',
+      'Mi dispiace. Ha lo scontrino?',
+      'Purtroppo questo modello è finito. Le posso dare un buono da spendere qui in negozio.',
+      'Allora lo mandiamo in assistenza: ci vogliono due settimane. Va bene?',
+      'Perfetto. Mi lascia un numero di telefono?',
+    ],
+  },
+  {
+    id: 'civica',
+    titolo: '5 · Domande di educazione civica',
+    consegna: 'Nella prova CELI per la cittadinanza l\'esaminatore può fare qualche domanda di educazione civica. Rispondi a voce, con frasi complete, poi controlla.',
+    prep: 0,
+    parla: 120,
+    frasi: ['Le regioni italiane sono…', 'Il 25 aprile si festeggia…', 'Il Governo è guidato da…'],
+    risposte: [
+      ['Quante sono le regioni italiane?', 'Sono venti; cinque hanno uno statuto speciale.'],
+      ['Come si chiama l\'inno nazionale?', 'Il Canto degli Italiani, conosciuto come «Fratelli d\'Italia». Il testo è di Goffredo Mameli e la musica di Michele Novaro.'],
+      ['Chi guida il Governo?', 'Il Presidente del Consiglio dei ministri.'],
+      ['Che cosa si festeggia il 25 aprile?', 'La Festa della Liberazione: ricorda la liberazione dell\'Italia dal nazifascismo, nel 1945.'],
+      ['Che cosa si festeggia il 1° maggio?', 'La Festa dei lavoratori.'],
+      ['A quanti anni si può votare in Italia?', 'A 18 anni, sia per la Camera dei deputati sia per il Senato.'],
+    ],
+  },
+];
+
+export const SIMULADI: Simulado[] = [
+  {
+    numero: 1,
+    memoria: 'caffe-e-grammatica:simulado-b1:v1',
+    temi: 'Leitura: avisos do bairro, o caffè sospeso e uma e-mail entre amigas. Escrita: uma moka quebrada e a visita de um amigo. Oral: um telefonema ao Anagrafe.',
+    lettura: LETTURA_1,
+    scrittura: SCRITTURA_1,
+    orale: ORALE_1,
+  },
+  {
+    numero: 2,
+    memoria: 'caffe-e-grammatica:simulado-b1:2:v1',
+    temi: 'Leitura: anúncios, as hortas urbanas e o blog de um imigrante. Escrita: o aquecimento quebrado e conselhos a uma amiga. Oral: uma troca numa loja.',
+    lettura: LETTURA_2,
+    scrittura: SCRITTURA_2,
+    orale: ORALE_2,
   },
 ];

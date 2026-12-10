@@ -1,0 +1,79 @@
+---
+import Base from '../../layouts/Base.astro';
+import { url } from '../../lib/corso';
+import { LETTURA_MINUTI, SCRITTURA_MINUTI, SIMULADI } from '../../data/simulado-b1';
+
+const domande = (n: number) =>
+  SIMULADI[n].lettura.reduce((t, l) => t + l.esercizi.reduce((m, es) => m + ('items' in es ? es.items.length : 0), 0), 0);
+const descrizione =
+  'Simulados gratuitos da prova de italiano B1 para a cidadania: leitura com correção automática, escrita com contador de palavras e modelo de resposta, e cartões para treinar a prova oral com cronômetro.';
+---
+
+<Base titolo="Simulados B1: treine para a prova de italiano" descrizione={descrizione}>
+  <article class="prosa simulado">
+    <nav class="briciole" aria-label="Você está em">
+      <a href={url()}>Início</a> › <a href={url('b1')}>B1</a> › Simulados B1
+    </nav>
+    <h1>Simulados B1</h1>
+    <p class="sottotitolo">
+      Provas completas de treino, no formato das provas B1 para a cidadania: leitura, escrita e oral, com tempo marcado.
+    </p>
+
+    <p class="avviso">
+      <strong>Atenção:</strong> os simulados foram escritos para o curso e <strong>não são provas oficiais</strong>.
+      Cada certificado (CILS, CELI, PLIDA, CERT.IT) tem o seu formato, o seu tempo e as suas regras. Veja as diferenças
+      na página <a href={url('prova-b1')}>Prova B1: como funciona</a> e, antes da prova, faça também os exemplos oficiais
+      publicados no site do seu certificado.
+    </p>
+
+    <h2>Como funcionam</h2>
+    <ul>
+      <li><strong>Leitura</strong> ({LETTURA_MINUTI} min): três provas, corrigidas automaticamente quando você entrega.</li>
+      <li><strong>Escrita</strong> ({SCRITTURA_MINUTI} min): duas mensagens, com contador de palavras, lista de verificação e modelo de resposta.</li>
+      <li><strong>Oral</strong>: cinco cartões com cronômetro para preparar e falar, frases úteis e perguntas de educação cívica.</li>
+      <li><strong>Escuta</strong>: ainda não há, porque o curso ainda não tem áudios. Use os exemplos oficiais do seu certificado.</li>
+    </ul>
+    <p>
+      Faça um simulado de cada vez, numa hora e meia tranquila, sem dicionário. Os seus textos e resultados ficam salvos{' '}
+      <strong>só neste navegador</strong>.
+    </p>
+
+    <div class="sim-lista">
+      {
+        SIMULADI.map((sim, i) => (
+          <section class="card sim-voce">
+            <h2>Simulado {sim.numero}</h2>
+            <p>{sim.temi}</p>
+            <p class="sim-nota">{domande(i)} perguntas de leitura · 2 tarefas de escrita · 5 cartões para o oral</p>
+            <p class="sim-nota" data-ultimo={sim.memoria} hidden />
+            <a class="btn btn-primario" href={url(`simulado-b1/${sim.numero}`)}>Fazer o simulado {sim.numero}</a>
+          </section>
+        ))
+      }
+    </div>
+
+    <section class="card sim-fine">
+      <h2>Antes do simulado</h2>
+      <ul>
+        <li>Releia as dicas e os erros mais comuns na página <a href={url('prova-b1')}>Prova B1</a>.</li>
+        <li>Treine a gramática do B1 na <a href={`${url('palestra')}?livello=b1`}>Palestra</a>.</li>
+      </ul>
+    </section>
+  </article>
+</Base>
+
+<script>
+  // Mostra o último resultado da leitura de cada simulado, se houver.
+  document.querySelectorAll<HTMLElement>('[data-ultimo]').forEach((el) => {
+    try {
+      const m = JSON.parse(localStorage.getItem(el.dataset.ultimo!) ?? '');
+      if (m?.lettura) {
+        const { ok, tot, data } = m.lettura;
+        el.textContent = `Último resultado na leitura: ${ok} de ${tot} (${new Date(data).toLocaleDateString('pt-BR')}).`;
+        el.hidden = false;
+      }
+    } catch {
+      /* nada salvo */
+    }
+  });
+</script>

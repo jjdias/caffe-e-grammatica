@@ -1,7 +1,8 @@
 // Simulado B1: cronômetros, entrega da leitura e rascunhos da escrita.
 // A correção de cada exercício é a mesma das unidades (esercizi.ts); aqui só a disparamos toda de uma vez.
 
-const CHIAVE = 'caffe-e-grammatica:simulado-b1:v1';
+// Cada simulado tem a sua chave (data-memoria no <article>).
+const CHIAVE = document.querySelector<HTMLElement>('[data-memoria]')?.dataset.memoria ?? 'caffe-e-grammatica:simulado-b1:v1';
 
 interface Memoria {
   lettura?: { ok: number; tot: number; data: string };

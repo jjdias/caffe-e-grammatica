@@ -1,9 +1,17 @@
 ---
-import Base from '../layouts/Base.astro';
-import Esercizio from '../components/Esercizio.astro';
-import { esercizioSchema } from '../content.config';
-import { url } from '../lib/corso';
-import { LETTURA, LETTURA_MINUTI, ORALE, SCRITTURA, SCRITTURA_MINUTI } from '../data/simulado-b1';
+import Base from '../../layouts/Base.astro';
+import Esercizio from '../../components/Esercizio.astro';
+import { esercizioSchema } from '../../content.config';
+import { url } from '../../lib/corso';
+import { LETTURA_MINUTI, SCRITTURA_MINUTI, SIMULADI, type Simulado } from '../../data/simulado-b1';
+
+export function getStaticPaths() {
+  return SIMULADI.map((sim) => ({ params: { n: String(sim.numero) }, props: { sim } }));
+}
+
+const { sim } = Astro.props as { sim: Simulado };
+const { lettura: LETTURA, scrittura: SCRITTURA, orale: ORALE } = sim;
+const altri = SIMULADI.filter((x) => x.numero !== sim.numero);
 
 // Confere os exercícios com o mesmo esquema das unidades (erro no build se algo estiver errado).
 LETTURA.forEach((t) => t.esercizi.forEach((es) => esercizioSchema.parse(es)));
@@ -11,16 +19,15 @@ LETTURA.forEach((t) => t.esercizi.forEach((es) => esercizioSchema.parse(es)));
 let numero = 0;
 const totaleLettura = LETTURA.reduce((n, t) => n + t.esercizi.reduce((m, es) => m + ('items' in es ? es.items.length : 0), 0), 0);
 const mmss = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
-const descrizione =
-  'Simulado gratuito da prova de italiano B1 para a cidadania: leitura com correção automática, escrita com contador de palavras e modelo de resposta, e cartões para treinar a prova oral com cronômetro.';
+const descrizione = `Simulado B1 n.º ${sim.numero}, gratuito, para a prova de italiano da cidadania: leitura com correção automática, escrita com contador de palavras e modelo de resposta, e cartões para treinar a prova oral com cronômetro.`;
 ---
 
-<Base titolo="Simulado B1: treine para a prova de italiano" descrizione={descrizione}>
-  <article class="prosa simulado">
+<Base titolo={`Simulado B1 n.º ${sim.numero}: treine para a prova de italiano`} descrizione={descrizione}>
+  <article class="prosa simulado" data-memoria={sim.memoria}>
     <nav class="briciole" aria-label="Você está em">
-      <a href={url()}>Início</a> › <a href={url('b1')}>B1</a> › Simulado B1
+      <a href={url()}>Início</a> › <a href={url('b1')}>B1</a> › <a href={url('simulado-b1')}>Simulados B1</a> › Simulado {sim.numero}
     </nav>
-    <h1>Simulado B1</h1>
+    <h1>Simulado B1 n.º {sim.numero}</h1>
     <p class="sottotitolo">
       Uma prova completa de treino, no formato das provas B1 para a cidadania: leitura, escrita e oral, com tempo
       marcado.
@@ -70,7 +77,7 @@ const descrizione =
             <div lang="it" set:html={t.html} />
             <div class="esercizi" lang="it">
               {t.esercizi.map((es, k) => (
-                <Esercizio es={es} chiave={`simulado-b1#${t.id}-${k}`} numero={++numero} />
+                <Esercizio es={es} chiave={`simulado-b1/${sim.numero}#${t.id}-${k}`} numero={++numero} />
               ))}
             </div>
           </div>
@@ -211,6 +218,9 @@ const descrizione =
       <ul>
         <li>Errou perguntas de gramática? Treine as unidades do B1 na <a href={url('palestra')}>Palestra</a>.</li>
         <li>Releia as dicas e os erros mais comuns na página <a href={url('prova-b1')}>Prova B1</a>.</li>
+        {altri.map((x) => (
+          <li>Faça também o <a href={url(`simulado-b1/${x.numero}`)}>Simulado B1 n.º {x.numero}</a>.</li>
+        ))}
         <li>Refaça o simulado daqui a algumas semanas e compare o resultado.</li>
       </ul>
     </section>
@@ -218,6 +228,6 @@ const descrizione =
 </Base>
 
 <script>
-  import '../scripts/esercizi';
-  import '../scripts/simulado';
+  import '../../scripts/esercizi';
+  import '../../scripts/simulado';
 </script>

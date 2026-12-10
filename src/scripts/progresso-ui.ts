@@ -53,9 +53,16 @@ function collega(): void {
 
   document.querySelectorAll<HTMLButtonElement>('[data-azzera]').forEach((el) => {
     el.addEventListener('click', () => {
-      if (confirm('Apagar todo o seu progresso salvo neste navegador, inclusive o histórico da Palestra?')) {
+      if (confirm('Apagar todo o seu progresso salvo neste navegador, inclusive o histórico da Palestra e dos simulados?')) {
         azzera();
         azzeraPalestra();
+        try {
+          Object.keys(localStorage)
+            .filter((k) => k.startsWith('caffe-e-grammatica:simulado-b1'))
+            .forEach((k) => localStorage.removeItem(k));
+        } catch {
+          /* sem armazenamento */
+        }
         location.reload();
       }
     });
