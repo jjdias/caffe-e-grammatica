@@ -1487,3 +1487,33 @@ select:disabled {
 .sim-voce .btn {
   margin-top: 0.75rem;
 }
+
+/* ---------- Áudio das histórias (provisório) ---------- */
+.ascolto {
+  margin: 1rem 0 1.5rem;
+}
+.ascolto-titolo {
+  margin: 0 0 0.5rem;
+  font-weight: 600;
+}
+.ascolto audio {
+  width: 100%;
+}
+.ascolto-nota {
+  margin: 0.5rem 0 0;
+  font-size: 0.9rem;
+  color: var(--testo-tenue);
+}
+.ascoltabile {
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+.ascoltabile:hover {
+  background: var(--schiuma);
+}
+.in-ascolto,
+.in-ascolto:hover {
+  background: var(--giallo-chiaro);
+  box-shadow: 0 0 0 4px var(--giallo-chiaro);
+}

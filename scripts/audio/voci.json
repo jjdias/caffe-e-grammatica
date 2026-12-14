@@ -1,0 +1,93 @@
+{
+  "_nota": "Vozes sintéticas provisórias. motore: piper ou kokoro; semitoni: muda o tom; velocita: 1 = normal.",
+  "personaggi": {
+    "Narratore": {
+      "motore": "piper",
+      "voce": "it_IT-serena-high",
+      "velocita": 0.95
+    },
+    "Júlio": {
+      "motore": "kokoro",
+      "voce": "pm_alex",
+      "velocita": 0.95,
+      "fonemi": {
+        "dʒˈulio": "ʒˈuliu"
+      }
+    },
+    "Heloise": {
+      "motore": "kokoro",
+      "voce": "pf_dora",
+      "velocita": 0.95,
+      "fonemi": {
+        "dʒˈulio": "ʒˈuliu"
+      }
+    },
+    "Davide": {
+      "motore": "kokoro",
+      "voce": "im_nicola",
+      "velocita": 1.05
+    },
+    "Chiara": {
+      "motore": "kokoro",
+      "voce": "if_sara",
+      "velocita": 1.0
+    },
+    "Rinaldi": {
+      "motore": "piper",
+      "voce": "it_IT-riccardo-x_low",
+      "semitoni": -2,
+      "velocita": 0.9
+    },
+    "Sofia": {
+      "motore": "piper",
+      "voce": "it_IT-paola-medium",
+      "velocita": 1.05
+    },
+    "Ferri": {
+      "motore": "piper",
+      "voce": "it_IT-paola-medium",
+      "semitoni": -2,
+      "velocita": 0.92
+    },
+    "Pina": {
+      "motore": "kokoro",
+      "voce": "if_sara",
+      "semitoni": -3,
+      "velocita": 0.88
+    },
+    "Luca": {
+      "motore": "kokoro",
+      "voce": "im_nicola",
+      "semitoni": 1.5,
+      "velocita": 1.0
+    },
+    "Professoressa": {
+      "motore": "piper",
+      "voce": "it_IT-paola-medium",
+      "semitoni": -2,
+      "velocita": 0.92
+    },
+    "Mei": {
+      "motore": "kokoro",
+      "voce": "zf_xiaobei",
+      "velocita": 0.95
+    },
+    "Carlos": {
+      "motore": "kokoro",
+      "voce": "em_alex",
+      "velocita": 1.05
+    },
+    "Olga": {
+      "motore": "piper",
+      "voce": "uk_UA-tetiana-high",
+      "straniero": true,
+      "velocita": 0.95
+    },
+    "_altro": {
+      "motore": "piper",
+      "voce": "it_IT-riccardo-x_low",
+      "velocita": 1.0
+    }
+  },
+  "pronuncia": {}
+}

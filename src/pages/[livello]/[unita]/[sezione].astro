@@ -5,6 +5,8 @@ import G from '../../../components/G.astro';
 import Box from '../../../components/Box.astro';
 import Battuta from '../../../components/Battuta.astro';
 import { getCollection, render } from 'astro:content';
+import fs from 'node:fs';
+import path from 'node:path';
 import {
   url, LIVELLI, ETICHETTE, slugUnita, slugSezione, sezioniDellUnita, chiaveSezione, urlSezione, urlUnita,
   type Unita, type Sezione,
@@ -32,6 +34,13 @@ const prec = sezioni[i - 1];
 const succ = sezioni[i + 1];
 const et = ETICHETTE[s.data.tipo];
 const titoloUnita = `Unità ${u.data.numero}`;
+
+// Áudio provisório (voz sintética), se existir em public/audio/<livello>/<unita>/<sezione>.mp3.
+const audioRel = `audio/${u.data.livello}/${slugUnita(u)}/${slugSezione(s)}`;
+const audioJson = path.join(process.cwd(), 'public', `${audioRel}.json`);
+const audio = fs.existsSync(audioJson)
+  ? { src: url(`${audioRel}.mp3`).replace(/\/$/, ''), tempi: fs.readFileSync(audioJson, 'utf-8') }
+  : null;
 ---
 
 <Base titolo={`${s.data.titolo} · ${titoloUnita}`} descrizione={s.data.sottotitolo ?? u.data.sottotitolo} segnala>
@@ -56,6 +65,16 @@ const titoloUnita = `Unità ${u.data.numero}`;
       <h1 lang={s.data.tipo === 'storia' || s.data.tipo === 'italia' ? 'it' : undefined}>{s.data.titolo}</h1>
       {s.data.sottotitolo && <p class="sottotitolo">{s.data.sottotitolo}</p>}
     </header>
+
+    {audio && (
+      <section class="card ascolto" data-ascolto={audio.tempi}>
+        <p class="ascolto-titolo"><span aria-hidden="true">🎧</span> Ouça a história</p>
+        <audio controls preload="none" src={audio.src}></audio>
+        <p class="ascolto-nota">
+          Voz gerada por computador, provisória: pode errar a pronúncia e a entonação. Clique numa fala para ouvir só ela.
+        </p>
+      </section>
+    )}
 
     <div class="prosa" lang={s.data.tipo === 'storia' || s.data.tipo === 'italia' ? 'it' : undefined}>
       <Content components={{ G, Box, Battuta }} />
@@ -92,4 +111,5 @@ const titoloUnita = `Unità ${u.data.numero}`;
 
 <script>
   import '../../../scripts/esercizi';
+  import '../../../scripts/ascolto';
 </script>
